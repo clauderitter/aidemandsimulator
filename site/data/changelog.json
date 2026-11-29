@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-11-29",
+  "source": "https://x.com/arakharazian/status/2126710229333164515",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 20,
+  "reason": "The sole support is a single post pointing at a price chart for one vendor's flagship tier, which is not a stated position or a blended frontier price index suitable for a quarter-zero price event."
+ },
+ {
+  "date": "2026-11-29",
+  "source": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+  "kind": "rejected",
+  "target": "subst",
+  "old": null,
+  "new": 27,
+  "reason": "This is the same OpenRouter elasticity article rejected on 28 November — falling spend elasticity shows buyers pocketing price cuts as extra tokens, including within frontier tiers, not bounded work migrating to cheaper endpoints — and a smaller step does not make the evidence better."
+ },
+ {
+  "date": "2026-11-29",
+  "source": "https://digestai.news/story/anthropic-ipo-filing-reveals-81b-annualized-run-rate-and-79-usage-base",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.5,
+  "reason": "The identical 1.4 to 1.5 move on Anthropic's post-IPO revenue disclosure was rejected on 26 November, and company-level revenue growth is still not evidence that a segment's token spend is outrunning the model's implied path."
+ },
+ {
+  "date": "2026-11-29",
+  "source": "https://finviz.com/stock?t=NVDA&ty=si&p=d (corroborated by https://longbridge.com/en/news/307044361)",
+  "kind": "rejected",
+  "target": "gauge:nvda_short",
+  "old": null,
+  "new": 1.32,
+  "reason": "Gate: quote not found in source (match 0%)."
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-11-29).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-11-29).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "17.8%",
+  "new": "16.4%",
+  "reason": "Observed from source (2026-11-29).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
   "date": "2026-11-28",
   "source": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
   "kind": "accepted",
@@ -3535,68 +3598,5 @@
   "new": "16.7",
   "reason": "Observed from source (2026-10-21).",
   "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "329bp",
-  "new": "333bp",
-  "reason": "Observed from source (2026-10-20).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-20).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.15%",
-  "new": "5.12%",
-  "reason": "Observed from source (2026-10-20).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-10-21",
-  "source": "https://x.com/arakharazian/status/2112541234682114203",
-  "kind": "rejected",
-  "target": "rho",
-  "old": null,
-  "new": 0.65,
-  "reason": "The source is a single chart-post, it measures customer concentration and funding composition rather than the co-movement contagion rho represents, and the view is already carried by the active rampconc scenario — too thin to move one of the model's most sensitive inputs to the top of its drift window."
- },
- {
-  "date": "2026-10-21",
-  "kind": "accepted",
-  "target": "k_rd",
-  "old": 0.75,
-  "new": 0.7,
-  "reason": "WSJ-reported S-1 figures put Anthropic's own compute and infrastructure outlay at $2.3B → ~$9B (~3.9×/yr) against the ~9.1×/yr implied by k_rd=0.75, a direct growth-versus-implied comparison for the R&D loop, and a partial 0.05 step down is appropriate since one lab's spend also covers customer serving. Rule feedback_evidence; “Anthropic reportedly grew revenue nearly 15x while taking on more than $600B in future compute commitments. WSJ reviewed a draft IPO prospec”",
-  "source": "https://x.com/kimmonismus/status/2112630840312349124"
- },
- {
-  "date": "2026-10-21",
-  "source": "https://x.com/kimmonismus/status/2112630840312349124",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.37,
-  "reason": "The quote is one lab's trailing half-over-half revenue (15× year on year), which is backward-looking and sits well above the proposal's own live ledger reading of ~3.8×/yr, so it does not support a maximum-step rise in a cross-segment organic growth handle — consistent with earlier rejections of single-lab evidence for orgX."
- },
- {
-  "date": "2026-10-21",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-21).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
  }
 ]

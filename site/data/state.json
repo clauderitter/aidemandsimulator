@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-28T15:52:50.377Z",
+ "generated_at": "2026-11-29T15:50:04.531Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -828,7 +828,7 @@
     "checks": [
      "OUT: 2027Q4 $571B vs $600–1500B"
     ],
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   {
@@ -875,7 +875,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   {
@@ -1196,7 +1196,7 @@
      "ok: 2027Q4 $266B vs $225–340B",
      "ok: 2028Q4 $525B vs $395–675B"
     ],
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   {
@@ -1522,9 +1522,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-29",
    "auto": true,
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "id": "fms_tailrisk",
@@ -1551,12 +1551,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "17.8%",
-   "sub": "28 Nov 2026 · “AI bubble burst in 2026?”",
+   "value": "16.4%",
+   "sub": "29 Nov 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-29",
    "auto": true,
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "id": "aaii",
@@ -1599,7 +1599,8 @@
    "as_of": "2026-10-30",
    "auto": false,
    "updated": "2026-11-15",
-   "cadence_days": 30
+   "cadence_days": 30,
+   "next_check": "2026-11-30"
   },
   {
    "id": "h100_rental",
@@ -1703,9 +1704,9 @@
    "value": "+44% vs +24%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-29",
    "auto": true,
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   }
  ],
  "frozen": [],
