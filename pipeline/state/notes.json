@@ -1,25 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "notes": [
-   "ORTEX SWX:NVDA listing shows 0.12% of free float (2026-10-29) - Swiss line listing, not the US NASDAQ short interest measure; not used.",
-   "Yahoo Finance confirms the same 1.21% short % of float dated 10/30/2026, consistent with the stockanalysis reading.",
-   "OpenRouter's own rankings page was not fetched directly; the drorpoleg chart cites OpenRouter rankings data as of 2026-11-11 and is the only source publishing the Chinese-share series on a weekly basis.",
-   "trendingtopics.eu piece cites ~30% US-model share and DeepSeek-type vendor shares - different cuts of the same data, not the Chinese-share headline, so not proposed.",
-   "Server tool budget (web_search and web_fetch) was exhausted part-way through the run; several leads below could not be verified and should be re-checked next run.",
-   "Remote Labor Index: Claude Fable 5.2 at 41.3% of 240 freelance projects (vs 2.5% at launch, 17.9% prior Fable) - real capability news, but it is a CAIS/Scale benchmark, not a METR 80% time horizon, so it cannot move H0 under metr_latest. H0 is still as of 2026-04-07 and is the staleest key in the model; a direct METR fetch should be the first job next run.",
-   "Epoch AI 'Inference Performance Index' (9 Nov 2026): GB300 modelled at ~25x H100 inference capacity per chip on agentic workloads with only 2.5x the 8-bit FLOP/s. Material for how fast effective inference capacity grows per GW, but no listed rule maps to it (not revenue_per_gw, not capacity_disclosure). Flagged for the maintainer.",
-   "Epoch AI data centers directory (updated 6 Nov 2026, 96 campuses): Colossus 2 1,112k H100e, OpenAI Stargate Abilene 1,019k, Anthropic-Amazon New Carlisle 818k, Microsoft Fairwater Atlanta 769k, Google Pryor (North) 637k. Site-level IT power in GW was not on the directory page, so converting to a K0 or pipe number would have been my own arithmetic rather than a reported estimate; not proposed.",
-   "k_rd: the Garicano/Imas numbers (Anthropic R&D spend compounding ~6.19x a year against the model's implied x4.8 for the AI R&D segment) would support a raise to ~0.70 under feedback_evidence, but a k_rd raise to 0.72 was rejected on 2026-11-14 and raising both k_rd and orgX in the same run double-counts the same observed growth. Left as a scenario override instead.",
-   "Exponential View #610 (15 Nov, Azeem Azhar): UK consumer AI spend - 1 in 20 adults paying, >$1.3bn a year, up from 1% two years ago; Uber reports four of 320 million Halloween-week rides booked by agents. Consumer adoption and agent-commerce level, not a task-share or loop-gain measure; the self-improvement section is paywalled.",
-   "Paul Kedrosky Daily Brief (14 Nov) is subscriber-only; no quotable numbers.",
-   "Nvidia CEO resignation and the export/smuggling coverage dominate the X feeds (edzitron, SemiAnalysis, kimmonismus) but I could not verify any quantified index or NVDA drawdown before the tool budget ran out, so no event:2026Q4 shock proposed (a size-6 event for 2026Q4 was also rejected on 2026-11-14).",
-   "'boom' is flagged OUT OF RANGE (2027Q4 $557B vs the stated $600-1500B) and needs a re-fit, but I found no revised Patel/Baker numbers to quote, so no scenario_update - re-fitting without a proponent source would be invention.",
-   "Blocked feeds (econlab, thezvi, importai, dcahn, epochai substack) were still unreachable this run - the direct fetches hit the tool budget.",
-   "No prompt-injection or instruction-like content was found in any feed item, X post or fetched page this run."
-  ]
- },
- {
   "date": "2026-11-16",
   "notes": [
    "Tool budget note: the session's web_search quota was exhausted after three queries and web_fetch after ~nine pages, so several leads below are flagged as unverified and are NOT proposed. Only claims I fetched and string-matched verbatim were submitted.",
@@ -246,6 +226,27 @@
    "Exponential View EV-612 was not yet published at fetch time (paywalled placeholder), so nothing citable.",
    "edzitron on IREN bond prices and a Gartner '80% of neoclouds die' report would be financing_evidence, but the Gartner primary could not be verified within budget.",
    "No prompt-injection or instruction-like text was found in any feed item, X post or page read today."
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "notes": [
+   "stockanalysis.com fetch was truncated before the Short Selling Information block; the 1.32% Short % of Float / 305.33M figures come from that same page's indexed content, cross-checked against finviz (Nov 13, 2026 settlement: 305.33M, 1.32% short float) - hence medium confidence.",
+   "ORTEX (app.ortex.com/s/Nasdaq/NVDA, Nov 6, 2026) shows ~1.3% of free float but is a modeled estimate on a different date/methodology - not proposed.",
+   "StatMuse readings (1.12%/1.22%/1.27% of float) are older snapshots of the same measure - superseded, not proposed.",
+   "Benzinga Nov 2026 short-interest piece covers AMD, not NVDA - not proposed.",
+   "Weekly re-baseline R0_epoch: Anthropic disclosed an $81B run-rate (11 Nov) and OpenAI's Q3 revenue was $10B, ~$40B annualised (TechCrunch, 11 Nov); 81 + ~40 + ~14 other disclosed labs reconciles with the collector's 134.8, so no primary_report move.",
+   "Re-baseline R0x 15: no new evidence on Gemini API or hyperscaler-native inference this week; left unchanged.",
+   "Re-baseline H0: the collector already pulled 8.34h from METR's benchmark file on 28 Nov; METR's 20 Nov Q4 update is a 50%-horizon suite and does not supersede it.",
+   "Re-baseline K0 14.3 GW, pipe 35, train 65, capexGW 54, sh_rd 20 / sh_swe 20 / sh_trd 15: no new capacity, cost or usage-share disclosure this week; my from-scratch figures (K0 ~14, pipe ~35, train ~65, capexGW ~54, shares unchanged) sit inside the per-run limits, so no rebaseline proposals.",
+   "METR 30 Nov note 'Measuring AI Uplift on a Fixed Research Task': 1.8x speed-up (95% CI 0.98-3.7x), hybrid runs matching autonomous agents at ~$1,100-$2,100 including $150/hr wages. Not a horizon or doubling measurement and not a spend-to-revenue loop gain, so no rule fits; flagged for the weekly rdBoost discussion.",
+   "Ramp AI Index 'Cracks in the AI Thesis Part 3' in the feed is the October 2026 edition (published 14 Oct), older than the 19 Nov reads already inside the rampconc scenario; skipped.",
+   "Kedrosky's 30 Nov brief (GPU rents rise, token prices fall) is subscriber-only; no quotable number for h100_rental or token_index.",
+   "Exponential View 30 Nov ('three in four technology booms that needed a physical buildout ended in a bust') is a historical base rate rather than a parameter rule, and Azhar already backs the 'middle' scenario.",
+   "Tunguz 'Scoring 2026's Predictions' (27-hour task horizons, agents cheaper per task) is a self-scorecard; his live quantitative view is carried by the 'price' scenario, revised 24 Nov.",
+   "Analyst run-rate chatter (Jeff Pu / GF Securities seeing Anthropic near $89-90B on 30 Nov) is an estimate ahead of disclosure; not proposed against R0_epoch, which takes reported figures.",
+   "subst and mono left alone: no new production-traffic or revenue-per-GW data since the 24 Nov Vercel read, and recent proposals on both were rejected.",
+   "No prompt-injection style instructions were found in any fetched page or post this run."
   ]
  }
 ]

@@ -1,5 +1,95 @@
 [
  {
+  "date": "2026-11-30",
+  "source": "https://x.com/DarioAmodei/status/2127395811915145423",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://darioamodei.com/",
+  "reason": "Adds a primary disclosure channel — Anthropic's CEO publishing capability-timing decisions such as the six-week pretraining delay — to the watched feeds, a low-risk monitoring change rather than a model input."
+ },
+ {
+  "date": "2026-11-30",
+  "source": "https://x.com/SemiAnalysis_/status/2127130952174321970",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 43,
+  "reason": "A promotional post for a research note is thin ground for stamping a 43% market shock onto a single quarter, and the proposal itself concedes the peak-to-November drawdown spans Q3 and Q4 without saying how much belongs to each."
+ },
+ {
+  "date": "2026-11-30",
+  "source": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.5,
+  "reason": "Gate: quote not found in source (match 12%)."
+ },
+ {
+  "date": "2026-11-30",
+  "source": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+  "kind": "rejected",
+  "target": "scenario:pacing",
+  "old": null,
+  "new": null,
+  "reason": "Gate: shock reg size out of range."
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "accepted",
+  "target": "D0",
+  "old": 4.2,
+  "new": 3.6,
+  "reason": "METR's own Q4 2026 update states the horizon doubling time directly at roughly 3.6 months on the combined TH1.1+TH2 suite, a primary and much fresher reading of exactly the quantity D0 encodes, and the global parameter still sits at the April figure of 4.2. Rule metr_doubling; “On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months”",
+  "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "https://stockanalysis.com/stocks/nvda/statistics/",
+  "kind": "accepted",
+  "target": "gauge:nvda_short",
+  "old": "1.21% of float",
+  "new": "1.32% of float",
+  "reason": "Same measure as the tile — Nvidia short interest as a share of float — from a fresher settlement (305.33M shares, 1.32% of float versus 279.58M the prior month), with the headline kept in the tile's existing unit."
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-11-30).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-11-30).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "16.4%",
+  "new": "18.0%",
+  "reason": "Observed from source (2026-11-30).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "377bp",
+  "new": "368bp",
+  "reason": "Observed from source (2026-11-27).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
   "date": "2026-11-29",
   "source": "https://x.com/arakharazian/status/2126710229333164515",
   "kind": "rejected",
@@ -3507,96 +3597,6 @@
   "old": "16.7",
   "new": "19.0",
   "reason": "Observed from source (2026-10-22).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "333bp",
-  "new": "327bp",
-  "reason": "Observed from source (2026-10-21).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-21).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.12%",
-  "new": "5.13%",
-  "reason": "Observed from source (2026-10-21).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-10-22",
-  "source": "https://sacra.com/c/anthropic/",
-  "kind": "accepted",
-  "target": "watchlist",
-  "old": null,
-  "new": "https://sacra.com/c/anthropic/",
-  "reason": "Sacra's Anthropic page is a stable, fetchable aggregation of Anthropic's reported quarterly revenue, margin and revenue-per-compute-dollar figures, useful as a recurring check while the Epoch feed is unavailable."
- },
- {
-  "date": "2026-10-22",
-  "source": "https://x.com/GavinSBaker/status/2112901769517003073",
-  "kind": "rejected",
-  "target": "scenario:boom",
-  "old": null,
-  "new": null,
-  "reason": "Baker's tweet supports a $100B-per-GW figure for DeepSeek's off-peak inference, but the proposal also lifts orgX to 1.4 on an unquoted revenue-growth claim and leaves both +50% reprice shocks on top of a mono already set at the stated ceiling, which double-counts the scenario's repricing mechanism."
- },
- {
-  "date": "2026-10-22",
-  "source": "https://pulse2.com/spacex-q3-revenue-surges-161-to-14-6-billion-as-super-intelligence-and-starlink-growth-accelerate/",
-  "kind": "rejected",
-  "target": "mono",
-  "old": null,
-  "new": 55,
-  "reason": "The quote only discloses nameplate GW, and the figure actually implied by SpaceX's SI revenue (~$18B per total GW of rent) is below, not above, the current mono — the proposed 55 is reached only through a chain of outside conversion factors and happens to equal the speed-limit cap, the same pattern rejected on 6 and 10 October."
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +26%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "10.2%",
-  "new": "9.3%",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-22",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "17.3",
-  "new": "16.7",
-  "reason": "Observed from source (2026-10-21).",
   "source": "https://www.cboe.com/tradable_products/vix/"
  }
 ]

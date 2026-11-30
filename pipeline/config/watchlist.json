@@ -291,6 +291,13 @@
    "kind": "html",
    "match": "/blog/insights/",
    "added": "2026-11-28"
+  },
+  {
+   "name": "Dario Amodei essays",
+   "url": "https://darioamodei.com/",
+   "kind": "html",
+   "match": "/",
+   "added": "2026-11-30"
   }
  ],
  "x_handles": [

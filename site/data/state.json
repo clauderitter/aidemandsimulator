@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T15:50:04.531Z",
+ "generated_at": "2026-11-30T19:42:00.397Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -69,14 +69,14 @@
    "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 4.2,
+   "value": 3.6,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-04-07",
-   "type": "reported",
-   "source": "https://metr.org/time-horizons/",
-   "updated": "2026-11-27",
+   "as_of": "2026-11-20",
+   "type": "estimate",
+   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "updated": "2026-11-30",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -828,7 +828,7 @@
     "checks": [
      "OUT: 2027Q4 $571B vs $600–1500B"
     ],
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   },
   {
@@ -875,7 +875,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   },
   {
@@ -1196,7 +1196,7 @@
      "ok: 2027Q4 $266B vs $225–340B",
      "ok: 2028Q4 $525B vs $395–675B"
     ],
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   },
   {
@@ -1522,9 +1522,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "auto": true,
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "id": "fms_tailrisk",
@@ -1551,12 +1551,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "16.4%",
-   "sub": "29 Nov 2026 · “AI bubble burst in 2026?”",
+   "value": "18.0%",
+   "sub": "30 Nov 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "auto": true,
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "id": "aaii",
@@ -1593,14 +1593,13 @@
   {
    "id": "nvda_short",
    "label": "Nvidia short interest",
-   "value": "1.21% of float",
-   "sub": "Nvidia short interest fell to 1.21% of float (279.58M shares, Oct 30 settlement) from 1.30% at the Oct 15 reading; days to cover 2.71, so positioning against the AI trade stays very light.",
+   "value": "1.32% of float",
+   "sub": "Short % of float rose to 1.32% (305.33M shares) at the Nov 13 settlement, up from 1.21% (279.58M) on Oct 30.",
    "src": "https://stockanalysis.com/stocks/nvda/statistics/",
-   "as_of": "2026-10-30",
+   "as_of": "2026-11-13",
    "auto": false,
-   "updated": "2026-11-15",
-   "cadence_days": 30,
-   "next_check": "2026-11-30"
+   "updated": "2026-11-30",
+   "cadence_days": 30
   },
   {
    "id": "h100_rental",
@@ -1670,12 +1669,12 @@
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "377bp",
-   "sub": "26 Nov 2026 · ICE BofA US high-yield spread (FRED); investment grade 99bp",
+   "value": "368bp",
+   "sub": "27 Nov 2026 · ICE BofA US high-yield spread (FRED); investment grade 97bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-11-26",
+   "as_of": "2026-11-27",
    "auto": true,
-   "updated": "2026-11-28"
+   "updated": "2026-11-30"
   },
   {
    "id": "vc_h1",
@@ -1704,9 +1703,9 @@
    "value": "+44% vs +24%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "auto": true,
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   }
  ],
  "frozen": [],
@@ -1820,9 +1819,16 @@
     "gObs": 0.3675,
     "gMod": 0.2116,
     "gap": 0.1559
+   },
+   {
+    "week": "2026-W49",
+    "date": "2026-11-30",
+    "gObs": 0.3675,
+    "gMod": 0.2141,
+    "gap": 0.1534
    }
   ],
-  "weeks_at_gap": 13,
+  "weeks_at_gap": 14,
   "fast_lane": true,
   "util0": 0.599
  }
