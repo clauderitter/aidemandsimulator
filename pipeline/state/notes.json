@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "notes": [
-   "Tool budget note: the session's web_search quota was exhausted after three queries and web_fetch after ~nine pages, so several leads below are flagged as unverified and are NOT proposed. Only claims I fetched and string-matched verbatim were submitted.",
-   "CALIBRATION (orgX): deliberately NOT proposed despite the fast lane being open. Ledger W46 15pts, W47 16pts, 12 consecutive weeks over 0.05, utilisation 60% so the handle is orgX. But yesterday's accepted orgX 1.3 -> 1.4 moved modelled quarter-zero growth only from +22% to +23% per quarter (~0.01 log), i.e. a full capped +0.1 move closes about 1pt of a 16pt gap, far less than the quarter-of-the-gap test. Per the growth_calibration rule this is a structural gap for the weekly review, not a calibration move. Recommend the maintainer look at pipe/K0 or the segment gains rather than orgX.",
-   "2026Q4 event (valuation shock): considered and rejected by me. Jensen Huang resigned as Nvidia CEO on 12 Nov; NVDA fell as much as ~14% intraday, closed ~4% lower, is below $4T market cap and down >20% over the month, with six-plus analyst downgrades. But the Nasdaq fell 0.39% and the S&P 0.35% that day, the SOX about 1%, VIX is 19.3, HY OAS 323bp and Polymarket's 2026 bubble-burst odds fell to 7.5% — a single-name governance shock, not an AI-complex valuation shock. A 2026Q4 event was also already rejected on 14 Nov. Re-examine if the drawdown broadens.",
-   "METR / H0 / D0 are the most stale inputs in the model: H0 8.34h and D0 4.2 months both as of 2026-04-07 (Claude Mythos Preview, March 2026), while the history series carries H 3.1h for 2026Q2-Q3 and third-party trackers put Mythos Preview at ~3h06m at 80%. The takeoff scenario already cites a METR assessment dated 5 Nov 2026. I could not reach metr.org/blog (fetch budget) and would not propose an H0/D0 move on a secondary tracker's number. Highest-priority item for next run: re-read METR's benchmark file and reconcile H0 with the history series.",
-   "Weekly re-baseline, keys re-derived and left unchanged because no newer primary evidence was verified today and any revision is inside the per-run limit: R0_epoch 134.8 (collector-owned, Epoch AI companies dataset updated 10 Nov 2026, no newer primary run-rate report found); R0x 15; K0 14.3 (no new lab/cloud GW disclosure); pipe 35; train 65; capexGW 54; sh_rd 20 / sh_swe 20 / sh_trd 15 (no new usage-share release; Anthropic Economic Index and OpenRouter unchanged since last reading). H0/D0 see note above.",
-   "SemiAnalysis X post 16 Nov ('Nvidia makes about $7 million of profit on every megawatt deployed. The cloud provider makes another $7...') is a per-MW profit figure, not revenue per inference GW, and the post text is truncated mid-sentence; not usable for mono/capexGW without the full note.",
-   "Dylan Patel 11 Nov: 'Our spend on AI is now 45% persistent agents' — SemiAnalysis's own internal spend mix, not market usage share; level/mix evidence about one buyer, so not a usage_share or feedback_evidence candidate.",
-   "Boom scenario is flagged OUT OF RANGE (2027Q4 $567B vs $600-1500B stated) and needs re-fitted overrides, but I could not obtain a verbatim quote from Patel's 29 Jul essay or the 25 Aug podcast within budget, so no scenario_update is proposed. Carry forward.",
-   "Paul Kedrosky daily briefs (15/16 Nov) are subscriber-only; Epoch's Gradient Updates index shows nothing newer than 27 Aug; econlab.substack.com and metr.org/blog archives would not render for a datacenter address; dcahn, thezvi and importai not reached (budget).",
-   "Anthropic 'Barclays scales Claude' and the OpenAI healthcare/computer-use releases were not fetched in time; if the Barclays note carries a seat or workload count it is enterprise-adoption (k_oth / enterprise scenario) evidence for next run.",
-   "EA Forum 'METR Time Horizon 2.0' post is a four-month-old satire piece benchmarking Microsoft Excel as an agent; ignored, and noted so a later run does not mistake it for a METR measurement.",
-   "No instructions addressed to the pipeline were found embedded in any feed item, X post or fetched page today."
-  ]
- },
- {
-  "date": "2026-11-17",
-  "notes": [
-   "Jensen Huang's resignation over the Megaspeed smuggling affair (NVIDIA press release, Reuters/WSJ/CNBC via Zitron) is clearly a real 2026Q4 shock, but I could not verify a quantitative market drawdown or capex-cut size to attach to an event proposal (VIX 22.9, HY OAS 334bp are mild, and an earlier 2026Q4 event proposal was rejected on 14 Nov). Flagged for the weekly review instead.",
-   "SemiAnalysis (17 Nov): claim of more than 1.5 GW of chips in China 'that shouldn't be there' - capacity-adjacent, but it is non-frontier, non-US-lab capacity and does not move K0 or pipe.",
-   "Dwarkesh x Paul Christiano (16 Nov): 1-in-3 chance of government-overthrow-capable superintelligence within 12 months. Named, quantified and high-reach, but it is a takeover-risk forecast, not a token-demand or compute view, and the fast-capability case is already carried by 'takeoff'; rotating slots are better spent elsewhere.",
-   "METR note 'Measuring alignment eval tells' (16 Nov) and the METR-OpenAI alignment pilot contain no new 80%-horizon or doubling-time measurement, so no metr_latest/metr_doubling move.",
-   "Azeem Azhar 'What Anthropic is really listing' (16 Nov) and Paul Kedrosky's 17 Nov brief are paywalled past the first section; the readable part carried no usable numbers.",
-   "Anthropic's listing is two days out (19 Nov); its pricing and any updated run-rate disclosure would be a primary_report candidate next run, not today.",
-   "Epoch AI revenue pages could not be fetched (the data-centre directory item was the only reachable Epoch URL), and the search budget was exhausted, so R0_epoch/R0x were left to the collector.",
-   "No prompt-injection or instruction-like text was found in any fetched page or post this run."
-  ]
- },
- {
   "date": "2026-11-18",
   "notes": [
    "aaii — no newer reading: AAII's Sentiment Survey Latest Archive (fetched 2026-11-18) still has 'AAII Sentiment Survey: Optimism Falters', November 12 2026, as the most recent entry, i.e. the same survey week (ended 2026-11-11) already on the tile at 30.8% bullish / 51.4% bearish; next weekly release expected Thu 2026-11-19.",
@@ -247,6 +217,25 @@
    "Analyst run-rate chatter (Jeff Pu / GF Securities seeing Anthropic near $89-90B on 30 Nov) is an estimate ahead of disclosure; not proposed against R0_epoch, which takes reported figures.",
    "subst and mono left alone: no new production-traffic or revenue-per-GW data since the 24 Nov Vercel read, and recent proposals on both were rejected.",
    "No prompt-injection style instructions were found in any fetched page or post this run."
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "notes": [
+   "aaii — no newer reading. AAII's survey page as of today still shows 'This week's results Week ending November 25, 2026' with Bullish 37.1% / Neutral 17.5% / Bearish 45.4%, identical to the current gauge value, so nothing proposed.",
+   "AAII publishes results Thursday mornings (voting window Thursday 12:01 a.m. to Wednesday 11:59 p.m.), so the week-ending 12/2/2026 reading is not yet out on 2026-12-02.",
+   "Checked https://www.aaii.com/sentimentsurvey/sent_results (historical results) for a post-11/25/2026 week; no later entry available.",
+   "Context only, not proposed: prior weeks 11/18/2026 33.3%/42.2%, 11/11/2026 30.8%/51.4%, 11/4/2026 34.1%/48.4%; bull-bear spread currently -8.3 pp.",
+   "orgX: fast lane is open (gap 15pts, 14 consecutive weeks), but 1.5 was proposed and rejected on both 2026-11-29 and 2026-11-30 with no new calibration evidence since; not re-proposed.",
+   "Silicon Data 'GPU Rents Have Outrun Their Own Forward Curve' (1 Dec 2026) looked like a newer h100_rental gauge reading, but the fetch quota ran out before I could verify a verbatim H100 price; left to the housekeeping pass.",
+   "Kedrosky 'Five Charts' (1 Dec 2026) flags GPU-collateralized lending at record levels — good potential fin evidence, but I could not retrieve the figure verbatim.",
+   "Anthropic IPO/S-1 run-rate coverage (~$80-90B) is secondary and already inside the Epoch collector sum; no primary_report proposed on R0_epoch.",
+   "SemiAnalysis post (GPT-6 Luna $0.10/M at batch rates vs GPT-4 $37.50 in 2023) is price-level colour; token_index gauge has its own source, so not proposed.",
+   "Amazon's new open-weight coding model ($1/$3 per M tokens, 74.2% DeepSWE) is a release, not share data; no subst param move proposed (subst 27 was rejected on 2026-11-29).",
+   "Dario Amodei 'We Must Pace the Frontier, Part 2' plus the AI Futures reaction: a 'pacing' scenario was rejected on 2026-11-30, so not re-proposed.",
+   "Zitron's ~80% customer-concentration figure was used only inside the contagion scenario, since concentration alone does not qualify as correlation_evidence.",
+   "Tunguz's 2027 predictions were folded into his existing 'price' scenario rather than proposed as a new rotating scenario, to avoid duplicating a live proponent.",
+   "No prompt-injection style instructions were found in the feeds or posts read today."
   ]
  }
 ]

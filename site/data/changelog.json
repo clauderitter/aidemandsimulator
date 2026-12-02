@@ -1,5 +1,122 @@
 [
  {
+  "date": "2026-12-02",
+  "source": "https://x.com/edzitron/status/2127935871861051730",
+  "kind": "rejected",
+  "target": "fin",
+  "old": null,
+  "new": 1.75,
+  "reason": "A single X post about one developer shopping high-teens debt for one OpenAI site is a term on one deal, not evidence that the build pace as a whole flexes more sharply with credit — consistent with the 12 Nov rejection of the Stargate loan-pricing proposal."
+ },
+ {
+  "date": "2026-12-02",
+  "source": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
+  "kind": "rejected",
+  "target": "scenario:rampconc",
+  "old": null,
+  "new": "Ramp Economics Lab, 30 Nov 2026: Sunday fell from 9.8% of weekly token usage in Q4 2025 to 6.3% in Q3 2026, matching card transactions (6.5%) — AI spend stays human-directed.",
+  "reason": "The weekend-usage finding describes when human-supervised token spend happens, not how much revenue per dollar of token spend is returned and re-spent, so it is not evidence for setting a software loop gain (k_swe)."
+ },
+ {
+  "date": "2026-12-02",
+  "source": "https://tomtunguz.com/2027-predictions/",
+  "kind": "rejected",
+  "target": "scenario:price",
+  "old": null,
+  "new": "Tunguz's 1 Dec 2026 2027 predictions: corporate AI sovereignty, local and encrypted inference by default for sensitive work, a frontier-class model on a phone, B200 rents $4.40 to $8.08 and doubling again.",
+  "reason": "A list of 2027 predictions that enterprises will bring weights in-house is a forecast rather than observed migration, and it carries no share figure to justify lifting subst from 36 to 40 or dropping Tunguz's own 'dollars may compound like copper' hedge."
+ },
+ {
+  "date": "2026-12-02",
+  "source": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+  "kind": "accepted",
+  "target": "scenario:contagion",
+  "old": "updated",
+  "new": "updated",
+  "reason": "The scenario's own proponent published a fresh, larger version of the same obligation arithmetic on 1 Dec 2026, so the basis is refreshed to the Fed FSR and S-1/Information figures actually quoted rather than the looser '>$1T of RPO at four clouds' wording."
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "D0",
+  "old": 3.6,
+  "new": 4.2,
+  "reason": "Rule: METR since-2023 doubling time 129 days ÷ 30.4 (latest frontier measurement 2026-04-07).",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "H0",
+  "old": 8.34,
+  "new": 9.84,
+  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 2 quarters to 2026Q4 at the current doubling rate.",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "18.0%",
+  "new": "10.1%",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "23.8",
+  "new": "19.3",
+  "reason": "Observed from source (2026-12-01).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "368bp",
+  "new": "360bp",
+  "reason": "Observed from source (2026-11-30).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "3.88%",
+  "new": "3.89%",
+  "reason": "Observed from source (2026-11-30).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.85%",
+  "new": "4.93%",
+  "reason": "Observed from source (2026-11-30).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-11-30",
   "source": "https://x.com/DarioAmodei/status/2127395811915145423",
   "kind": "accepted",
@@ -3481,122 +3598,5 @@
   "old": "38.7% / 41.6%",
   "new": "36.9% / 45.8%",
   "reason": "AAII's own weekly survey gives a one-week-fresher reading of the identical measure (week ending 21 Oct: bulls 36.9%, bears 45.8%, spread -8.9pp), so the gauge refreshes from its primary source."
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-24).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-24).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "8.9%",
-  "new": "9.7%",
-  "reason": "Observed from source (2026-10-24).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "19.0",
-  "new": "19.4",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "327bp",
-  "new": "340bp",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-24",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.13%",
-  "new": "4.96%",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-10-23",
-  "source": "https://dealroom.co/news/165147-blackstone-backs-18b-debt-deal-for-anthropics-ai-chips/",
-  "kind": "rejected",
-  "target": "fin",
-  "old": null,
-  "new": 1.4,
-  "reason": "A single $18B Anthropic chip-debt package, which the source itself describes as secured against long-term contracts and structured to manage risk, shows the scale of private credit in the buildout but not that build pace has become more sensitive to credit conditions than the 1.2 reading assumes."
- },
- {
-  "date": "2026-10-23",
-  "source": "https://stockanalysis.com/stocks/nvda/statistics/",
-  "kind": "accepted",
-  "target": "gauge:nvda_short",
-  "old": "1.27% of float",
-  "new": "1.34% of float",
-  "reason": "Same measure as the current tile — short interest as a share of float — from a fresher settlement (311.4M shares short, up from 294.2M, 1.34% of float, 2.75 days to cover), with the headline relabelled to match the existing unit."
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.3%",
-  "new": "8.9%",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-23",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "16.7",
-  "new": "19.0",
-  "reason": "Observed from source (2026-10-22).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
  }
 ]
