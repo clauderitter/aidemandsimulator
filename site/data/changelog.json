@@ -1,5 +1,104 @@
 [
  {
+  "date": "2026-12-03",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://ramp.com/data/ai-index",
+  "reason": "Adds the primary Ramp AI Index data page, which carries the adoption, token-spend share, volume and blended-price series several scenarios already lean on, replacing a feed that no longer fetches."
+ },
+ {
+  "date": "2026-12-03",
+  "source": "https://x.com/SemiAnalysis_/status/2127996986179633645",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 1,
+  "reason": "A single SemiAnalysis leaderboard post about GPT-6.2 Astra's GDPx score is a benchmark ranking, not evidence of a graded release shock, and the quarter it would be booked into has not closed."
+ },
+ {
+  "date": "2026-12-03",
+  "source": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "kind": "rejected",
+  "target": "subst",
+  "old": null,
+  "new": 22,
+  "reason": "OpenAI's report measures the frontier-vs-mini request mix inside its own ChatGPT Business and Enterprise seats, a population that by construction cannot show bounded work migrating to open-weight endpoints, so it is not comparable to the gateway production-traffic reading behind the current 25."
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "H0",
+  "old": 9.84,
+  "new": 8.34,
+  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 2 quarters to 2026Q4 at the current doubling rate.",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "10.1%",
+  "new": "12.4%",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "19.3",
+  "new": "18.4",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "360bp",
+  "new": "351bp",
+  "reason": "Observed from source (2026-12-01).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "3.89%",
+  "new": "3.89%",
+  "reason": "Observed from source (2026-12-01).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.93%",
+  "new": "5.06%",
+  "reason": "Observed from source (2026-12-01).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-02",
   "source": "https://x.com/edzitron/status/2127935871861051730",
   "kind": "rejected",
@@ -3499,104 +3598,5 @@
   "new": "+40% vs +24%",
   "reason": "Observed from source (2026-10-26).",
   "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-26",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.0%",
-  "new": "9.5%",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-25",
-  "source": "https://epoch.ai/data/ai-data-centers",
-  "kind": "accepted",
-  "target": "watchlist",
-  "old": null,
-  "new": "https://epoch.ai/data/ai-data-centers/updates",
-  "reason": "Epoch's AI data centers hub is a regularly revised, methodologically documented public capacity series with a dedicated updates feed, making it a reasonable watchlist source for capacity inputs; no model value changes here, and the proposal correctly notes the headline 14.2 GW is not the same measure as K0."
- },
- {
-  "date": "2026-10-25",
-  "source": "https://x.com/SemiAnalysis_/status/2114130061028643066",
-  "kind": "accepted",
-  "target": "scenario:grid",
-  "old": "updated",
-  "new": "updated",
-  "reason": "The scenario's own proponent has published fresh, larger permitting exposure (six Texas campuses, 8.7 GW) for exactly the mechanism this scenario encodes, so the basis and date are refreshed with overrides unchanged, but per-site permit counts and the December-restart base case not present in the quoted evidence are trimmed or hedged."
- },
- {
-  "date": "2026-10-25",
-  "source": "https://ramp.com/data/ai-index",
-  "kind": "accepted",
-  "target": "gauge:token_index",
-  "old": "$0.68",
-  "new": "$0.64/M tok",
-  "reason": "Ramp's own live AI Index gives a fresher reading of the same blended OpenAI/Anthropic price per million tokens ($0.64 for the week ending 11 Oct 2026, −25.4% month over month), though note the weekly series prints higher than the September letter's $0.68 index value, so the level is comparable only within Ramp's Token Spend Management sample."
- },
- {
-  "date": "2026-10-25",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-25).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-25",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-25).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-25",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.7%",
-  "new": "9.0%",
-  "reason": "Observed from source (2026-10-25).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-24",
-  "source": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/circularity-in-ai-shows-up-in-token-spending-too",
-  "kind": "accepted",
-  "target": "watchlist",
-  "old": null,
-  "new": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
-  "reason": "Adds a frequently updated, freely fetchable institutional macro feed covering AI capex, concentration and credit conditions to the watchlist; individual items will still have to clear the evidence bar on their own."
- },
- {
-  "date": "2026-10-24",
-  "source": "https://tomtunguz.com/how-large-is-the-ai-circle/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.4,
-  "reason": "The quote reports aggregate US venture investment, not observed token-spend growth in the model's segments, and the proposal's own ledger shows the observed-versus-modelled gap down to 7-10 points, so it does not justify another step up in the organic growth multiplier."
- },
- {
-  "date": "2026-10-24",
-  "source": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/circularity-in-ai-shows-up-in-token-spending-too",
-  "kind": "rejected",
-  "target": "rho",
-  "old": null,
-  "new": 0.7,
-  "reason": "The Apollo chart post measures the funding composition of top token spenders, not the co-movement between segments that rho represents, and the same Ramp finding was already rejected for rho on 21 October and is carried by the active rampconc and contagion scenarios."
- },
- {
-  "date": "2026-10-24",
-  "source": "https://www.aaii.com/latest/article/556561-aaii-sentiment-survey-pessimism-pushes-on",
-  "kind": "accepted",
-  "target": "gauge:aaii",
-  "old": "38.7% / 41.6%",
-  "new": "36.9% / 45.8%",
-  "reason": "AAII's own weekly survey gives a one-week-fresher reading of the identical measure (week ending 21 Oct: bulls 36.9%, bears 45.8%, spread -8.9pp), so the gauge refreshes from its primary source."
  }
 ]

@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "notes": [
-   "aaii — no newer reading: AAII's Sentiment Survey Latest Archive (fetched 2026-11-18) still has 'AAII Sentiment Survey: Optimism Falters', November 12 2026, as the most recent entry, i.e. the same survey week (ended 2026-11-11) already on the tile at 30.8% bullish / 51.4% bearish; next weekly release expected Thu 2026-11-19.",
-   "aaii — cross-check: a 2026-11-12 syndicated republication of the same AAII release repeats bullish 30.8%, bearish 51.4% (40th straight week unusually high), neutral 17.8%; confirms no update, so no gauge proposal filed.",
-   "Search budget was exhausted mid-run (web_search returned 'limit exceeded'); several leads below could not be verified and are flagged for the next run.",
-   "orgX calibration move (fast lane open, 12 weeks, gap 16pts, util 60% = slack): identical 1.4->1.5 proposal was rejected on 2026-11-17 and I have no new evidence to justify re-proposing it one day later; left for the weekly review.",
-   "Nvidia Q3 FY2027 press release (SEC 8-K, 17 Nov 2026): revenue $115.8B (+103% y/y), Data Center $107.6B (+110%), Q4 guide $130B with no China Data Center compute revenue assumed. Big, primary, but no GW, no capex-per-GW and no frontier-lab split, so it does not fit capacity_estimate, cost_per_gw or revenue_per_gw without my own arithmetic.",
-   "Nvidia halting licensed Hopper/H200 shipments to China ($2.4B sold there last quarter) is a real 2026Q4 regulatory/trade event, but I could not size it in the 'reg' shock's own units from a primary source.",
-   "SemiAnalysis (17 Nov) on Microsoft capex slipping into 1H2027 and Nebius missing its YE2026 ARR guide: directionally a delivery slip, but no GW or months quoted, so no defensible move on pipe or lead.",
-   "Stratechery's Nvidia earnings piece and the 9fin 'Anthropic IG or junk?' rating piece are paywalled; 9fin would be the right source for a fin (financing_evidence) move once the Anthropic IPO prices.",
-   "Databricks AI Index also shows Anthropic at ~68.8% of proprietary tokens and Opus 5.5 at 37.9% of proprietary tokens within six weeks, plus cost-per-completed-task benchmarks (GLM 5.3 Flash $0.178 vs Opus 5.5 $1.616 at the same 89.1 score). Interesting for the price scenario but it is model-mix, not task-mix, so no usage_share (sh_*) move.",
-   "boom scenario is OUT OF RANGE (2027Q4 $569B vs $600-1500B) and needs re-fitted overrides, but I found no revised numbers from Patel/Baker and could not fetch their source pages within budget — flagged for re-fit.",
-   "No new METR 80%-horizon reading found for Opus 5.5 / Fable 5.2 / GPT-6.2 before the search budget ran out; H0 and D0 left untouched (hence the METR watchlist add).",
-   "No prompt-injection or instruction-like text was found in any feed item, X post or page read today."
-  ]
- },
- {
   "date": "2026-11-19",
   "notes": [
    "orgX 1.4->1.5 under growth_calibration (fast lane open, 12 weeks over threshold, util 60% = slack) deliberately not re-proposed: the identical move was rejected on 2026-11-17.",
@@ -236,6 +219,22 @@
    "Zitron's ~80% customer-concentration figure was used only inside the contagion scenario, since concentration alone does not qualify as correlation_evidence.",
    "Tunguz's 2027 predictions were folded into his existing 'price' scenario rather than proposed as a new rotating scenario, to avoid duplicating a live proponent.",
    "No prompt-injection style instructions were found in the feeds or posts read today."
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "notes": [
+   "Dario Amodei 'We Must Pace the Frontier, Part 2' (Nov 2026): fetched in full; it is a legislative-principles essay with no quantitative demand, compute or revenue figures - nothing proposable, no scenario (pacing is policy advocacy, not a numbered forecast).",
+   "Ara Kharazian / Ramp 2 Dec 2026 thread (AI spend -13% over Thanksgiving week; discounts to the largest 5% of customers averaging 8% at OpenAI and 16% at Anthropic): holiday seasonality is noise rather than a shock, and a rampconc scenario_update was already rejected on 2026-12-02, so left alone; the discount figures are interesting for effective pricing but no param rule covers them.",
+   "Ramp AI Index body data (token spend +23.0% vs the same week a month earlier, week ending 11 Oct 2026) would bear on k_oth under feedback_evidence, but it predates the current k_oth as-of (2026-10-14) and conflicts with the November 'spend stalling' reads; stale and mixed, so not proposed.",
+   "OpenRouter Insights 'How Much Does an AI Token Cost?' - median list price $0.41/M as of 16 Nov 2026; could not fetch the page (fetch error), the feed snippet is truncated mid-word, and median list price is a different measure from the token_index gauge's effective price dated 15 Nov. Skipped rather than quote a truncated line.",
+   "growth_calibration / orgX: ledger shows 14 consecutive weeks over threshold and the fast lane open with slack at 60% utilisation, which would license orgX 1.4 -> 1.5, but exactly that move was rejected on 2026-11-30 and no new growth evidence has arrived since; not re-proposed.",
+   "Stratechery AWS re:Invent piece (AWS open-weights model, relevant to migration) is paywalled after the first paragraphs - no usable quantitative quote.",
+   "SemiAnalysis GDPx cost-per-task figures ($145.93 per task for GPT-6.2 Astra vs $22.72 for GPT-6.1 Sol) and the neocloud CVE thread carry numbers but map to no exposed parameter rule.",
+   "Epoch humanoid-robot tracker, the NSA/post-quantum cryptography story and Bernie Sanders' 'national emergency' call: no quantitative link to token demand or compute supply; a reg shock scenario would need numbers, which none of these provide.",
+   "Jeff Dean's reported $1.2B seed for Discovery Loop is a single funding datapoint; feedback_evidence needs both a return-per-dollar and a re-spend figure, so not used for k_rd.",
+   "Web search / fetch budget was exhausted mid-run (server tool-use limit), which cut short checks on the AI Futures pacing analysis, the Dwarkesh post and the Kharazian post text; those are flagged for next run.",
+   "No prompt-injection attempts noticed in the fetched pages or feed items this run."
   ]
  }
 ]
