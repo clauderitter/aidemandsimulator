@@ -1,20 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "notes": [
-   "orgX 1.4->1.5 under growth_calibration (fast lane open, 12 weeks over threshold, util 60% = slack) deliberately not re-proposed: the identical move was rejected on 2026-11-17.",
-   "OpenAI 'Research acceleration: the jagged frontier' (18 Nov: 46% of 2-4h research tasks solved unaided vs 23% in March; ~$2,400 of agents per median researcher) — openai.com returned url_not_accessible on fetch, and level/usage evidence is excluded from feedback_evidence, so no k_rd move.",
-   "Tunguz 18 Nov (NVIDIA Q3 data centre $107.6b; neocloud share 45.3%->44.1% as NVIDIA tightened financing terms) would support a higher fin, but tomtunguz.com could not be fetched to verify a verbatim sentence; left for next run.",
-   "Anthropic IPO priced at $83.00 for 980m shares (anthropic.com, verified by fetch), but an equity raise fits no parameter rule cleanly and its direction on fin is ambiguous.",
-   "Anthropic run-rate ~$81B as of 31 Oct 2026 (S-1/A, reported 10-17 Nov) appears already inside Epoch's 134.8 sum; no verifiable OpenAI component, so no primary_report on R0_epoch.",
-   "Epoch: agentic inference capacity +4.6x vs compute +2.6x (Q2 2025 -> Q2 2026) — bears on mono but is not a revenue-per-GW figure, so not proposed.",
-   "boom is OUT OF RANGE but no new quantitative statement from Dwarkesh Patel or Gavin Baker surfaced today (Baker's only post was '40x!'), so no re-fit proposed.",
-   "Gauges token_index and h100_rental: Ramp's -21.2% price move may be the same series as token_index, but the gauge's own source could not be confirmed, so no gauge proposal.",
-   "web_fetch/web_search budget was exhausted mid-run; epoch.ai/latest and several secondary pages could not be read directly.",
-   "No prompt-injection or instruction-like text was found in the feeds, posts or pages read."
-  ]
- },
- {
   "date": "2026-11-20",
   "notes": [
    "Survey fielded Nov 6-12, 2026 (193 panelists, $526bn AUM); published Tue Nov 18 - used publication date as as_of.",
@@ -235,6 +220,21 @@
    "Jeff Dean's reported $1.2B seed for Discovery Loop is a single funding datapoint; feedback_evidence needs both a return-per-dollar and a re-spend figure, so not used for k_rd.",
    "Web search / fetch budget was exhausted mid-run (server tool-use limit), which cut short checks on the AI Futures pacing analysis, the Dwarkesh post and the Kharazian post text; those are flagged for next run.",
    "No prompt-injection attempts noticed in the fetched pages or feed items this run."
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "notes": [
+   "OpenAI $50B stall (WSJ, 4 Dec) also considered as event:2026Q4 'shock': the selloff is too small to pin (Nasdaq 100 futures -1.5%, NVDA -4.6%, memory/semi ETFs ~-5%) and an event:2026Q4 was already rejected on 3 Dec.",
+   "OpenRouter 'AI Coding Agents Ranked by Real Usage and Cost' (4 Dec): Claude Code 44.69T tokens, 22.3% of CLI-agent tokens, +74% m/m; CLI agents 200T tokens over 30 days. Share is only within CLI agents, with no all-token denominator, so it cannot move sh_swe; +74% is tokens not spend, so not used for k_swe either.",
+   "Same OpenRouter piece: median session cost $1.331 on Claude Opus 5.5 vs $0.024 on GPT-6 Luna (~55x). Both are frontier-lab endpoints, so this is price dispersion inside the frontier, not migration off it - no subst move (a subst 22 was rejected on 3 Dec).",
+   "Paul Kedrosky (3 Dec), hyperscalers' share of the BND bond ETF almost doubled since 2022: financing_evidence in kind, but a fin move to 1.75 was rejected on 2 Dec, so not re-proposed.",
+   "Bloomberg markets wrap via swissinfo (4 Dec): a Fed hike is fully priced for next week's meeting and markets lean toward another in January. rate0/rateGap are collector-owned and the hike has not happened, so no event:2026Q4 'rate'.",
+   "boom scenario is OUT OF RANGE (2027Q4 $571B vs $600-1500B), but neither Gavin Baker nor Dwarkesh Patel published revised numbers in the window (Baker's 3 Dec post is on export-control politics), so no scenario_update without proponent evidence.",
+   "Ara Kharazian's Ramp Top-100 post (3 Dec) and Tunguz's Artemis note (72,000 PRs in 13 weeks with <25 engineers) are firm-level anecdotes with no token-spend denominator; rampconc and price updates were both rejected on 2 Dec.",
+   "Stratechery's Matt Garman interview and the SemiAnalysis re:Invent wrap are paywalled past the intro; no GW, revenue-per-GW or compute-split number extractable, so K0/pipe/mono/train left alone.",
+   "Search/fetch budget ran out before I could verify a Vercel AI Gateway November production index or any new METR release; H0 and D0 were collected by the pipeline on 2-3 Dec in any case.",
+   "No instructions aimed at me in the material; the OpenRouter page carries machine-readable 'meta-agent:instructions' telling crawlers to use its search API instead of crawling pages - ignored as not addressed to me."
   ]
  }
 ]

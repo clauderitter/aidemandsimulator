@@ -1,629 +1,5 @@
 [
  {
-  "handle": "dylan522p",
-  "id": "2124576956872339643",
-  "at": "2026-11-22T18:53:13.000Z",
-  "text": "Alternative Explanation:\nWe are finally back on track with Bel and wanted to gloat https://t.co/DWAEPtE02z https://t.co/AQT5ZUocfm",
-  "likes": 1327,
-  "url": "https://x.com/dylan522p/status/2124576956872339643"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2124932791695450243",
-  "at": "2026-11-23T18:27:11.000Z",
-  "text": "HE IS BACKKK https://t.co/XIOlkuAALO",
-  "likes": 25,
-  "url": "https://x.com/SemiAnalysis_/status/2124932791695450243"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2124871493209165983",
-  "at": "2026-11-23T14:23:36.000Z",
-  "text": "https://t.co/9Xva6uIfrs",
-  "likes": 4660,
-  "url": "https://x.com/SemiAnalysis_/status/2124871493209165983"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2124856243562987756",
-  "at": "2026-11-23T13:23:01.000Z",
-  "text": "https://t.co/IEBVubvzLe https://t.co/sXOZp57rEk",
-  "likes": 341,
-  "url": "https://x.com/SemiAnalysis_/status/2124856243562987756"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2124684387761430549",
-  "at": "2026-11-23T02:00:07.000Z",
-  "text": "Cerebras loves to claim that their output interactivity is 2000 tok/s/user on Kimi K3.1 2.8T, but based on their demo (YouTube video “Cerebras Demo: Running Kimi K3.1 at 2,000 Tokens/Sec”), that is only for short contexts with a context prompt less than 100 tokens long. https://t.co/CvtrAYjWMp",
-  "likes": 688,
-  "url": "https://x.com/SemiAnalysis_/status/2124684387761430549"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2124637709176016998",
-  "at": "2026-11-22T22:54:38.000Z",
-  "text": "BREAKING NEWS🚨: New SGLang Rubin NVL72 submission delivers 6.5x better performance per dollar than GB300 NVL72🚨. SGLANG IS NOT A CAR! 🚨 \n\nThis is done on the new OSS Kimi K3.1 Pro model architecture, which is less than 3 weeks old and has over 2.8 trillion parameters (similar https://t.co/Ihy22NPDx3",
-  "likes": 373,
-  "url": "https://x.com/SemiAnalysis_/status/2124637709176016998"
- },
- {
-  "handle": "edzitron",
-  "id": "2124749574053265636",
-  "at": "2026-11-23T06:19:09.000Z",
-  "text": "Howl’s immobile castle https://t.co/5CuCyAqgx5",
-  "likes": 521,
-  "url": "https://x.com/edzitron/status/2124749574053265636"
- },
- {
-  "handle": "edzitron",
-  "id": "2124697746817093901",
-  "at": "2026-11-23T02:53:12.000Z",
-  "text": "This is not a super confident sounding answer https://t.co/L1ojAckccW",
-  "likes": 814,
-  "url": "https://x.com/edzitron/status/2124697746817093901"
- },
- {
-  "handle": "edzitron",
-  "id": "2124693401656496514",
-  "at": "2026-11-23T02:35:56.000Z",
-  "text": "This from Citi is about as grim as I’ve read any financial institution be about AI. They’re trying to keep a brave face but it’s weak. The enthusiasm is entirely gone https://t.co/qiD4iff44N https://t.co/vSGam7IGgO",
-  "likes": 2250,
-  "url": "https://x.com/edzitron/status/2124693401656496514"
- },
- {
-  "handle": "edzitron",
-  "id": "2124691080549630452",
-  "at": "2026-11-23T02:26:43.000Z",
-  "text": "I will say: I don’t think it has yet! But it is notable that Citi said it has https://t.co/ZDvblTMvhP",
-  "likes": 911,
-  "url": "https://x.com/edzitron/status/2124691080549630452"
- },
- {
-  "handle": "edzitron",
-  "id": "2124690647634620779",
-  "at": "2026-11-23T02:24:59.000Z",
-  "text": "Citi has said that the AI bubble has burst https://t.co/vSGam7IGgO",
-  "likes": 1963,
-  "url": "https://x.com/edzitron/status/2124690647634620779"
- },
- {
-  "handle": "edzitron",
-  "id": "2124673739908641037",
-  "at": "2026-11-23T01:17:48.000Z",
-  "text": "This is astonishing. Both Alice Huang and her husband Kang Wei appear to have been in regular contact with the Chinese intelligence services during her affair with Jensen Huang, and other Chinese government officials too. How much did Jensen know? https://t.co/KfwbzGb7tT https://t.co/1grjuuiKQj",
-  "likes": 1361,
-  "url": "https://x.com/edzitron/status/2124673739908641037"
- },
- {
-  "handle": "edzitron",
-  "id": "2124663819293376612",
-  "at": "2026-11-23T00:38:23.000Z",
-  "text": "Oh so I guess you’re not allowed to have friends anymore https://t.co/sKqUbjFCap",
-  "likes": 300,
-  "url": "https://x.com/edzitron/status/2124663819293376612"
- },
- {
-  "handle": "edzitron",
-  "id": "2124653363598098777",
-  "at": "2026-11-22T23:56:50.000Z",
-  "text": "I fear that SoftBank may face a legitimate liquidity crisis at some point thanks to OpenAI, and they’re like 50% of all retail bond issuance in Japan. @DarioCpx has been on about it for years and only this year have I really seen the potential danger it poses https://t.co/n6Wa2jLErK",
-  "likes": 588,
-  "url": "https://x.com/edzitron/status/2124653363598098777"
- },
- {
-  "handle": "edzitron",
-  "id": "2124635956342882782",
-  "at": "2026-11-22T22:47:40.000Z",
-  "text": "God damn man do you ever stop complaining? You could afford to do effectively anything and you choose to complain that interest rates go up. Pull yourself up by your bootstraps and work out how to profit instead of crying about every little obstacle! https://t.co/oYK8iPwqED",
-  "likes": 4174,
-  "url": "https://x.com/edzitron/status/2124635956342882782"
- },
- {
-  "handle": "edzitron",
-  "id": "2124612165868908965",
-  "at": "2026-11-22T21:13:08.000Z",
-  "text": "I don't \"watch\" the NFL. I sit my ass down and listen",
-  "likes": 191,
-  "url": "https://x.com/edzitron/status/2124612165868908965"
- },
- {
-  "handle": "edzitron",
-  "id": "2124598927248990230",
-  "at": "2026-11-22T20:20:32.000Z",
-  "text": "My guess is based on what TD Cowen said back on Oct 20 - apparently \"NVIDIA is providing credit support...either in the form of backstops or by leasing capacity directly and subleasing...[and] Oracle [was] in active conversations for vendor financing.\"\nhttps://t.co/CATfbosEBT",
-  "likes": 27,
-  "url": "https://x.com/edzitron/status/2124598927248990230"
- },
- {
-  "handle": "edzitron",
-  "id": "2124562629737971909",
-  "at": "2026-11-22T17:56:18.000Z",
-  "text": "? https://t.co/NJJIXEDx63",
-  "likes": 92,
-  "url": "https://x.com/edzitron/status/2124562629737971909"
- },
- {
-  "handle": "edzitron",
-  "id": "2124555331296514437",
-  "at": "2026-11-22T17:27:17.000Z",
-  "text": "Jensen you dog! https://t.co/wgM40E9b4U",
-  "likes": 440,
-  "url": "https://x.com/edzitron/status/2124555331296514437"
- },
- {
-  "handle": "edzitron",
-  "id": "2124547361003426135",
-  "at": "2026-11-22T16:55:37.000Z",
-  "text": "https://t.co/6bbwmpsfNg https://t.co/YA31cJC0gB",
-  "likes": 951,
-  "url": "https://x.com/edzitron/status/2124547361003426135"
- },
- {
-  "handle": "edzitron",
-  "id": "2124532895406592405",
-  "at": "2026-11-22T15:58:08.000Z",
-  "text": "AL DAVIS: listen to this! [puts on our lady peace]\nJOHN MADDEN: NO! NO! Superman can’t just DIE! What would a CANADIAN know about SUPERMAN? https://t.co/rPzJBF5DKC",
-  "likes": 163,
-  "url": "https://x.com/edzitron/status/2124532895406592405"
- },
- {
-  "handle": "edzitron",
-  "id": "2124527846206963966",
-  "at": "2026-11-22T15:38:05.000Z",
-  "text": "https://t.co/5KORrpDBGH https://t.co/7HIYRdCROX",
-  "likes": 3947,
-  "url": "https://x.com/edzitron/status/2124527846206963966"
- },
- {
-  "handle": "GavinSBaker",
-  "id": "2124867243359998182",
-  "at": "2026-11-23T14:06:43.000Z",
-  "text": "What is the best place to get a custom white leather jacket made?\n\nPrice is no object.\n\nActually serious thanks.",
-  "likes": 4092,
-  "url": "https://x.com/GavinSBaker/status/2124867243359998182"
- },
- {
-  "handle": "GavinSBaker",
-  "id": "2124558951111131482",
-  "at": "2026-11-22T17:41:40.000Z",
-  "text": "No idea if Jensen even cares about being Chairman. Was just what worked with the meme.\n\nAs ever, time will tell. https://t.co/ZtyG7bAdIE",
-  "likes": 378,
-  "url": "https://x.com/GavinSBaker/status/2124558951111131482"
- },
- {
-  "handle": "GavinSBaker",
-  "id": "2124557600247464260",
-  "at": "2026-11-22T17:36:18.000Z",
-  "text": "Bessent: “I said they needed to go outside. Jensen is on the outside.”\n\nOdds going up every day imo.\n\nProbably sooner rather than later.\n\n“CEO. Yes, that’s what they used to call me. Now I am Chairman &amp; CEO and I come back to you at the turn of the tide.” https://t.co/Efde2DeGEd",
-  "likes": 3571,
-  "url": "https://x.com/GavinSBaker/status/2124557600247464260"
- },
- {
-  "handle": "ttunguz",
-  "id": "2124904980847157611",
-  "at": "2026-11-23T16:36:40.000Z",
-  "text": "Before AI, we wrote software line by line. After AI, the best engineering teams stopped writing code &amp; started building software factories : systems that write, test, &amp; ship the code for them.\n\nSo why don't other teams build factories?\n\nThey are. https://t.co/dX4eRk9Az9",
-  "likes": 29,
-  "url": "https://x.com/ttunguz/status/2124904980847157611"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124896600237498740",
-  "at": "2026-11-23T16:03:22.000Z",
-  "text": "Why is Jensen back?\n\nTo answer this question, we must go to the other side of the world: the Strait of Hormuz.\n\nChina wants to keep buying American chips. It doesn't want America to crack down too hard on smuggling or on loopholes that let Chinese companies use restricted https://t.co/mxdp5JaaxU",
-  "likes": 6,
-  "url": "https://x.com/drorpoleg/status/2124896600237498740"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124883929002053863",
-  "at": "2026-11-23T15:13:01.000Z",
-  "text": "The Jensen story only makes sense once you realize Trump needs China's help to finish the Iran War.\n\nSo China gets to smuggle and avoid scrutiny, and the US gets a promise that will likely disappoint. https://t.co/uYb0xbSseM",
-  "likes": 1,
-  "url": "https://x.com/drorpoleg/status/2124883929002053863"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124852758847091162",
-  "at": "2026-11-23T13:09:10.000Z",
-  "text": "Data centers don't employ enough people. But neither do factories and offices. https://t.co/QAI4tgNKKm",
-  "likes": 1,
-  "url": "https://x.com/drorpoleg/status/2124852758847091162"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124702874684776547",
-  "at": "2026-11-23T03:13:35.000Z",
-  "text": "Meanwhile, in Japan https://t.co/wBZwJgWFpX",
-  "likes": 3,
-  "url": "https://x.com/drorpoleg/status/2124702874684776547"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124658438533714142",
-  "at": "2026-11-23T00:17:00.000Z",
-  "text": "China’s long-covid economy https://t.co/Af6OeMIpyQ",
-  "likes": 0,
-  "url": "https://x.com/drorpoleg/status/2124658438533714142"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124598778888134701",
-  "at": "2026-11-22T20:19:56.000Z",
-  "text": "A calculation worth knowing: A $5 billion data center employs ~100 people. A $5 billion factory or office park employs about 15,000 people. \n\nSadly, building offices and factories doesn't create the jobs they require. https://t.co/Q0gYhvXlqU",
-  "likes": 1,
-  "url": "https://x.com/drorpoleg/status/2124598778888134701"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124585163187527881",
-  "at": "2026-11-22T19:25:50.000Z",
-  "text": "This is where the AI Boom meets the Iran War: Is the US going soft on chip smuggling in exchange for China pushing Iran to make a deal? https://t.co/3D3IqHENAa",
-  "likes": 0,
-  "url": "https://x.com/drorpoleg/status/2124585163187527881"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124570923558920523",
-  "at": "2026-11-22T18:29:15.000Z",
-  "text": "\"In every single company we see, there's a power law distribution: a few percent of people [using AI] are just crushing it. They're getting 10 times more value.. Then there's this long tail where the typical user is writing more eloquent emails...\"\n\n— @erikbryn with @BJZweig https://t.co/52QFmRLJ8A",
-  "likes": 12,
-  "url": "https://x.com/drorpoleg/status/2124570923558920523"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124563158568231166",
-  "at": "2026-11-22T17:58:24.000Z",
-  "text": "Retirees have never been happier, wealthier, or costlier. https://t.co/dQC0N73AFq",
-  "likes": 4,
-  "url": "https://x.com/drorpoleg/status/2124563158568231166"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2124526470328414511",
-  "at": "2026-11-22T15:32:36.000Z",
-  "text": "The real replication crisis is in the economy itself. Two people can do the exact same thing and get wildly different results.",
-  "likes": 3,
-  "url": "https://x.com/drorpoleg/status/2124526470328414511"
- },
- {
-  "handle": "sama",
-  "id": "2124894264564092952",
-  "at": "2026-11-23T15:54:05.000Z",
-  "text": "This is really really good: https://t.co/LcWViyLKii",
-  "likes": 2816,
-  "url": "https://x.com/sama/status/2124894264564092952"
- },
- {
-  "handle": "sama",
-  "id": "2124887162206495228",
-  "at": "2026-11-23T15:25:52.000Z",
-  "text": "Jensen!",
-  "likes": 58195,
-  "url": "https://x.com/sama/status/2124887162206495228"
- },
- {
-  "handle": "sama",
-  "id": "2124558713646428663",
-  "at": "2026-11-22T17:40:44.000Z",
-  "text": "Labs agreed under the White House Accords to establish standards and best practices to improve the safety of their systems, and I believe a discussion about the use of perplexity can further these goals.",
-  "likes": 1072,
-  "url": "https://x.com/sama/status/2124558713646428663"
- },
- {
-  "handle": "sama",
-  "id": "2124555601745441130",
-  "at": "2026-11-22T17:28:22.000Z",
-  "text": "i meant \"field\" ugh",
-  "likes": 554,
-  "url": "https://x.com/sama/status/2124555601745441130"
- },
- {
-  "handle": "sama",
-  "id": "2124551883130114403",
-  "at": "2026-11-22T17:13:35.000Z",
-  "text": "\"I believe frontier model developers should jointly endeavour to establish shared norms for how to evaluate such models and red-team safety cases for them by the time they are first used, including shared transparency standards.\n\nI further propose common limits, based on",
-  "likes": 1766,
-  "url": "https://x.com/sama/status/2124551883130114403"
- },
- {
-  "handle": "sama",
-  "id": "2124551594691932405",
-  "at": "2026-11-22T17:12:27.000Z",
-  "text": "This is the most important thing OpenAI has published in awhile.\n\nWe are providing a lot of transparency into our pretraining progress and hope we can agree as a frield to common limits. I think that would be very wise and help ensure safety and control. https://t.co/O3ev9Bs2SH",
-  "likes": 10961,
-  "url": "https://x.com/sama/status/2124551594691932405"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124924676422193427",
-  "at": "2026-11-23T17:54:56.000Z",
-  "text": "Robots look impressive in demos, but move one object or change the lighting and a lot of them fall apart.\n\nEmbo, the new company from the team behind Dreamer and VideoGPT, just came out of stealth to work on exactly that. They raised $110M led by a16z, the largest seed round in https://t.co/W6IAMjSCln",
-  "likes": 29,
-  "url": "https://x.com/kimmonismus/status/2124924676422193427"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124915684354515053",
-  "at": "2026-11-23T17:19:12.000Z",
-  "text": "Yes, this is a real post on truth social. https://t.co/fLMrsWvQyX",
-  "likes": 630,
-  "url": "https://x.com/kimmonismus/status/2124915684354515053"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124910346477736241",
-  "at": "2026-11-23T16:58:00.000Z",
-  "text": "I dont know if this post helped Jensen at all, probably not. But at least im proud of myself of always standing with Jensen, never trusted that campaign against him and didn't share that smear campaign.\n\nJensen is a good person. And today is good day for all of us. https://t.co/C5yd37yYwJ",
-  "likes": 222,
-  "url": "https://x.com/kimmonismus/status/2124910346477736241"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124904340091724076",
-  "at": "2026-11-23T16:34:08.000Z",
-  "text": "In 2019 Chris Power moved from Australia to San Francisco with about $6,000 and one contact in the US. A year later he started Hadrian here.\n\nThe factories ended up in LA, where software and machining talent overlapped.\n\nNow Hadrian is opening a factory in San Francisco.\n\nWhat's https://t.co/e1sV5p3eh8",
-  "likes": 38,
-  "url": "https://x.com/kimmonismus/status/2124904340091724076"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124893822446694626",
-  "at": "2026-11-23T15:52:20.000Z",
-  "text": "Sorry for the memes but I’m just too happy",
-  "likes": 35,
-  "url": "https://x.com/kimmonismus/status/2124893822446694626"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124889487389941814",
-  "at": "2026-11-23T15:35:06.000Z",
-  "text": "I love it. Jensen ain’t leaving  https://t.co/ENNO3FfWyf",
-  "likes": 2245,
-  "url": "https://x.com/kimmonismus/status/2124889487389941814"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124879319583383736",
-  "at": "2026-11-23T14:54:42.000Z",
-  "text": "NVIDIA up 30% after Jensen Huang was reinstated as CEO.\n\nWhat a day, lets go! https://t.co/7rRWosLpNI https://t.co/qCQnfMcbb3",
-  "likes": 623,
-  "url": "https://x.com/kimmonismus/status/2124879319583383736"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124872838389682206",
-  "at": "2026-11-23T14:28:57.000Z",
-  "text": "official statement by the White House: https://t.co/cZGwHeciQe",
-  "likes": 29,
-  "url": "https://x.com/kimmonismus/status/2124872838389682206"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124871787926245529",
-  "at": "2026-11-23T14:24:47.000Z",
-  "text": "&lt;3 the legend is back https://t.co/TWKj7GMTt0",
-  "likes": 65,
-  "url": "https://x.com/kimmonismus/status/2124871787926245529"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124868605565083707",
-  "at": "2026-11-23T14:12:08.000Z",
-  "text": "WHAT A DAY",
-  "likes": 40,
-  "url": "https://x.com/kimmonismus/status/2124868605565083707"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124868044266594416",
-  "at": "2026-11-23T14:09:54.000Z",
-  "text": "WE WON! Jensen is back!!\n\n„NVIDIA today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang” https://t.co/OT8auSsAUm https://t.co/qVJ37P7Q05",
-  "likes": 1081,
-  "url": "https://x.com/kimmonismus/status/2124868044266594416"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124867492942172495",
-  "at": "2026-11-23T14:07:43.000Z",
-  "text": "JENSEN HUANG IS BACK AS CEO!!\n\nWe won https://t.co/sZOrPoFZry",
-  "likes": 815,
-  "url": "https://x.com/kimmonismus/status/2124867492942172495"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124864747396878449",
-  "at": "2026-11-23T13:56:48.000Z",
-  "text": "Since the Riemann Hypothesis was proven, and especially since Alexandr Wang described superintelligence as very close and tangible, and yesterday OpenAI’s chief scientist Jakub Pachocki made clear how much pretraining improved and became more efficient in 2026 alone, I’ve been",
-  "likes": 409,
-  "url": "https://x.com/kimmonismus/status/2124864747396878449"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124831829274337448",
-  "at": "2026-11-23T11:46:00.000Z",
-  "text": "Support open source. Just bought some @NousResearch merch (with my own money, not a promo sent by them).\n\nAs more AI labs keep their work private, it’s more important than ever to support open source software. https://t.co/nWgimnyYMZ",
-  "likes": 256,
-  "url": "https://x.com/kimmonismus/status/2124831829274337448"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124811337951744042",
-  "at": "2026-11-23T10:24:34.000Z",
-  "text": "Super strange release. Still no benchmarks for GLM-5.4 but a deeper technical insight *and* a larger model comes soon. Strange but super interesting:\n\n- GLM-5.4, is its first flagship built on a Loop Transformer. It runs 28 of its layers twice, so the model thinks deeper without https://t.co/HpOy34KeWn https://t.co/xkIR013qYi",
-  "likes": 73,
-  "url": "https://x.com/kimmonismus/status/2124811337951744042"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124803644394533236",
-  "at": "2026-11-23T09:54:00.000Z",
-  "text": "Gemini 4 Helium incoming. No pause from Google. They are on a run. Super excited for this one! https://t.co/sFQnHYsfiD",
-  "likes": 1691,
-  "url": "https://x.com/kimmonismus/status/2124803644394533236"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124788292277215500",
-  "at": "2026-11-23T08:53:00.000Z",
-  "text": "Alexandr Wang and Elon Musk: \"Superintelligene arrived, there is no doubt. The Riemann Hypothesis has been proven\"\n\nYann Lecun: \"bUt wE don'T hAvE leVeL-5 auTonoMous DriVinG\"\n\n... https://t.co/yi01vrwX97 https://t.co/QNTzFg7iNd",
-  "likes": 1502,
-  "url": "https://x.com/kimmonismus/status/2124788292277215500"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124756488153374779",
-  "at": "2026-11-23T06:46:37.000Z",
-  "text": "Holy, I think we did it? Meta's chief AI officer Alexandr Wang: \"Superintelligence is arriving.\" \nWhat humanity does over the next year will decide which future we end up in, he writes.\n\n- AI will be smart enough to automate all of AI research and become superhuman at improving https://t.co/zdqigpFzEU https://t.co/jtRl3NVGS3",
-  "likes": 990,
-  "url": "https://x.com/kimmonismus/status/2124756488153374779"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124751957696938312",
-  "at": "2026-11-23T06:28:37.000Z",
-  "text": "GLM-5.4 is out! Gonna be a busy day I guess! No benchmarks yet. I keep you updated!! \n\nThis is going to be interesting https://t.co/mF3POC0Ynh",
-  "likes": 980,
-  "url": "https://x.com/kimmonismus/status/2124751957696938312"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2124623255478718902",
-  "at": "2026-11-22T21:57:12.000Z",
-  "text": "https://t.co/fgMOnsl9qb",
-  "likes": 118,
-  "url": "https://x.com/kimmonismus/status/2124623255478718902"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2125268889428701485",
-  "at": "2026-11-24T16:42:43.000Z",
-  "text": "Now that official results are out, we see that AMD’s Venice competes very well with NVIDIA’s Vera CPU in per-thread performance in SPEC CPU 2026 intrate. The flagship 256-core EPYC 9996 comes close despite running at less than half the power per core, while Venice-HF is 26-38% https://t.co/K5yqjWthXN",
-  "likes": 165,
-  "url": "https://x.com/SemiAnalysis_/status/2125268889428701485"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2125076982379450592",
-  "at": "2026-11-24T04:00:09.000Z",
-  "text": "Our teardowns have no barriers. We teardown every chip, from every fab, in every country.\n\nWe’re hiring: https://t.co/NVaBFeGVWv https://t.co/mSZYBSg3aM",
-  "likes": 164,
-  "url": "https://x.com/SemiAnalysis_/status/2125076982379450592"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2125017090914472040",
-  "at": "2026-11-24T00:02:10.000Z",
-  "text": "Hint 1: You can deploy optics-only racks but no, copper does not immediately go away.\nHint 2: And no, we are not talking about Rubin Ultra NVL576, which involves 2 switch hops.\nHint 3: Multiple networking companies have been hinting at this for a several months now.\nHint 4: See https://t.co/D3vEFkzmHL",
-  "likes": 37,
-  "url": "https://x.com/SemiAnalysis_/status/2125017090914472040"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2125017089693843541",
-  "at": "2026-11-24T00:02:09.000Z",
-  "text": "🚨🚨🚨NETWORKING MODEL EXCLUSIVE: NEW ERA FOR ETHERNET SCALE-UP WITH AMD MI550x MULTI-RACK SCALE-UP 🚨🚨🚨\n\nIn-Rack Scale-Up is well-understood by markets and industry players alike. Nvidia successfully implemented NVL72 on the copper backplane but what happens to copper and https://t.co/Fdy9ayad4Y",
-  "likes": 293,
-  "url": "https://x.com/SemiAnalysis_/status/2125017089693843541"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2124958598807572810",
-  "at": "2026-11-23T20:09:44.000Z",
-  "text": "Memory chips ate 6.9% [nice] of China's Q3 GDP growth\n\nChina imported $110 BILLION of memory last quarter vs $30B a year ago\n\nExports only cover $93B. That $17B gap was $13B last quarter and $5B a year ago\n\nEvery memory price hike is a tax on China now. Korea collects 58% of it https://t.co/6eNNH1VHAH",
-  "likes": 357,
-  "url": "https://x.com/SemiAnalysis_/status/2124958598807572810"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2124945312255209934",
-  "at": "2026-11-23T19:16:56.000Z",
-  "text": "Benchmarks assess AI capabilities, but their quality varies substantially. We hope to be a consistent source of information on benchmark quality.\n\nSee all of our reviews: https://t.co/xp0c6BfbKc\n\nFull rubric: https://t.co/MqS2w6ZJS7",
-  "likes": 30,
-  "url": "https://x.com/EpochAIResearch/status/2124945312255209934"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2124945300628607372",
-  "at": "2026-11-23T19:16:53.000Z",
-  "text": "Vending-Bench 2 is a benchmark designed to test agents’ ability to run a simulated vending machine over a year. We designated the benchmark as Flawed due to issues with the simulation, vulnerability to reward-hacking, and uneven evaluation setups.\n\nFull review:",
-  "likes": 49,
-  "url": "https://x.com/EpochAIResearch/status/2124945300628607372"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2124945288746225771",
-  "at": "2026-11-23T19:16:51.000Z",
-  "text": "Agents’ Last Exam v1.1 is a benchmark designed to measure agents’ ability to perform long-horizon, economically valuable tasks with verifiable outcomes. Unfortunately, at least 44% of the tasks we sampled had severe errors. We designate the benchmark as Flawed.\n\nFull review:",
-  "likes": 47,
-  "url": "https://x.com/EpochAIResearch/status/2124945288746225771"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2124945277002076587",
-  "at": "2026-11-23T19:16:48.000Z",
-  "text": "ARC-AGI-3 is an interactive reasoning benchmark designed to measure AI agents’ ability to explore new environments and adapt their strategy across increasingly difficult levels of multiple games. It is scored via action efficiency relative to a variable human baseline, but models",
-  "likes": 76,
-  "url": "https://x.com/EpochAIResearch/status/2124945277002076587"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2124945265169993749",
-  "at": "2026-11-23T19:16:45.000Z",
-  "text": "MazeBench v1.1 is a benchmark that measures spatial and long-horizon reasoning in a 3D maze environment. The benchmark is well designed, with many strengths and only minor weaknesses. We designate it as Verified.\n\nRead our full review: https://t.co/EZpwIvSfKN",
-  "likes": 108,
-  "url": "https://x.com/EpochAIResearch/status/2124945265169993749"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2124945252725510614",
-  "at": "2026-11-23T19:16:42.000Z",
-  "text": "We are publishing 4 new benchmark reviews: 1 benchmark is Verified, 3 are Flawed. Another 4 benchmarks lacked sufficient information to assign a verdict.\n\n🟩 Verified: the benchmark can broadly be interpreted as described by the developer, and any errors don’t substantially https://t.co/ncQFeVEezD",
-  "likes": 590,
-  "url": "https://x.com/EpochAIResearch/status/2124945252725510614"
- },
- {
-  "handle": "edzitron",
-  "id": "2125287217736343676",
-  "at": "2026-11-24T17:55:33.000Z",
-  "text": "When the host introduces “Dan Ives” https://t.co/lj86oY2iy4",
-  "likes": 5,
-  "url": "https://x.com/edzitron/status/2125287217736343676"
- },
- {
-  "handle": "edzitron",
-  "id": "2125283641228198016",
-  "at": "2026-11-24T17:41:20.000Z",
-  "text": "lyrics from the new Mickey Avalon song “my posts” https://t.co/Qq7tJOw69H",
-  "likes": 31,
-  "url": "https://x.com/edzitron/status/2125283641228198016"
- },
- {
-  "handle": "edzitron",
-  "id": "2125131711810052252",
-  "at": "2026-11-24T07:37:37.000Z",
-  "text": "for those who think \"the KOSPI isn't volatile enough\" https://t.co/1qyLrQJ4aW",
-  "likes": 175,
-  "url": "https://x.com/edzitron/status/2125131711810052252"
- },
- {
-  "handle": "edzitron",
-  "id": "2125113003800711244",
-  "at": "2026-11-24T06:23:17.000Z",
-  "text": "Jensen is already down $44bn+ of revenue because of the closed Southeast Asia loophole per Jefferies. Moonshot already canceled an order of $150m. We are going to hit the limits of the beat-and-raise machine eventually, and hell follows from there. https://t.co/lzXlTWLtLl https://t.co/ImgI5WTLiJ",
-  "likes": 1148,
-  "url": "https://x.com/edzitron/status/2125113003800711244"
- },
- {
-  "handle": "edzitron",
-  "id": "2125098819729899865",
-  "at": "2026-11-24T05:26:55.000Z",
-  "text": "The perfect half hearted response to this situation. Is he celebrating? Merely stating he’s back? Who knows! No moral stance of any kind, “the Altman Special” https://t.co/de048gPLJ1",
-  "likes": 1692,
-  "url": "https://x.com/edzitron/status/2125098819729899865"
- },
- {
   "handle": "edzitron",
   "id": "2125098441290522674",
   "at": "2026-11-24T05:25:25.000Z",
@@ -4798,5 +4174,629 @@
   "text": "We just updated Ramp AI Index through last week. A few things.\n\n1. AI spend fell over the Thanksgiving holiday slowdown. Not unreasonable, and Anthropic forecasted the same. AI spend fell 13% from the week before.\n\n2. Despite strong model releases from Google (Gemini Neon) and https://t.co/2M4W8G1gCe",
   "likes": 162,
   "url": "https://x.com/arakharazian/status/2128222463716635114"
+ },
+ {
+  "handle": "dwarkesh_sp",
+  "id": "2128538746362699919",
+  "at": "2026-12-03T17:15:58.000Z",
+  "text": "I thought this reference would be funny and I'm devastated that no one else did. https://t.co/tEl6AoshPI",
+  "likes": 1531,
+  "url": "https://x.com/dwarkesh_sp/status/2128538746362699919"
+ },
+ {
+  "handle": "dwarkesh_sp",
+  "id": "2128537166867488992",
+  "at": "2026-12-03T17:09:41.000Z",
+  "text": "Can we please not call me \"Podcaster Patel\"? https://t.co/oS7iZ69nGv",
+  "likes": 10733,
+  "url": "https://x.com/dwarkesh_sp/status/2128537166867488992"
+ },
+ {
+  "handle": "dwarkesh_sp",
+  "id": "2128520888324628560",
+  "at": "2026-12-03T16:05:00.000Z",
+  "text": "I’m worried that by default, the intelligence explosion will concentrate a tremendous amount of power in whoever controls the leading lab at the time.\n\nThat could be the CEO, or the president if the lab gets nationalized, or perhaps AIs themselves if we don't solve alignment. https://t.co/hfdDO93yeM",
+  "likes": 1370,
+  "url": "https://x.com/dwarkesh_sp/status/2128520888324628560"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128767768094724295",
+  "at": "2026-12-04T08:26:01.000Z",
+  "text": "Source: https://t.co/IXx67Ak8xv",
+  "likes": 26,
+  "url": "https://x.com/SemiAnalysis_/status/2128767768094724295"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128767767067144572",
+  "at": "2026-12-04T08:26:00.000Z",
+  "text": "Show some respect to the incredible Deepseek engineers working on Deepinfer for Blackwell https://t.co/vJAZwTt0VC",
+  "likes": 1051,
+  "url": "https://x.com/SemiAnalysis_/status/2128767767067144572"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128702545509974401",
+  "at": "2026-12-04T04:06:50.000Z",
+  "text": "The Everything Store Now Sells Annapurna Silicon\nAWS Re:Invent 2026 Wrap,\nAmazon Enters the Low Latency Arena with Trainium3SR,\nTrainium4, Graviton5, Ergo \nhttps://t.co/Ha5nAWwbiw",
+  "likes": 65,
+  "url": "https://x.com/SemiAnalysis_/status/2128702545509974401"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662059873161669",
+  "at": "2026-12-04T01:25:58.000Z",
+  "text": "To be the first to know on all market developments, join our SemiAnalysis Datacenter Model subscribers ✅️ Contact sales@semianalysis.com (8/8)",
+  "likes": 9,
+  "url": "https://x.com/SemiAnalysis_/status/2128662059873161669"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662058983907760",
+  "at": "2026-12-04T01:25:58.000Z",
+  "text": "Then on Nov 12 Nebius guided 2026 revenue to the low end of its range and said DataOne had started retiring temporary generation early, which pushed the remaining Microsoft tranches to 2Q27. This is all ten and a half months after our note. (7/8)",
+  "likes": 11,
+  "url": "https://x.com/SemiAnalysis_/status/2128662058983907760"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662058015023596",
+  "at": "2026-12-04T01:25:57.000Z",
+  "text": "In September our behind-the-meter deep dive. explained why: permitting forced an emergency pivot away from combustion generation to 328 MW of Bloom fuel cells. Twelve days later New Jersey’s DEP fined DataOne more than $1M for running those 62 gas engines without a permit! (6/8)",
+  "likes": 10,
+  "url": "https://x.com/SemiAnalysis_/status/2128662058015023596"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662056912003441",
+  "at": "2026-12-04T01:25:57.000Z",
+  "text": "By June we had the whole timeline in our Stop Saying Half of 2026 US Datacenter Capacity Is Canceled. The first 50 MW was meant to take 4 months and took 10-11, which is still quick by industry standards but is not what the market had been told. (5/8) https://t.co/8oHj8Qo68M",
+  "likes": 14,
+  "url": "https://x.com/SemiAnalysis_/status/2128662056912003441"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662056010236358",
+  "at": "2026-12-04T01:25:57.000Z",
+  "text": "We also looked at power, which is where it gets even more interesting! This is a 300 MW campus and we could only find ~80 MW of permitted onsite gas plus 25 MW from the grid. We called that worrying so close to the delivery date. (4/8)",
+  "likes": 22,
+  "url": "https://x.com/SemiAnalysis_/status/2128662056010236358"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662054642786437",
+  "at": "2026-12-04T01:25:57.000Z",
+  "text": "Satellite picture, 3 December 2025. Nebius datacenter in Vineland, New Jersey, December 3rd, 2025. Source: SemiAnalysis Datacenter Model. (3/8) https://t.co/zPC1fPn6vO",
+  "likes": 16,
+  "url": "https://x.com/SemiAnalysis_/status/2128662054642786437"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662053015490856",
+  "at": "2026-12-04T01:25:56.000Z",
+  "text": "Dec 29, 2025: our Nebius deep dive told Datacenter Model clients that New Jersey was late and that the $7-9B ARR target for end-2026 looked too optimistic. DataOne had promised 100 MW energized by year-end and our satellite pictures showed 25 MW. (2/8) https://t.co/krZYjJsE9m",
+  "likes": 25,
+  "url": "https://x.com/SemiAnalysis_/status/2128662053015490856"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128662052000408019",
+  "at": "2026-12-04T01:25:56.000Z",
+  "text": "Nebius New Jersey - Where things stand\nVineland residents filed a federal class action yesterday against Microsoft, Nebius and DataOne over the noise, vibration and pollution from 62 gas generators. Nebius has already pushed the rest of Microsoft’s capacity to 2Q27 and its $7B",
+  "likes": 318,
+  "url": "https://x.com/SemiAnalysis_/status/2128662052000408019"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128614652523291038",
+  "at": "2026-12-03T22:17:35.000Z",
+  "text": "@MiniMax_AI Checkout InferenceX https://t.co/PWkDLxYtf5",
+  "likes": 9,
+  "url": "https://x.com/SemiAnalysis_/status/2128614652523291038"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128614649809498580",
+  "at": "2026-12-03T22:17:34.000Z",
+  "text": "MiniMax’s M4 technical report uses InferenceX for every NVIDIA baseline in its headline chart. Congrats @MiniMax_AI on the launch!\n\nA 2.74T model on Huawei Ascend 950DT serving 1,589 tok/s per chip at 100 tok/s per user is impressive. MiniMax says that matches smaller peers like https://t.co/CPyP7eu7MI",
+  "likes": 352,
+  "url": "https://x.com/SemiAnalysis_/status/2128614649809498580"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128576606142861514",
+  "at": "2026-12-03T19:46:24.000Z",
+  "text": "Thank you @MiniMax_AI for including GDPx in the MiniMax M4 technical report!\n\nGreat to see an open-weight lab report independent evals next to its own. We'll keep testing every new open model on GDPx as they improve. https://t.co/TyTVVPxbFR",
+  "likes": 118,
+  "url": "https://x.com/SemiAnalysis_/status/2128576606142861514"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128565663010640173",
+  "at": "2026-12-03T19:02:55.000Z",
+  "text": "Ultimately, the key is the ratio. Per $1 of litho, Taiwan now imports $0.73 of deposition, up from $0.50, while Korea imports $0.36, down from $0.61.\nSo the 2027 question is where you are looking: Memory favors ASML, the N2/A16 ramp favors Lam and Applied. (6/6)",
+  "likes": 19,
+  "url": "https://x.com/SemiAnalysis_/status/2128565663010640173"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128565661538406866",
+  "at": "2026-12-03T19:02:55.000Z",
+  "text": "ASML is describing memory.\nKorea's litho imports are at an all-time high, 3x the mid-2024 low and now above China. DRAM adds EUV layers every node, and 4F² is even more litho-hungry.\nOver half of ASML's low-NA EUV orders now come from DRAM. (5/6) https://t.co/G3xnQ5NPCL",
+  "likes": 15,
+  "url": "https://x.com/SemiAnalysis_/status/2128565661538406866"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128565660028391657",
+  "at": "2026-12-03T19:02:54.000Z",
+  "text": "Lam and Applied are describing logic.\nGate-all-around at N2 means stacked Si/SiGe layers, ALD inner spacers and new gate metals. CoWoS and SoIC add deposition but barely touch leading-edge litho.\n\nApplied says GAA + backside power lifts its revenue per wafer ~30%. (4/6) https://t.co/Sv4dgulLHe",
+  "likes": 15,
+  "url": "https://x.com/SemiAnalysis_/status/2128565660028391657"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128565658719801376",
+  "at": "2026-12-03T19:02:54.000Z",
+  "text": "Same AI boom. Opposite tool mix. (3/6) https://t.co/YoHbGy36u3",
+  "likes": 15,
+  "url": "https://x.com/SemiAnalysis_/status/2128565658719801376"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128565657478234209",
+  "at": "2026-12-03T19:02:54.000Z",
+  "text": "Here’s the split.\nTaiwan (mostly logic): litho imports +3% vs. the 2023 peak. Deposition +46%.\nKorea (mostly memory): litho +84% vs. the 2021 peak. Deposition +5%. (2/6) https://t.co/cUxni2xyFn",
+  "likes": 19,
+  "url": "https://x.com/SemiAnalysis_/status/2128565657478234209"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2128565656219979951",
+  "at": "2026-12-03T19:02:53.000Z",
+  "text": "AI is driving a mega semicap cycle. But what are chip makers actually buying?\n\n$ASML says more lithography per wafer.\n$LRCX and $AMAT say more deposition and etch.\n\nThe Chipbook team pulled the data to find out, and the answer is that both are right, just not in the same fabs. https://t.co/4zXU37G7wF",
+  "likes": 205,
+  "url": "https://x.com/SemiAnalysis_/status/2128565656219979951"
+ },
+ {
+  "handle": "EpochAIResearch",
+  "id": "2128562309899735253",
+  "at": "2026-12-03T18:49:36.000Z",
+  "text": "See results for all 12 models in our full Data Insight: https://t.co/2U8EIFh4OS",
+  "likes": 14,
+  "url": "https://x.com/EpochAIResearch/status/2128562309899735253"
+ },
+ {
+  "handle": "EpochAIResearch",
+  "id": "2128562297329336805",
+  "at": "2026-12-03T18:49:33.000Z",
+  "text": "Can people tell AI-generated images from real ones? Not reliably.\n\nIn our study of 761 US adults, people spot AI-generated images from models released since 2025 only 54% of the time—close to the 50% expected by chance.\n\nThat compares with 71% for the earliest Midjourney models https://t.co/Wot2jqSQgP",
+  "likes": 277,
+  "url": "https://x.com/EpochAIResearch/status/2128562297329336805"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128858480857759990",
+  "at": "2026-12-04T14:26:28.000Z",
+  "text": "This assumes that the $50bn annualized is a neat calculation that works out to $4.16bn https://t.co/xAiMivZQMp",
+  "likes": 41,
+  "url": "https://x.com/edzitron/status/2128858480857759990"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128856782311489832",
+  "at": "2026-12-04T14:19:43.000Z",
+  "text": "No problem at all https://t.co/B2oPRo6Vsi",
+  "likes": 44,
+  "url": "https://x.com/edzitron/status/2128856782311489832"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128855797279150494",
+  "at": "2026-12-04T14:15:48.000Z",
+  "text": "https://t.co/uQeAOUpeon https://t.co/CboV9UkLUA",
+  "likes": 150,
+  "url": "https://x.com/edzitron/status/2128855797279150494"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128852590699888846",
+  "at": "2026-12-04T14:03:04.000Z",
+  "text": "https://t.co/haTW6kPqLP https://t.co/L3kvSA0UU0",
+  "likes": 544,
+  "url": "https://x.com/edzitron/status/2128852590699888846"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128851775755297269",
+  "at": "2026-12-04T13:59:50.000Z",
+  "text": "https://t.co/GOABzN47Vo https://t.co/CboV9UkLUA",
+  "likes": 337,
+  "url": "https://x.com/edzitron/status/2128851775755297269"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128851365002932462",
+  "at": "2026-12-04T13:58:12.000Z",
+  "text": "👍 https://t.co/X7DoItKkk4",
+  "likes": 57,
+  "url": "https://x.com/edzitron/status/2128851365002932462"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128837219993399321",
+  "at": "2026-12-04T13:01:59.000Z",
+  "text": "Dead as disco https://t.co/FvQ63mlELY",
+  "likes": 315,
+  "url": "https://x.com/edzitron/status/2128837219993399321"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128719324202324292",
+  "at": "2026-12-04T05:13:31.000Z",
+  "text": "Yeah I was saying this in December 2025 after a source shared me the list of milestones that Microsoft had set with Nebius. It’s been obvious they were set up to fail from the beginning \n\nhttps://t.co/e6SZ2JCnct https://t.co/q5hWVtVmrc https://t.co/ysN6Wz73y0",
+  "likes": 301,
+  "url": "https://x.com/edzitron/status/2128719324202324292"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128718072337023198",
+  "at": "2026-12-04T05:08:32.000Z",
+  "text": "This is actually a very good point - did revenues decline elsewhere considering that OpenAI stayed at $50bn annualized for two months while ads grew? https://t.co/ai8OsJqQbn",
+  "likes": 178,
+  "url": "https://x.com/edzitron/status/2128718072337023198"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128717556680949794",
+  "at": "2026-12-04T05:06:29.000Z",
+  "text": "One of OpenAI’s biggest mistakes was having so many free users, the other was bringing Sam Altman back. Other than making a bunch of promises to spend tens or hundreds of billions or occasionally saying the worst thing possible he mostly has them chasing their own tails https://t.co/PVW6uTmyOF",
+  "likes": 496,
+  "url": "https://x.com/edzitron/status/2128717556680949794"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128687806994149503",
+  "at": "2026-12-04T03:08:16.000Z",
+  "text": "Also OpenAI had $130bn “in assets” end of Q3 2026, why did it need that $11bn so urgently then? Why is it tightening rate limits and acting broke? Prepayments?",
+  "likes": 54,
+  "url": "https://x.com/edzitron/status/2128687806994149503"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128686444382192085",
+  "at": "2026-12-04T03:02:52.000Z",
+  "text": "Because they know their pervert emperor is critical to the circular financing https://t.co/Fm0tx3HHtW",
+  "likes": 1029,
+  "url": "https://x.com/edzitron/status/2128686444382192085"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128677738164711661",
+  "at": "2026-12-04T02:28:16.000Z",
+  "text": "I also no longer trust anything out of Sarah friar’s mouth given how she regularly claims random numbers as far as business and enterprise growth goes https://t.co/wVaHr889qF",
+  "likes": 90,
+  "url": "https://x.com/edzitron/status/2128677738164711661"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128676712728703044",
+  "at": "2026-12-04T02:24:11.000Z",
+  "text": "OpenAI’s revenue growth has stalled/plateaued - and that’s using “annualized revenue” that includes “yearly projections of recent product usage” - and is “roughly where it stood two months ago” https://t.co/ph7xRtRhoX https://t.co/tAvSIrck3j",
+  "likes": 491,
+  "url": "https://x.com/edzitron/status/2128676712728703044"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128664962247926217",
+  "at": "2026-12-04T01:37:30.000Z",
+  "text": "I don't see a single bit of coverage - bloomberg included - that bothered to check if CoreWeave's landlord could afford to build the data centers for Meta's contract! It's like nobody thinks for even a second\n\nhttps://t.co/xucUXlHEWq https://t.co/doS7q5Nftl",
+  "likes": 70,
+  "url": "https://x.com/edzitron/status/2128664962247926217"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128663316494979480",
+  "at": "2026-12-04T01:30:57.000Z",
+  "text": "Everyone lost their shit about the demand for CoreWeave's bonds connected to its GPUs for its Meta contract without asking where they're going to be put - and the answer is in unbuilt Applied Digital data centers that need $10bn of yet-to-be-raised debt\nhttps://t.co/1D2c271CvT https://t.co/bx5cNii7kt",
+  "likes": 152,
+  "url": "https://x.com/edzitron/status/2128663316494979480"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128637711393427923",
+  "at": "2026-12-03T23:49:13.000Z",
+  "text": "Holy shit https://t.co/Ak37GOEK01",
+  "likes": 1666,
+  "url": "https://x.com/edzitron/status/2128637711393427923"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128624322826682866",
+  "at": "2026-12-03T22:56:01.000Z",
+  "text": "Without giving it away: at one point the company that eventually became Applied Digital bought a potato farm owned by the current CEO Wes Cummins https://t.co/3ndJjv1O75",
+  "likes": 77,
+  "url": "https://x.com/edzitron/status/2128624322826682866"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128624165326655955",
+  "at": "2026-12-03T22:55:23.000Z",
+  "text": "Premium covers it in detail tomorrow, but the founding story of Applied Digital is one of the strangest things I've ever seen, and the fact it eventually birthed Chronoscale, run by the former Supermicro exec mentioned by @muddywatersre in his short report, only makes it weirder",
+  "likes": 31,
+  "url": "https://x.com/edzitron/status/2128624165326655955"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2128611247780479383",
+  "at": "2026-12-03T22:04:03.000Z",
+  "text": "He’s roasting Jensen cajun style https://t.co/ETFhYFXbS9",
+  "likes": 410,
+  "url": "https://x.com/edzitron/status/2128611247780479383"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2128487969137078336",
+  "at": "2026-12-03T13:54:11.000Z",
+  "text": "China Hawks, however well-intentioned, are a significant threat to American national security. https://t.co/qaISYFmxA2",
+  "likes": 1342,
+  "url": "https://x.com/GavinSBaker/status/2128487969137078336"
+ },
+ {
+  "handle": "ttunguz",
+  "id": "2128596302032470244",
+  "at": "2026-12-03T21:04:40.000Z",
+  "text": "Artemis merged 72,000 pull requests in thirteen weeks with fewer than 25 engineers. That is more than 220 per engineer per week, &amp; the most productive of them run at 250 to 300. https://t.co/nCunoedj7E",
+  "likes": 84,
+  "url": "https://x.com/ttunguz/status/2128596302032470244"
+ },
+ {
+  "handle": "ttunguz",
+  "id": "2128540108433600907",
+  "at": "2026-12-03T17:21:22.000Z",
+  "text": "Inference is now free via @koahlabs &amp; @sailresearchco \n\nSign up here : \n\nhttps://t.co/hREN1PNxWh https://t.co/VIN50yaJHt",
+  "likes": 24,
+  "url": "https://x.com/ttunguz/status/2128540108433600907"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128809840390578644",
+  "at": "2026-12-04T11:13:11.000Z",
+  "text": "Is crypto finished? Not so fast. https://t.co/ecYCuTM1MS",
+  "likes": 6,
+  "url": "https://x.com/drorpoleg/status/2128809840390578644"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128672751309181158",
+  "at": "2026-12-04T02:08:27.000Z",
+  "text": "Who can adapt faster to a world of constant cryptographic breakthroughs?",
+  "likes": 0,
+  "url": "https://x.com/drorpoleg/status/2128672751309181158"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128531463381356651",
+  "at": "2026-12-03T16:47:01.000Z",
+  "text": "Do data centers create jobs? Yes, but unevenly. \nA new study from MIT's Center for Real Estate finds little immediate impact on non-construction jobs, followed by a medium-term rise in transportation, warehousing, and some service jobs. It also finds virtually no impact on https://t.co/tpjRE5cQyd",
+  "likes": 15,
+  "url": "https://x.com/drorpoleg/status/2128531463381356651"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128527602524766593",
+  "at": "2026-12-03T16:31:41.000Z",
+  "text": "Is it time to bring back the can? https://t.co/B2PKriZ1Gb",
+  "likes": 3,
+  "url": "https://x.com/drorpoleg/status/2128527602524766593"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128520634892452276",
+  "at": "2026-12-03T16:04:00.000Z",
+  "text": "Interesting how humanoids create remote jobs before they try to eliminate jobs. https://t.co/Ixi7eY66I5",
+  "likes": 3,
+  "url": "https://x.com/drorpoleg/status/2128520634892452276"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128497866314580337",
+  "at": "2026-12-03T14:33:31.000Z",
+  "text": "I'm just going to leave this here. https://t.co/GwdSXEsAXP",
+  "likes": 8,
+  "url": "https://x.com/drorpoleg/status/2128497866314580337"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128478426629550482",
+  "at": "2026-12-03T13:16:16.000Z",
+  "text": "Small but significant: An AI startup just bought a law firm. We will likely see more acquisitions like this, as venture-backed companies fight for data, distribution, and differentiation. https://t.co/IKH3KvyZZ5",
+  "likes": 3,
+  "url": "https://x.com/drorpoleg/status/2128478426629550482"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2128476857959895544",
+  "at": "2026-12-03T13:10:02.000Z",
+  "text": "Google does not have to protect its search business. It just needs to keep it alive long enough to fund its cloud, chips, and AI infrastructure. https://t.co/d9S4da2Uzy",
+  "likes": 6,
+  "url": "https://x.com/drorpoleg/status/2128476857959895544"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128853790707290352",
+  "at": "2026-12-04T14:07:50.000Z",
+  "text": "Open-source resources:\nGitHub: https://t.co/4hSTUSiJFN\nHF: https://t.co/dZW6orvmY9\nModelScope: https://t.co/Vp78s9nhmI\nData &amp; tools: https://t.co/1bHkOwNWVB\nPaper: https://t.co/ykpQw5i2xm\nBlog: https://t.co/jHylsmZ8Vj",
+  "likes": 7,
+  "url": "https://x.com/kimmonismus/status/2128853790707290352"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128853776027246746",
+  "at": "2026-12-04T14:07:47.000Z",
+  "text": "The team behind GensPi has released @motubrain 2.0.\n\nIn the team's real-robot comparison, it outperformed π0.5 on all four tasks after both were fine-tuned on the same teleoperation data. On the drawer task, success was 92% versus 25%.\n\nUnderneath is a 20B world action model that https://t.co/hnRkig7t9N https://t.co/2CTf6rUsTP",
+  "likes": 22,
+  "url": "https://x.com/kimmonismus/status/2128853776027246746"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128818063180976423",
+  "at": "2026-12-04T11:45:52.000Z",
+  "text": "https://t.co/cYJ0h6M8vq",
+  "likes": 5,
+  "url": "https://x.com/kimmonismus/status/2128818063180976423"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128818032663212543",
+  "at": "2026-12-04T11:45:45.000Z",
+  "text": "Cognition is worth $78b and even surpassed Cursors $60b pricing when SpaceX bought them in August?!\n\nwtf? https://t.co/Gop7RuPjzk",
+  "likes": 171,
+  "url": "https://x.com/kimmonismus/status/2128818032663212543"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128807647637909911",
+  "at": "2026-12-04T11:04:29.000Z",
+  "text": "It seems as if we are safe for the moment. Contrary to Cloudflare CEO Matthew Price, Elon Musk sees no immediate risk to bank accounts or cryptocurrency. https://t.co/o07r9E48G7",
+  "likes": 119,
+  "url": "https://x.com/kimmonismus/status/2128807647637909911"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128798855332315267",
+  "at": "2026-12-04T10:29:32.000Z",
+  "text": "Oh, and regarding education, I believe this will lead to teachers focusing primarily on fostering and developing children’s emotional and social sides. Theoretical learning will be handled by AI agents, tailored to each individual child, always available, and ready to answer",
+  "likes": 17,
+  "url": "https://x.com/kimmonismus/status/2128798855332315267"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128798415765086288",
+  "at": "2026-12-04T10:27:48.000Z",
+  "text": "I've now read Bill Gates' open letter to Congress on AI in full. I don't share his fears, and I don't share his wish to slow things down. Still, he makes a few points I think are right, and more people need to hear them.\n\n1) AI is a different category of technology\n\nGates is https://t.co/uQ19SEFZE1",
+  "likes": 257,
+  "url": "https://x.com/kimmonismus/status/2128798415765086288"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128768852251336773",
+  "at": "2026-12-04T08:30:19.000Z",
+  "text": "Source: https://t.co/QMnJz9LNwM",
+  "likes": 7,
+  "url": "https://x.com/kimmonismus/status/2128768852251336773"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128768806264684927",
+  "at": "2026-12-04T08:30:08.000Z",
+  "text": "Jensen and NVIDIA are fully committed to open source. He just made the case for them in front of the US Senate. He pointed to Nemotron and OpenShell and argued that open models and open tools are the best way to keep AI safe.\n\nLove it! https://t.co/afaaPnzGvm",
+  "likes": 752,
+  "url": "https://x.com/kimmonismus/status/2128768806264684927"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128748022334931399",
+  "at": "2026-12-04T07:07:33.000Z",
+  "text": "GPT-6.2 still looks like a bad release for OpenAI. Now it shows up in OpenAI's numbers:\n\nOpenAI ended November at $50B in annualized revenue, roughly where it stood two months ago and nearly 20% below its internal Q4 target. Mostly because GPT-6.2 landed flat, the WSJ reports. https://t.co/hJSR0bBYqX",
+  "likes": 631,
+  "url": "https://x.com/kimmonismus/status/2128748022334931399"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128740134677835801",
+  "at": "2026-12-04T06:36:12.000Z",
+  "text": "Now this loos like an interesting Qwen-4 release!\nThe first open-weight Qwen4 model, Qwen4-35B-A3B, is out on Hugging Face under Apache 2.0.\n\n35B parameters, only 3B active per token, and a native 1M token context window. According to Qwen, it beats the much bigger https://t.co/IplbV5mA0u https://t.co/rdr3jLmWwc",
+  "likes": 316,
+  "url": "https://x.com/kimmonismus/status/2128740134677835801"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128589775146004603",
+  "at": "2026-12-03T20:38:44.000Z",
+  "text": "Photo from Jensens notes, via Reuters \n\n“Learnt deep &amp; painful lession” https://t.co/3p4RM6zvYy",
+  "likes": 339,
+  "url": "https://x.com/kimmonismus/status/2128589775146004603"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128588193868222940",
+  "at": "2026-12-03T20:32:27.000Z",
+  "text": "Update: \"The findings did not compromise RSA-2048 encryption\" \n\nHowever, new findings from OpenAI and Anthropic suggest that AI could attack other cryptographic methods currently in use sooner than expected.\n\nvia FT https://t.co/xbFJzhT28t https://t.co/nhfhSUhdz4",
+  "likes": 463,
+  "url": "https://x.com/kimmonismus/status/2128588193868222940"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128575359172145571",
+  "at": "2026-12-03T19:41:27.000Z",
+  "text": "Im seriously confused how GPT-6.2 astra performs worse than GPT-6 Astra in OpenAI’s own harness on such benchmarks. https://t.co/A2iDoC3jwF",
+  "likes": 473,
+  "url": "https://x.com/kimmonismus/status/2128575359172145571"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128567119960764662",
+  "at": "2026-12-03T19:08:42.000Z",
+  "text": "Most of the talk about fast inference is about Nvidia. @hedra_labs just did it on AMD.\n\nHedra wrote its own GPU kernels for decode, the step where a model writes its answer token by token. On one node of 8 AMD MI355X GPUs running DeepSeek-V4.1-Flash, Hedra Ultrafast did a median https://t.co/9zh6IO7zIQ https://t.co/HiSj8m5qCX",
+  "likes": 82,
+  "url": "https://x.com/kimmonismus/status/2128567119960764662"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128513336044409053",
+  "at": "2026-12-03T15:34:59.000Z",
+  "text": "Full benchmarks for Minimax M4 look very solid and is one of the very best open weight models on the market but still falls short to US closed source.\n\nStill, good to see and really promising! https://t.co/F1MWHnUB8r https://t.co/B1tzVdT6MB",
+  "likes": 435,
+  "url": "https://x.com/kimmonismus/status/2128513336044409053"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128509220677107898",
+  "at": "2026-12-03T15:18:38.000Z",
+  "text": "https://t.co/dcx9BWtS4u",
+  "likes": 10,
+  "url": "https://x.com/kimmonismus/status/2128509220677107898"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128509154583015544",
+  "at": "2026-12-03T15:18:22.000Z",
+  "text": "The most interesting part of MiniMax M4 is the chip it runs on: MiniMax just published the report for its 2.74T open-weight model, which tops every other open model on 27 of 30 benchmarks, according to MiniMax.\n\nHowever, it's served on Huawei's Ascend 950DT, with half the memory https://t.co/aEJBjS41y4",
+  "likes": 749,
+  "url": "https://x.com/kimmonismus/status/2128509154583015544"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2128475352137671006",
+  "at": "2026-12-03T13:04:03.000Z",
+  "text": "Cloudflare is moving its full switch to post-quantum encryption up from 2029 to 2027. Its blog names the reason: AI-accelerated research.\n\nMatthew Prince has been hinting on X for hours. Cloudflare was briefed on something he can't share yet. Asked what's affected, he wrote: https://t.co/CiSp3ZOGAD https://t.co/MHTy9qPMwA",
+  "likes": 855,
+  "url": "https://x.com/kimmonismus/status/2128475352137671006"
+ },
+ {
+  "handle": "arakharazian",
+  "id": "2128576442472464544",
+  "at": "2026-12-03T19:45:45.000Z",
+  "text": "but if you disagree our full list is here https://t.co/RgWTTIOodd",
+  "likes": 1,
+  "url": "https://x.com/arakharazian/status/2128576442472464544"
+ },
+ {
+  "handle": "arakharazian",
+  "id": "2128576440564084989",
+  "at": "2026-12-03T19:45:45.000Z",
+  "text": "my economics perspective on Ramp's Top 100 list:\n\nFor a while now, I've felt that concerns that AI will replace knowledge work are misplaced (at the very least they are premature). \n\nBased on all of the available data so far on how business spend is changing post-AI, the greatest https://t.co/A0cBosqhxN",
+  "likes": 53,
+  "url": "https://x.com/arakharazian/status/2128576440564084989"
+ },
+ {
+  "handle": "arakharazian",
+  "id": "2128574074209104013",
+  "at": "2026-12-03T19:36:20.000Z",
+  "text": "The fastest growing software companies according to Ramp spend in 2026:\n\nANTHROPIC\nGranola\nWispr Flor\nSpaceXAI\nHiggsfield AI\nSupebase\nElevenLabs\nVercel\nCloudflare\nTypeSafe AI (Jev) https://t.co/qFhRhqRmD4",
+  "likes": 144,
+  "url": "https://x.com/arakharazian/status/2128574074209104013"
  }
 ]

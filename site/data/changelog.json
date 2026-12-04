@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-04",
+  "source": "https://fourweekmba.com/ai-anthropics-run-rate-hit-81b-october-added-2-2x-2025-sales/",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.5,
+  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://fourweekmba.com/ai-anthropics-run-rate-hit-81b-october-added-."
+ },
+ {
+  "date": "2026-12-04",
+  "source": "https://superpowerdaily.com/posts/openai-s-revenue-pace-stalls-at-50-billion-below-internal-outlook-wsj-reports",
+  "kind": "rejected",
+  "target": "R0_epoch",
+  "old": null,
+  "new": 144.8,
+  "reason": "The quote only establishes that OpenAI's run-rate was flat at $50B through November; the proposed $144.8B rests on an unquoted $81B Anthropic figure and an assumed decomposition of the current sum, so news of stalled growth cannot be used to raise the disclosed-lab total by $10B."
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-04).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-12-04).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "12.4%",
+  "new": "21.1%",
+  "reason": "Observed from source (2026-12-04).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "18.4",
+  "new": "18.5",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "351bp",
+  "new": "348bp",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "3.89%",
+  "new": "3.89%",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.06%",
+  "new": "5.07%",
+  "reason": "Observed from source (2026-12-02).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-03",
   "source": "https://ramp.com/data/ai-index",
   "kind": "accepted",
@@ -3517,86 +3598,5 @@
   "new": "9.3%",
   "reason": "Observed from source (2026-10-27).",
   "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "19.4",
-  "new": "18.4",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "340bp",
-  "new": "338bp",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "4.96%",
-  "new": "5.00%",
-  "reason": "Observed from source (2026-10-23).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-10-26",
-  "source": "https://michaelparekh.substack.com/p/ai-anthropics-750-billion-compute",
-  "kind": "rejected",
-  "target": "https://michaelparekh.substack.com",
-  "old": null,
-  "new": "Michael Parekh — AI-RTZ (daily AI newsletter)",
-  "reason": "The newsletter is a secondary aggregator that restates paywalled WSJ/Bloomberg scoops rather than a primary report, so the primary_report rule does not fit, and convenience of fetching is not an evidence-quality argument for a standing source."
- },
- {
-  "date": "2026-10-26",
-  "source": "https://michaelparekh.substack.com/p/ai-anthropics-750-billion-compute",
-  "kind": "rejected",
-  "target": "scenario:s1cross",
-  "old": null,
-  "new": null,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://michaelparekh.substack.com/p/ai-anthropics-750-billion-comput."
- },
- {
-  "date": "2026-10-26",
-  "source": "https://michaelparekh.substack.com/p/ai-anthropics-750-billion-compute",
-  "kind": "rejected",
-  "target": "k_rd",
-  "old": null,
-  "new": 0.8,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://michaelparekh.substack.com/p/ai-anthropics-750-billion-comput."
- },
- {
-  "date": "2026-10-26",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-26",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
  }
 ]
