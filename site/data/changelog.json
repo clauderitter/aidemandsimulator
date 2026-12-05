@@ -1,5 +1,122 @@
 [
  {
+  "date": "2026-12-05",
+  "source": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
+  "kind": "accepted",
+  "target": "scenario:rampconc",
+  "old": "updated",
+  "new": "updated",
+  "reason": "The scenario's own author has published newer numbers (Sunday's share of token usage down from 9.8% to 6.3%, matching card spend, plus the week-ending-27-Nov panel), the attribution and quotes are accurate, and the small k_oth trim follows from his finding that always-on autonomous demand is absent from the data."
+ },
+ {
+  "date": "2026-12-05",
+  "source": "https://www.9fin.com/insights/cloud-9fin-anthropic-ig-hy",
+  "kind": "rejected",
+  "target": "fin",
+  "old": null,
+  "new": 1.7,
+  "reason": "The interview describes the size of Anthropic's compute commitments and speculation about its credit rating, not a measured link between credit conditions and the pace of building — and the same passage notes most observers expect investment grade and an ~$81B equity raise, which cuts the other way."
+ },
+ {
+  "date": "2026-12-05",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 16,
+  "reason": "The 16% monthly fall in Ramp's blended price is the continuation of a trend already tracked by the price gauge (-26.8%, -14.8%, -11.2% in the three prior reads), so booking it again as a discrete quarter-zero price shock would double-count the declining price path, and the cited migration_share rule does not fit a price event."
+ },
+ {
+  "date": "2026-12-05",
+  "source": "https://x.com/SemiAnalysis_/status/2128883383258239007",
+  "kind": "rejected",
+  "target": "mono",
+  "old": null,
+  "new": 46,
+  "reason": "The quote is about B300/GB300 GPU rental contract prices — the cost of leasing capacity, not revenue potential per inference GW — the same distinction that rejected the CoreWeave pricing proposal on 13 November, and the token-price leg of the argument is not in the cited evidence."
+ },
+ {
+  "date": "2026-12-05",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "accepted",
+  "target": "gauge:token_index",
+  "old": "$0.45/M tok",
+  "new": "$0.42/M tok",
+  "reason": "Same Ramp blended OpenAI+Anthropic price per million tokens as the current tile, refreshed to the week ending 27 Nov 2026 ($0.42, -16.2% month over month)."
+ },
+ {
+  "date": "2026-12-05",
+  "source": "https://seekingalpha.com/news/4679495-bullish-sentiment-jumps-while-bearish-views-slump-aaii-survey-shows",
+  "kind": "rejected",
+  "target": "gauge:aaii",
+  "old": null,
+  "new": "42.7% / 34.7%",
+  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://seekingalpha.com/news/4679495-bullish-sentiment-jumps-while-b."
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-05).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-12-05).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "21.1%",
+  "new": "29.3%",
+  "reason": "Observed from source (2026-12-05).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "18.5",
+  "new": "21.7",
+  "reason": "Observed from source (2026-12-04).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "348bp",
+  "new": "348bp",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "3.89%",
+  "new": "3.89%",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.07%",
+  "new": "5.08%",
+  "reason": "Observed from source (2026-12-03).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-04",
   "source": "https://fourweekmba.com/ai-anthropics-run-rate-hit-81b-october-added-2-2x-2025-sales/",
   "kind": "rejected",
@@ -3480,123 +3597,6 @@
   "old": "9.3%",
   "new": "7.8%",
   "reason": "Observed from source (2026-10-28).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "18.4",
-  "new": "17.5",
-  "reason": "Observed from source (2026-10-27).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "338bp",
-  "new": "330bp",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.00%",
-  "new": "5.00%",
-  "reason": "Observed from source (2026-10-26).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-10-27",
-  "source": "https://capefearadvisors.substack.com/p/anthropic-first-read-the-revenue",
-  "kind": "rejected",
-  "target": "https://capefearadvisors.substack.com",
-  "old": null,
-  "new": "Cape Fear Advisors (filings-level reads of AI capex, leases and S-1s)",
-  "reason": "The quoted line is a definition lifted from the S-1 the model already reads directly, and the fetched excerpt was empty, so the newsletter's value as an independent primary source is unverified."
- },
- {
-  "date": "2026-10-27",
-  "source": "https://x.com/GavinSBaker/status/2114744804147912852",
-  "kind": "rejected",
-  "target": "scenario:boom",
-  "old": null,
-  "new": "Baker, 26 Oct 2026: Anthropic ARR 'gone vertical' in October after price cuts, $100B+ year-end; GPU rental prices surged while token prices fell; S-1 shows Q3 revenue ~$16.9B (86x Q4 2024) and $637B of compute commitments.",
-  "reason": "Baker's post supports the price mechanism (GPU rents up while token prices fall) and the $100B year-end figure, but it is no evidence for raising all three loop gains and adding an organic-growth multiplier, and the re-fit would silently drop the scenario's mono linkage while chasing the out-of-range 2027Q4 anchor."
- },
- {
-  "date": "2026-10-27",
-  "source": "https://x.com/sama/status/2114818620782248024",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 1,
-  "reason": "The cited rule is METR's horizon series but the evidence is a launch announcement with no horizon measurement, and the shock size of 1 is asserted rather than supported by anything in the post."
- },
- {
-  "date": "2026-10-27",
-  "source": "https://tomtunguz.com/anthropics-s1-grew-eleven-fold/",
-  "kind": "accepted",
-  "target": "event:2026Q3",
-  "old": null,
-  "new": "price 25",
-  "reason": "The S-1 directly reports a ~25% cut in the cost of typical workloads with the September 2026 Fable 5.1 release (up to 45% on agentic coding), dating a realised price step to 2026Q3; logged as cost-per-workload rather than headline $/token."
- },
- {
-  "date": "2026-10-27",
-  "source": "https://tomtunguz.com/anthropics-s1-grew-eleven-fold/",
-  "kind": "rejected",
-  "target": "k_swe",
-  "old": null,
-  "new": 0.7,
-  "reason": "Net revenue retention of ~900% measures expansion across Anthropic's whole customer book, not software-engineering token spend recycled into tokens, so like the four prior attempts on this key it speaks to the level and growth of lab revenue rather than the software loop's feedback."
- },
- {
-  "date": "2026-10-27",
-  "source": "https://capefearadvisors.substack.com/p/anthropic-first-read-the-revenue",
-  "kind": "rejected",
-  "target": "train",
-  "old": null,
-  "new": 60,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://capefearadvisors.substack.com/p/anthropic-first-read-the-reve."
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-27).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-27).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-27",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.5%",
-  "new": "9.3%",
-  "reason": "Observed from source (2026-10-27).",
   "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
  }
 ]

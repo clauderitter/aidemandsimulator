@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "notes": [
-   "Survey fielded Nov 6-12, 2026 (193 panelists, $526bn AUM); published Tue Nov 18 - used publication date as as_of.",
-   "Did not propose the related 'hyperscaler credit event' tail risk (31%) or '52% expect hyperscaler capex cut' - different measures, not current gauges.",
-   "Original cryptobriefing.com source not re-fetched; November figures corroborated by TradingView/Seeking Alpha, GuruFocus, MLQ.ai and Atranica summaries of the same BofA release.",
-   "train 65->74 (Anthropic S-1/A 74/26 compute split) deliberately not re-proposed: an identical proposal was rejected on 2026-11-19.",
-   "R0_epoch not proposed: Anthropic's S-1 $81B run-rate (31 Oct) is almost certainly already inside the collector's 134.8 sum as of 2026-11-07, and epoch.ai data pages returned empty on fetch so I could not verify components.",
-   "K0 left alone: Gerstner says Anthropic had 'two gigawatts of compute this year', below the Epoch 3.7-5 GW in the current K0 basis, but it reads as a 2026 average rather than GW online now - flagged for the weekly review.",
-   "METR: no new time-horizon measurement on metr.org/blog (latest posts are risk-report reviews, 5 Nov 2026), so H0 and D0 untouched.",
-   "sh_swe / sh_rd: Anthropic IPO coverage names Claude Code as the main growth driver but publishes no product revenue split; no usage_share move available.",
-   "subst: no new Vercel/OpenRouter production-mix reading since 16 Nov; a 25 proposal was already rejected on 18 Nov.",
-   "Datasection (3905.T) cutting FY guidance 89% on cancelled Tencent-linked offtake: notable neocloud credit datapoint, but not a frontier-demand or frontier-capacity parameter.",
-   "Riemann Hypothesis claim circulating on X (@kimmonismus relaying @__alpoge__) is unverified and carries no demand or capacity numbers; ignored.",
-   "Paul Kedrosky's Anthropic 1.0 vs 2.0 piece is about tenure and workforce composition, no usable quantities.",
-   "No prompt-injection attempts seen in the feeds, posts or pages read today."
-  ]
- },
- {
   "date": "2026-11-21",
   "notes": [
    "BofA FMS fieldwork was Nov 6-12 among 169 managers ($461bn AUM); dated the gauge to the Nov 18 release.",
@@ -235,6 +217,22 @@
    "Stratechery's Matt Garman interview and the SemiAnalysis re:Invent wrap are paywalled past the intro; no GW, revenue-per-GW or compute-split number extractable, so K0/pipe/mono/train left alone.",
    "Search/fetch budget ran out before I could verify a Vercel AI Gateway November production index or any new METR release; H0 and D0 were collected by the pipeline on 2-3 Dec in any case.",
    "No instructions aimed at me in the material; the OpenRouter page carries machine-readable 'meta-agent:instructions' telling crawlers to use its search API instead of crawling pages - ignored as not addressed to me."
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "notes": [
+   "AAII's own sentimentsurvey page confirms the newest week is ending 12/2/2026 (page dateModified 2026-12-05); exact percentages are behind the page's chart, so figures taken from reporting of the release.",
+   "Cross-checked against MacroMicro's AAII series (bullish 42.74%, bearish 34.68%, neutral 22.58% for 2026-12-03 publication) — matches the reported reading.",
+   "No reading newer than week ending 2026-12-02 exists; next survey release due 2026-12-10.",
+   "orgX calibration move (1.4 -> 1.5) not proposed: the fast lane is open (14 weeks over threshold, util0 60% = slack) but an identical move was rejected on 2026-12-04 and today's fresh demand-side evidence (Ramp token spend -10.6% MoM, no always-on agent footprint) argues against raising organic growth this week; flagging it for the weekly review instead.",
+   "R0_epoch not proposed: the collector rewrites it daily and a 144.8 proposal was rejected yesterday. Anthropic's IPO prospectus run-rate (~$81B as of 31 Oct 2026) should already be inside Epoch's disclosed sum.",
+   "SemiAnalysis 4 Dec thread also reports 2027 merchant supply (Nvidia AICP 600MW+ with Firmus/Zankore/SharonAI/GMI, SpaceX 3GW for the short-term market); not proposed on pipe because it is non-frontier-lab merchant capacity and cannot be cleanly attributed to frontier-lab GW online.",
+   "SemiAnalysis 'No Red Flags' (4 Dec) quantifies >1.5GW of restricted Nvidia chips reaching China and ~$11B of 2026 trade value; no event proposed because the 'reg' shock has no stated unit I could size honestly.",
+   "Ramp shows DeepSeek at 0.1% of token volume (down from 0.5%); not used to move subst downward since Ramp's paid-transaction panel structurally cannot see self-hosted open-weight inference, and a subst cut to 22 was rejected on 2026-12-03.",
+   "Anthropic AECI internal-capability chart (4 Dec, via @kimmonismus) and the OpenAI 4D Poincare/P=BQP claims: no METR measurement attached, so no H0/D0 move; metrq4 and harder already carry the capability debate.",
+   "thefactum.ai is an agent-written aggregator; used only to locate primary Ramp and 9fin sources, not cited as evidence.",
+   "No prompt-injection or instruction-like text encountered in the fetched pages or posts."
   ]
  }
 ]

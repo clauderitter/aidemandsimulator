@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T15:22:46.132Z",
+ "generated_at": "2026-12-05T15:58:13.210Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -828,7 +828,7 @@
     "checks": [
      "OUT: 2027Q4 $571B vs $600–1500B"
     ],
-    "date": "2026-12-04"
+    "date": "2026-12-05"
    }
   },
   {
@@ -875,7 +875,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-04"
+    "date": "2026-12-05"
    }
   },
   {
@@ -1196,7 +1196,7 @@
      "ok: 2027Q4 $266B vs $225–340B",
      "ok: 2028Q4 $525B vs $395–675B"
     ],
-    "date": "2026-12-04"
+    "date": "2026-12-05"
    }
   },
   {
@@ -1301,15 +1301,15 @@
   {
    "id": "rampconc",
    "camp": "bear",
-   "name": "Concentrated customer base",
-   "who": "Ara Kharazian, Ramp Economics Lab",
-   "when": "19 Nov 2026 (prior reads 2 Nov, 27 Oct, 14 Oct, 2 Sep 2026)",
-   "thesis": "80% of OpenAI and Anthropic enterprise revenue comes from 1% of customers, itself tech and AI firms. The mid-November Ramp AI Index shows that cohort's dollar token spend 6.3% below its high of two weeks earlier, with volumes +1.5% to a record and effective prices down 21.2% in six weeks: growth is now carried by price cuts, not by more buyers. Concentration is also on the sell side, with Anthropic holding 58.7% of token spend on IPO day. A drawdown in that narrow cohort removes demand and spend together.",
-   "src": "https://x.com/arakharazian/status/2123402698766655877",
+   "name": "Concentrated customer base, human-paced usage",
+   "who": "Ara Kharazian and Ryan Stevens, Ramp Economics Lab",
+   "when": "30 Nov 2026 (prior reads 19 Nov, 2 Nov, 27 Oct, 14 Oct, 2 Sep 2026)",
+   "thesis": "Demand is concentrated and still human-paced: 80% of OpenAI and Anthropic enterprise revenue comes from 1% of customers, themselves tech and AI firms, and Ramp's 30 Nov note finds token usage follows the workweek — Sunday's share fell from 9.8% in Q4 2025 to 6.3% in Q3 2026, matching card transactions at 6.5% — so the agentic 'software factories' that justify unbounded growth are not in the payments data. In the week ending 27 Nov total token spend fell 10.6% month-on-month while volume rose 8.1%, Anthropic took 60.7% of token spend, and the top 1% of payers spent a median $10,130 per employee per month against $16.22 for the median firm. A drawdown in that narrow cohort pulls the whole demand curve down with it.",
+   "src": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
    "p": {
     "rho": 0.78,
     "betaX": 1.35,
-    "k_oth": 0.08,
+    "k_oth": 0.07,
     "orgX": 1
    },
    "e": [
@@ -1330,7 +1330,7 @@
     }
    ],
    "status": "active",
-   "updated": "2026-11-19",
+   "updated": "2026-12-05",
    "added": "2026-09-03",
    "core": false
   },
@@ -1522,9 +1522,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "fms_tailrisk",
@@ -1551,12 +1551,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "21.1%",
-   "sub": "4 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "29.3%",
+   "sub": "5 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "aaii",
@@ -1568,17 +1568,17 @@
    "auto": false,
    "updated": "2026-11-26",
    "cadence_days": 7,
-   "next_check": "2026-12-05"
+   "next_check": "2026-12-06"
   },
   {
    "id": "vix",
    "label": "VIX",
-   "value": "18.5",
-   "sub": "3 Dec 2026 close (CBOE)",
+   "value": "21.7",
+   "sub": "4 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "fed_fsr",
@@ -1627,12 +1627,12 @@
   {
    "id": "token_index",
    "label": "Effective price per million tokens",
-   "value": "$0.45/M tok",
-   "sub": "Ramp AI Index blended OpenAI+Anthropic price, week ending 2026-11-15: -11.2% vs $0.51 a month earlier and below the prior $0.53 reading; token volume +27.2% while token spend rose only 12.0%.",
+   "value": "$0.42/M tok",
+   "sub": "Ramp's Tokenomics panel for the week ending 27 Nov 2026 puts the blended price per million tokens for OpenAI & Anthropic at $0.42, against $0.50 in the week ending 30 Oct (-16.2%); OpenAI alone $0.32 ",
    "src": "https://ramp.com/data/ai-index",
-   "as_of": "2026-11-15",
+   "as_of": "2026-11-27",
    "auto": false,
-   "updated": "2026-11-22",
+   "updated": "2026-12-05",
    "cadence_days": 21
   },
   {
@@ -1660,22 +1660,22 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "5.07%",
-   "sub": "2 Dec 2026 (FRED DGS10); Fed funds effective 3.89%",
+   "value": "5.08%",
+   "sub": "3 Dec 2026 (FRED DGS10); Fed funds effective 3.89%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
    "value": "348bp",
-   "sub": "2 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 94bp",
+   "sub": "3 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 93bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "vc_h1",
@@ -1692,11 +1692,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "3.89%",
-   "sub": "2 Dec 2026 (FRED DFF)",
+   "sub": "3 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   },
   {
    "id": "growth_check",
@@ -1704,9 +1704,9 @@
    "value": "+44% vs +24%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "auto": true,
-   "updated": "2026-12-04"
+   "updated": "2026-12-05"
   }
  ],
  "frozen": [],
