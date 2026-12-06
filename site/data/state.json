@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T15:58:13.210Z",
+ "generated_at": "2026-12-06T15:57:24.377Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -828,7 +828,7 @@
     "checks": [
      "OUT: 2027Q4 $571B vs $600–1500B"
     ],
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   },
   {
@@ -875,7 +875,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   },
   {
@@ -1196,7 +1196,7 @@
      "ok: 2027Q4 $266B vs $225–340B",
      "ok: 2028Q4 $525B vs $395–675B"
     ],
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   },
   {
@@ -1499,19 +1499,19 @@
   {
    "id": "metrq4",
    "camp": "structural",
-   "name": "Measured, not accelerating - with a pretraining upside branch",
-   "who": "METR (Megan Kinniment, Manish Shetty, Nikola Jurkovic, Beth Barnes et al.; note by Ajeya Cotra, Jean-Stanislas Denain, Tom Cunningham)",
-   "when": "24 Nov 2026 (prior 20 Nov 2026)",
-   "thesis": "METR's Q4 2026 capability update still finds time horizons doubling roughly every 3.6 months with no obvious acceleration in the public frontier. But METR's 24 Nov note on OpenAI's published pretraining loss finds log-perplexity falling about 7x faster since early 2026 than over 2022-2025 - three years of GPT-3.5 to GPT-4.1 progress in about 6.5 months - with no comparable move in benchmark scores (Epoch's ECI). METR has no consensus on how much to update, but says some interpretations imply a broad-based acceleration in real-world capability over the next six months, and reads the episode as a sign of AI's contribution to the training pipeline. Encoded as the same measured horizon with a materially larger R&D-spend-to-progress channel.",
-   "src": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+   "name": "Measured, not accelerating - trend break explained away",
+   "who": "METR (Megan Kinniment, Manish Shetty, Brian Goodrich; prior note by Ajeya Cotra, Jean-Stanislas Denain, Tom Cunningham)",
+   "when": "5 Dec 2026 (prior 24 Nov 2026, 20 Nov 2026)",
+   "thesis": "METR's Q4 2026 capability update still finds time horizons doubling roughly every 3.6 months with no acceleration in the public frontier. Its 5 Dec note now reconciles the one discordant signal: OpenAI's base-model log-perplexity trend break does not show up in ECI or MCI because models also differ in their ability to use multiple output tokens (a fitted model gives 10 ECI points per 0.05 of log-perplexity, or per 4.2x in typical output tokens). METR sees no >3x trend break in ECI/MCI for OpenAI or Anthropic models, and Anthropic's newly published pretraining loss shows no comparable break, so the pretraining upside branch is downweighted: measured progress, not takeoff.",
+   "src": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
    "p": {
     "D0": 3.6,
-    "rdBoost": 0.3,
-    "epsX": 0.9
+    "rdBoost": 0.25,
+    "epsX": 0.85
    },
    "e": [],
    "status": "active",
-   "updated": "2026-11-25",
+   "updated": "2026-12-06",
    "added": "2026-11-22"
   }
  ],
@@ -1522,9 +1522,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "auto": true,
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "fms_tailrisk",
@@ -1551,24 +1551,23 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "29.3%",
-   "sub": "5 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "21.3%",
+   "sub": "6 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "auto": true,
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "aaii",
    "label": "AAII retail investors: bullish / bearish",
-   "value": "37.1% / 45.4%",
-   "sub": "AAII weekly survey, week ending 11/25/26: bulls 37.1% vs 37.5% average, bears 45.4% vs 31.5% average; bull-bear spread -8.3pp, up from 33.3%/42.2% the prior week.",
-   "src": "https://www.aaii.com/sentimentsurvey",
-   "as_of": "2026-11-25",
+   "value": "42.7% / 34.7%",
+   "sub": "AAII weekly survey, week ending Dec 2: bulls +5.6pp to 42.7% (first time above the 37.5% historical average in six weeks), bears -10.7pp to 34.7%; spread flips to +8pp from -8.3pp a week earlier.",
+   "src": "https://insights.aaii.com/p/aaii-sentiment-survey-pessimism-falters",
+   "as_of": "2026-12-02",
    "auto": false,
-   "updated": "2026-11-26",
-   "cadence_days": 7,
-   "next_check": "2026-12-06"
+   "updated": "2026-12-06",
+   "cadence_days": 7
   },
   {
    "id": "vix",
@@ -1704,9 +1703,9 @@
    "value": "+44% vs +24%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "auto": true,
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   }
  ],
  "frozen": [],

@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-06",
+  "source": "https://epoch.ai/data/ai-data-centers",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://epoch.ai/data/ai-data-centers",
+  "reason": "Adds a continuously updated, machine-readable bottom-up capacity source to the watchlist for K0 and capacity history, which currently rest on scattered analyst remarks with an October as-of date."
+ },
+ {
+  "date": "2026-12-06",
+  "source": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+  "kind": "accepted",
+  "target": "scenario:metrq4",
+  "old": "updated",
+  "new": "updated",
+  "reason": "Same proponent, newer note: METR's 5 Dec follow-up attributes OpenAI's perplexity trend break partly to output-token use and reports no >3x ECI/MCI break for either lab, which fairly supports keeping D0 at 3.6 months while trimming the pretraining upside overrides."
+ },
+ {
+  "date": "2026-12-06",
+  "source": "https://insights.aaii.com/p/aaii-sentiment-survey-pessimism-falters",
+  "kind": "accepted",
+  "target": "gauge:aaii",
+  "old": "37.1% / 45.4%",
+  "new": "42.7% / 34.7%",
+  "reason": "AAII's own weekly release gives the identical measure one week fresher (bulls up 5.6pp to 42.7%, bears down 10.7pp to 34.7%, spread flipping to +8.1pp), so the gauge refreshes as usual."
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-06).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-12-06).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "29.3%",
+  "new": "21.3%",
+  "reason": "Observed from source (2026-12-06).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
   "date": "2026-12-05",
   "source": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
   "kind": "accepted",
@@ -3544,59 +3598,5 @@
   "new": "4.99%",
   "reason": "Observed from source (2026-10-27).",
   "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-10-28",
-  "source": "https://x.com/arakharazian/status/2115123970160640324",
-  "kind": "accepted",
-  "target": "scenario:rampconc",
-  "old": "updated",
-  "new": "updated",
-  "reason": "The scenario's own proponent has updated his figures — the September stall partly reversed after the Opus 5.5 launch — and the softened drags and shocks follow that revision faithfully."
- },
- {
-  "date": "2026-10-28",
-  "source": "https://futuresearch.ai/anthropic-financial-forecast/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.4,
-  "reason": "The quote is one lab's quarterly revenue decelerating from more than doubling to +45%, not broad token-spend growth outpacing the model, and it repeats evidence already rejected for orgX on 17 and 21 October."
- },
- {
-  "date": "2026-10-28",
-  "kind": "accepted",
-  "target": "mono",
-  "old": 50,
-  "new": 55,
-  "reason": "Anthropic's S-1, reported via SemiAnalysis, gives $60M+ of inference revenue per MW across the whole fleet — the same measure that underpinned the current 50 (then ~$50M/MW) but newer and primary-sourced, so the capped step to 55 is warranted. Rule revenue_per_gw; “Anthropic’s S-1 shows inference revenue per megawatt nearly quadrupling in a year. “Inference revenue per megawatt went from sixteen million”",
-  "source": "https://x.com/SemiAnalysis_/status/2115175550465507710"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "37%",
-  "reason": "Observed from source (2026-10-28).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-28).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-28",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.3%",
-  "new": "7.8%",
-  "reason": "Observed from source (2026-10-28).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
  }
 ]

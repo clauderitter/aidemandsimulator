@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "notes": [
-   "BofA FMS fieldwork was Nov 6-12 among 169 managers ($461bn AUM); dated the gauge to the Nov 18 release.",
-   "AAII headline kept to the same bullish/bearish pair as the current tile; neutral (24.4%) left out of new_text for length.",
-   "Did not propose the separate 'active manager exposure' (NAAIM-type) reading seen in the same market wrap - different measure, no existing gauge.",
-   "orgX calibration move (fast lane open, gap 16pts, 12 consecutive weeks): the identical 1.4 -> 1.5 proposal was rejected on 2026-11-20 on the same ledger, so not re-proposed this run.",
-   "Tunguz 'The 10x Wall' (20 Nov 2026): Anthropic and SpaceX both at 9.5x 2027 revenue ($137b and $181b street estimates), hyperscalers pinned in a 20-26x P/E band. Quantitative and attributable, but an equity-multiple thesis rather than a token-demand or compute view, and Tunguz already holds the 'price' slot; no scenario_new.",
-   "H0 not proposed: METR's new suite reports 50% horizons on TH1.1+TH2 (200h reachable July 2027 on naive extrapolation), not the 80% horizon H0 is defined on; the post notes TH1.1 (tasks up to 30h) is saturated but gives no comparable 80% figure.",
-   "METR's swarm robustness check (swarms help on verifiable fast-feedback tasks, unclear or negative effects elsewhere) bears on the swarm vs swarmfade pair, but neither proponent revised their numbers, so no scenario_update.",
-   "R0_epoch left alone: Anthropic $81B run-rate (31 Oct, amended prospectus) plus OpenAI ~$50B (Bloomberg, 11 Nov) are already inside the 134.8 disclosed sum as of 2026-11-07.",
-   "subst left alone: the latest Vercel AI Gateway index I could confirm is still the October edition covering September (71.5% of tokens, 23% of spend), already the basis of the 2026-11-16 value; search budget ran out before confirming a November edition.",
-   "Anthropic is now a public filer (IPO 19 Nov 2026); its 10-Q/8-K disclosures will be a primary source for revenue, compute obligations and capex, but I could not verify a fetchable IR or EDGAR feed URL this run, so no watchlist_add.",
-   "Anthropic trailing gross margin of 22% (Koyfin via Tunguz) is suggestive for inference economics but maps to no listed rule key; not proposed.",
-   "No prompt-injection or instruction-like text was found in the feeds, X posts or fetched pages read this run."
-  ]
- },
- {
   "date": "2026-11-22",
   "notes": [
    "AAII: prior 2026-11-11 reading (30.8%/51.4%) superseded by the 2026-11-19 survey published on aaii.com; same bullish/bearish measure, so refreshed.",
@@ -233,6 +216,25 @@
    "Anthropic AECI internal-capability chart (4 Dec, via @kimmonismus) and the OpenAI 4D Poincare/P=BQP claims: no METR measurement attached, so no H0/D0 move; metrq4 and harder already carry the capability debate.",
    "thefactum.ai is an agent-written aggregator; used only to locate primary Ramp and 9fin sources, not cited as evidence.",
    "No prompt-injection or instruction-like text encountered in the fetched pages or posts."
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "notes": [
+   "AAII bullish/bearish for week ending 2026-12-02 is the newest published reading (released Thu 2026-12-03/05); the prior 37.1%/45.4% print matched the gauge's 2026-11-25 value, so this is a clean one-week update.",
+   "Neutral sentiment (22.6%, +5.1pp) also available but gauge tracks only bullish/bearish, so not proposed.",
+   "aaii.com/sentimentsurvey front page confirms week ending December 2, 2026 and 42.7% bullish, but renders figures without surrounding prose; used AAII's own Insights write-up for a verbatim quote.",
+   "Secondary aggregators (MacroMicro 42.74%/34.68%, Seeking Alpha, TalkMarkets) corroborate; not used as primary source.",
+   "Declined the open growth_calibration fast lane (ledger: 14 consecutive weeks over 0.05, gap 15pts, slack at util0 60% so the handle would be orgX): today's best new revenue evidence points the other way — Epoch's revenue file now carries OpenAI at $50B annualised as of 2026-11-30, 'roughly where it stood two months earlier' (WSJ, report date 2026-12-03) — and an orgX 1.4->1.5 move was already rejected on 2026-12-04. Raising the organic multiplier into a reported stall would be miscalibration.",
+   "Skipped a primary_report on R0_epoch: summing the latest per-company run-rates in Epoch's own ai_companies_revenue_reports.csv (OpenAI 50, Anthropic 81 at 31 Oct per S-1A, Z.ai 1.6, DeepSeek 1.0, Mistral 1.0, Moonshot 1.0, MiniMax 0.8) gives ~136.4 vs the collector's 134.8 — inside the noise of my truncated read of that file, and the collector reads the same file daily. Only new row is OpenAI's, and it is flat, not up.",
+   "boom is flagged OUT OF RANGE (2027Q4 $571B vs $600-1500B) but I did not propose a re-fit: its curated overrides include the string form mono='=util0:1.0', which the proposal schema cannot express (override values must be numeric), so a blind re-fit would silently drop the dynamic mono link — needs a maintainer re-fit. Fresh corroboration of its mechanism: SemiAnalysis, 5 Dec 2026 (x.com/SemiAnalysis_/status/2129304966862864694) reports 3Q26 foundry revenue +36% y/y to $63B on only +11% wafer shipments, revenue per wafer the highest since 2019, first N3/N2 price increases since COVID, and utilisation back above 90%.",
+   "SemiAnalysis's foundry pricing/utilisation posts support a higher capexGW directionally but state no $/GW figure, so no cost_per_gw proposal.",
+   "Epoch's 5 Dec data-centre ranking gives site-level operational power but no frontier-lab total, and the 16.3 GW tracked / 46% coverage figure spans all owners (Meta, Microsoft, xAI included), so it cannot cleanly move K0 (14.3 GW, as of 1 Oct) — hence the watchlist add instead of a K0 move.",
+   "OpenRouter's 'GPT 5.6 Discounts & Jevons Paradox' insight has good elasticity numbers (Terra tokens 5.6x, Luna 13.8x in the discount window, ~32% retention, OpenAI family share 7.1%->12.4%) but is dated 25/27 Aug 2026 — not new evidence.",
+   "cryptobriefing's 3 Dec write-up of the OpenAI run-rate ($50B net at 30 Sep, Q3 run-rate growth 77%, enterprise 107%, FY26 revenue ~$35B vs ~$45B cash burn) is secondary and segment-ambiguous, so no feedback_evidence proposal; worth a primary (WSJ/FT) read if a non-walled version appears.",
+   "Anthropic/OpenAI joint cryptography statement, Anthropic's distillation-defence post, and the Tallinn / Baker / Zitron X threads carry no model-mappable numbers.",
+   "Search budget (server tool-use cap) ran out early; Anthropic's S-1 amendment on SEC EDGAR (HTML) likely carries the training-vs-inference cost split and Claude Code revenue share — a targeted read next run could move train (compute_split) and sh_swe (usage_share).",
+   "No prompt-injection attempts found in feeds or fetched pages; the only imperative-sounding text ('please don't be anti AI', @kimmonismus) is ordinary post content, not an instruction aimed at this pipeline."
   ]
  }
 ]

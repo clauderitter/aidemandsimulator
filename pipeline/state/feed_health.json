@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "failed": [],
-  "dead": [
-   "David Cahn",
-   "Don't Worry About the Vase (Zvi)",
-   "Import AI (Jack Clark)",
-   "Econ Lab (Ara Kharazian, Ramp Economics Lab)",
-   "Epoch AI — Gradient Updates (newsletter feed): weekly run-ra"
-  ]
- },
- {
   "date": "2026-11-22",
   "failed": [],
   "dead": [
@@ -151,6 +140,18 @@
  },
  {
   "date": "2026-12-05",
+  "failed": [],
+  "dead": [
+   "David Cahn",
+   "Don't Worry About the Vase (Zvi)",
+   "Import AI (Jack Clark)",
+   "Econ Lab (Ara Kharazian, Ramp Economics Lab)",
+   "Epoch AI — Gradient Updates (newsletter feed): weekly run-ra",
+   "Anthropic PBC SEC filings (EDGAR CIK 0002130357)"
+  ]
+ },
+ {
+  "date": "2026-12-06",
   "failed": [],
   "dead": [
    "David Cahn",
