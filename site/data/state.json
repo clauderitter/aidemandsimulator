@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T15:57:24.377Z",
+ "generated_at": "2026-12-07T20:19:47.412Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -69,14 +69,14 @@
    "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 4.2,
+   "value": 3.6,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-04-07",
-   "type": "reported",
-   "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-02",
+   "as_of": "2026-11-20",
+   "type": "estimate",
+   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "updated": "2026-12-07",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -585,16 +585,19 @@
    "rule": "epoch_sum"
   },
   "orgX": {
-   "value": 1.4,
+   "value": 1.5,
    "label": "Organic growth multiplier",
    "hidden": false,
    "basis": "Scales the organic (non-reflexive, non-capability) growth of every segment. Calibration handle: the pipeline compares trailing observed revenue growth with the model’s quarter-zero growth and may move this under the growth_calibration rule when the gap persists.",
    "short": "Scales organic growth in every segment; the calibration handle for observed vs modelled growth.",
-   "as_of": "2026-11-15",
-   "type": "estimate",
-   "source": "https://epoch.ai/data/ai-companies",
-   "updated": "2026-11-15",
-   "rule": "growth_calibration"
+   "as_of": "2026-12-07",
+   "type": "reported",
+   "source": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
+   "updated": "2026-12-07",
+   "rule": "growth_calibration",
+   "pending_target": 1.5,
+   "pending_since": "2026-12-07",
+   "pending_reason": "Unlike the earlier company-level attempts, this is an economy-wide, third-party measure of AI revenue growth (run-rate $"
   },
   "scarce": {
    "value": 0.5,
@@ -828,7 +831,7 @@
     "checks": [
      "OUT: 2027Q4 $571B vs $600–1500B"
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    }
   },
   {
@@ -875,7 +878,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    }
   },
   {
@@ -1196,7 +1199,7 @@
      "ok: 2027Q4 $266B vs $225–340B",
      "ok: 2028Q4 $525B vs $395–675B"
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-07"
    }
   },
   {
@@ -1522,9 +1525,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-06",
+   "as_of": "2026-12-07",
    "auto": true,
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "id": "fms_tailrisk",
@@ -1551,12 +1554,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "21.3%",
-   "sub": "6 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "36.4%",
+   "sub": "7 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-06",
+   "as_of": "2026-12-07",
    "auto": true,
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   },
   {
    "id": "aaii",
@@ -1669,12 +1672,12 @@
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "348bp",
-   "sub": "3 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 93bp",
+   "value": "355bp",
+   "sub": "4 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 94bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "auto": true,
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "id": "vc_h1",
@@ -1703,9 +1706,9 @@
    "value": "+44% vs +24%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-06",
+   "as_of": "2026-12-07",
    "auto": true,
-   "updated": "2026-12-06"
+   "updated": "2026-12-07"
   }
  ],
  "frozen": [],
@@ -1826,9 +1829,16 @@
     "gObs": 0.3675,
     "gMod": 0.2141,
     "gap": 0.1534
+   },
+   {
+    "week": "2026-W50",
+    "date": "2026-12-07",
+    "gObs": 0.3675,
+    "gMod": 0.2141,
+    "gap": 0.1534
    }
   ],
-  "weeks_at_gap": 14,
+  "weeks_at_gap": 15,
   "fast_lane": true,
   "util0": 0.599
  }

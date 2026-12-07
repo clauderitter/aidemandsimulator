@@ -1,24 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "notes": [
-   "AAII: prior 2026-11-11 reading (30.8%/51.4%) superseded by the 2026-11-19 survey published on aaii.com; same bullish/bearish measure, so refreshed.",
-   "Ramp Sept 2026 letter ($0.68 effective price, ai-index-sept-2026) is stale relative to the main AI Index page; not proposed.",
-   "Axios (~$0.59/M, Oct 28) and FourWeekMBA ($0.53 for week ending Nov 1) are secondary restatements of older Ramp weeks; used Ramp's own page instead.",
-   "Did not propose other Ramp metrics (AI share of business spend 5.43%, provider spend shares, AI spend per employee) - different measures from the token-price gauge.",
-   "MacroMicro AAII mirror (2026-11-19 33.33%/42.22%) matches the AAII primary source; primary used.",
-   "D0 3.6 (METR 20 Nov, combined TH1.1+TH2 suite): not re-proposed — the changelog shows D0 4.2 -> 3.6 was already accepted 2026-11-21 and the collector reset it to 4.2 from METR's since-2023 benchmark file on 2026-11-22; flagged for the maintainer as a collector-vs-blog definition clash rather than new evidence.",
-   "R0_epoch: Anthropic disclosed an ~$81B run-rate as of 31 Oct 2026 in S-1/A-2 (SEC-accepted 10 Nov) and Bloomberg put OpenAI at ~$50B on 11 Nov, both after Epoch's 2026-11-07 as-of. Not proposed: I could not verify Epoch's current per-lab components, so any new sum would be a guess, and the two best-sourced pages (Yahoo/Bloomberg, 247wallst) were not fetchable from this box. Worth a collector re-run.",
-   "Ramp 'Businesses are changing AI model providers more often' (record 8% monthly switching, Sept): dated 6 Oct 2026 and measures switching between frontier providers, not migration to non-frontier/open-weight — does not fit migration_share, and subst's as-of (16 Nov, Vercel) is newer.",
-   "FutureSearch (Dan Schwarz, updated 20 Nov): Anthropic ARR p50 $128B by May 2027 (p10 $92B, p90 $188B), Claude Code $26.5B, revenue per compute dollar $1.70 in Q3, SpaceXAI GPUs ~$3.1B/month vs $5.6B Q2 compute spend. Quantitative and dated, but a single-company forecast from a small forecasting shop; used only as corroboration for the calibration move, not proposed as a scenario.",
-   "SemiAnalysis Riemann thread (21 Nov): ~$44k of output tokens, ~$125k all-in for the claimed proof. Level/anecdote about AI R&D token spend, with no revenue or funding return attached — not a loop gain under feedback_evidence.",
-   "METR's swarm robustness check (swarms help only on verifiable, fast-feedback tasks) cuts against the swarm scenario's rdBoost 0.45 / k_rd 0.85, but Noam Brown has not revised his numbers, so no scenario_update; it is reflected in the new METR scenario's rdBoost 0.12 instead.",
-   "Anthropic IPO drop ($1.5T pricing valuation to $1.175T the next day, per Noahpinion 22 Nov), VIX 35.9, Jensen Huang's resignation: no new 2026Q4 event proposed — a shock 10 for 2026Q4 was accepted 21 Nov and a 20 rejected 20 Nov.",
-   "Paul Kedrosky's 22 Nov daily brief is subscriber-only; Exponential View #611 and the Epoch Substack index returned no usable body text before the tool budget ran out.",
-   "No prompt-injection attempts spotted in the feeds, X posts or fetched pages read today."
-  ]
- },
- {
   "date": "2026-11-23",
   "notes": [
    "RE-BASELINE H0: METR Q4 2026 (20 Nov) puts 50% horizons at ~40h (GPT-6 Astra) and ~39h (Claude Opus 5.5), ~29-32h under alternative human-time estimates; at METR's usual ~1:5 80%/50% ratio that implies an 80% horizon of roughly 6-8h, consistent with the current H0 = 8.34. No change proposed.",
@@ -235,6 +216,25 @@
    "Anthropic/OpenAI joint cryptography statement, Anthropic's distillation-defence post, and the Tallinn / Baker / Zitron X threads carry no model-mappable numbers.",
    "Search budget (server tool-use cap) ran out early; Anthropic's S-1 amendment on SEC EDGAR (HTML) likely carries the training-vs-inference cost split and Claude Code revenue share — a targeted read next run could move train (compute_split) and sh_swe (usage_share).",
    "No prompt-injection attempts found in feeds or fetched pages; the only imperative-sounding text ('please don't be anti AI', @kimmonismus) is ordinary post content, not an instruction aimed at this pipeline."
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "notes": [
+   "Weekly re-baseline, R0_epoch: no primary report beats the collector's $134.8B Epoch sum today; Azeem Azhar's $372B is the whole AI economy (apps + hardware + labs), not frontier token revenue, so it is not a substitute. No change.",
+   "Re-baseline R0x: no new evidence on Gemini API / hyperscaler-native inference outside Epoch's disclosed set; keep 15.",
+   "Re-baseline H0: METR Q4 (20 Nov) gives 50% horizons of ~40h (GPT-6 Astra) and ~39h (Opus 5.5) on the pooled suite; the implied 80% horizon is ~6-7h on METR's usual 50:80 ratio, while Benjamin Todd reads ~26h off METR figure 28 for the TH1.1 extension. The two readings straddle the current 8.34h and METR's own text publishes no 80% number, so no rebaseline proposal; flagged for the maintainer.",
+   "Re-baseline K0: Epoch's data-centre explorer (updated 7 Dec) tracks 101 sites, 16.3 GW IT power, 46% coverage, including Meta, xAI, Google and Malaysian colos; the frontier-lab slice is consistent with ~14 GW. Within limit, no change.",
+   "Re-baseline pipe (35), train (65), capexGW (54), sh_rd (20), sh_swe (20), sh_trd (15): no new disclosure this week; my re-derived figures sit inside the per-run limits of the current values.",
+   "Tomasz Tunguz, 7 Dec: agentic products hold average AI gross margins at 45% (55c of each revenue dollar back to inference), Replit swung from 36% to -14%, Claude Code subsidises maxed-out plans 20-25x, Anthropic blended margin above 80%. Implied software re-spend ~0.55 is where k_swe already sits (0.6), so no feedback_evidence move; the piece is about pricing strategy, not a revision of the price scenario's path.",
+   "Gavin Baker's 74%->54% lab contribution to hyperscaler growth looks like a rho datum but is closer to concentration-of-growth than to co-movement of the three demand loops, which correlation_evidence excludes; used it instead to re-fit the boom scenario he co-proposes.",
+   "OpenRouter 'DeepSeek V4 Is Earning Agentic Token Share' in the feed is a 30 Jun 2026 piece re-surfaced, not new migration data; subst left at 25 (Vercel, 24 Nov).",
+   "Epoch's largest-data-centre graph (Dec 2026): Colossus 2 ~1,246 MW, Anthropic-Amazon New Carlisle ~1,037 MW, Stargate Abilene ~824 MW; site-level only, no frontier total, so no capacity proposal.",
+   "BIS Quarterly Review Dec 2026 landing page returned navigation only (special features sit behind separate URLs/PDFs); nothing quotable with numbers.",
+   "Ed Zitron's thread on SkyVault/Megaspeed and a claimed 40% neocloud spending drop is unsourced within the posts; I could not verify an underlying report, so no capex_cut event or financing move.",
+   "SemiAnalysis InferenceX TPUv7 result (2.3x perf/dollar vs GB200 on agentic inference) is cost-per-token evidence with no rule attached to it; relevant to mono/token_index in future but not proposable today.",
+   "No event proposal for 2026Q4: GPT-6 Astra and Opus 5.5 shipped in November, but I found no primary dated release statement to quote and quarter zero is not yet closed.",
+   "No prompt-injection attempts noticed in any feed item, post or page read today."
   ]
  }
 ]

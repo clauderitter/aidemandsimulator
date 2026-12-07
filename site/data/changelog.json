@@ -1,5 +1,79 @@
 [
  {
+  "date": "2026-12-07",
+  "source": "https://dcmap.us/insights/policy/",
+  "kind": "rejected",
+  "target": "https://dcmap.us/insights/policy/",
+  "old": null,
+  "new": "US Data Center Policy Tracker (dcmap.us)",
+  "reason": "The fetched page returned no readable text, so the cited counts of state actions and pauses could not be verified and the feed would not be machine-readable for future checks."
+ },
+ {
+  "date": "2026-12-07",
+  "source": "https://x.com/GavinSBaker/status/2129694349881745894",
+  "kind": "rejected",
+  "target": "scenario:boom",
+  "old": null,
+  "new": "Re-fit on Gavin Baker's 6 Dec 2026 read: hyperscale revenue growth accelerating 39% (Q1) to 54% (Q3) with the OpenAI/Anthropic share of that growth down from 74% to 54%, plus accelerating training spend.",
+  "reason": "The cited evidence is a single X post whose only numbers concern hyperscaler revenue growth composition, and it supports none of the proposed re-fit's substantive changes (pipe 35→42, buildMax, orgX, and the replacement of the util-linked mono override with a flat 55), so the move is a fidelity patch dressed as new evidence."
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "accepted",
+  "target": "orgX",
+  "old": 1.4,
+  "new": 1.5,
+  "reason": "Unlike the earlier company-level attempts, this is an economy-wide, third-party measure of AI revenue growth (run-rate $372B, 4x year-on-year, doubling every six months) set against the model's ~2.4x at quarter zero, which is the observed-versus-modelled comparison the calibration rule asks for, and the capped +0.1 move stays inside the monthly drift window. Rule growth_calibration; “The AI economy earned $212 billion over the last twelve months. The annualized run-rate reached $372 billion in November, 4x last year’s lev” Capped: target 1.5, continues next run.",
+  "source": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
+  "capped": true,
+  "target_value": 1.5
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "accepted",
+  "target": "D0",
+  "old": 4.2,
+  "new": 3.6,
+  "reason": "METR's own Q4 2026 capability update states the combined TH1.1+TH2 horizon doubling time directly at roughly 3.6 months, a primary and far fresher reading of exactly the quantity D0 encodes, and the live state still shows the stale 4.2 from April. Rule metr_doubling; “On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months”",
+  "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-07).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +24%",
+  "new": "+44% vs +24%",
+  "reason": "Observed from source (2026-12-07).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "21.3%",
+  "new": "36.4%",
+  "reason": "Observed from source (2026-12-07).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "348bp",
+  "new": "355bp",
+  "reason": "Observed from source (2026-12-04).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
   "date": "2026-12-06",
   "source": "https://epoch.ai/data/ai-data-centers",
   "kind": "accepted",
@@ -3526,77 +3600,5 @@
   "old": null,
   "new": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
   "reason": "A named chief economist's recurring, chart-backed series on token-spend growth and hyperscaler returns is a primary source the model is currently reading second-hand, so adding it to the watchlist is warranted."
- },
- {
-  "date": "2026-10-29",
-  "source": "https://www.wheresyoured.at/exit-liquidity/",
-  "kind": "accepted",
-  "target": "scenario:contagion",
-  "old": "updated",
-  "new": "updated",
-  "reason": "Same proponent's 28 Oct 2026 S-1 read is fresher and primary-document-based than the August post, the quoted $2.00→$1.70 revenue-per-dollar-of-compute and the \"next few quarters\" of non-cancellable obligations support pulling the shock cluster to 2027Q4, and the sensitive rho/betaX settings are left untouched."
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "37%",
-  "new": "34%",
-  "reason": "Observed from source (2026-10-29).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-29).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.8%",
-  "new": "8.3%",
-  "reason": "Observed from source (2026-10-29).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "17.5",
-  "new": "16.9",
-  "reason": "Observed from source (2026-10-28).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "330bp",
-  "new": "318bp",
-  "reason": "Observed from source (2026-10-27).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-27).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-29",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.00%",
-  "new": "4.99%",
-  "reason": "Observed from source (2026-10-27).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
  }
 ]
