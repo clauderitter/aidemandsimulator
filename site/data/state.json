@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T18:54:59.593Z",
+ "generated_at": "2026-12-09T21:29:39.467Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -55,14 +55,14 @@
    "short": "Cattani’s attribution. No public figure supports a trading share; quant demand is real but unquantified."
   },
   "H0": {
-   "value": 9.84,
+   "value": 8.34,
    "label": "80% task horizon today",
    "hidden": false,
    "basis": "METR Time Horizon 1.1: Claude Mythos Preview 3h06m at 80% success (measured Mar 2026), o3 30 min. Fable 5 / Mythos 5 have no METR measurement yet. Horizons are human-expert task length; METR flags measurements above 16 h (50%) as unreliable.",
    "as_of": "2026-04-07",
    "type": "derived",
    "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "rule": "latest state-of-the-art 80%-success time horizon in METR’s benchmark file, in hours",
    "short": "Latest state-of-the-art 80%-success horizon in METR’s benchmark file (Claude Mythos Preview, measured March 2026).",
    "meas_value": 3.1,
@@ -393,14 +393,14 @@
    "short": "Assumption: bounded tasks stop pulling demand once the horizon passes a working week."
   },
   "subst": {
-   "value": 25,
+   "value": 20,
    "label": "Migration to non-frontier models",
    "hidden": false,
    "basis": "Vercel AI Gateway (tens of trillions of production tokens/month): open-weight models ran 71.5% of gateway tokens and took 23% of spend in September 2026, up from 56% and 14% in August — direct production-traffic evidence of bounded work migrating off frontier endpoints, with frontier spend still growing in absolute terms. (estimate, 2026-10-15). Same series that set the current value: Vercel AI Gateway production index (tens of trillions of production tokens/month). September data: open weight 71.5% of tokens (vs 56% in August) and 23% of spend (vs 14%), a share of spend that 'has more than quadrupled since June'. The article also reports 'Since December, spend on frontier models has grown tenfold; spend on open-weight models has grown more than seventyfold' and that almost one in three teams switched their most-used lab in September, an index record - bounded work keeps leaving frontier",
-   "as_of": "2026-11-24",
+   "as_of": "2026-12-09",
    "type": "estimate",
-   "source": "https://x.com/arakharazian/status/2125311788287713472",
-   "updated": "2026-11-25",
+   "source": "https://x.com/arakharazian/status/2130698846904717576",
+   "updated": "2026-12-09",
    "rule": "",
    "short": "Vercel AI Gateway (tens of trillions of production tokens/month): open-weight models ran 71.5% of gateway tokens and took 23% of spend in September 2026, up from 56% and 14% in August — direct production-traffic evidence of bounded work migrating off frontier endpoints, with frontier spend still growing in absolute terms."
   },
@@ -765,6 +765,14 @@
    "label": "A valuation shock actually happened inside quarter zero and should be recorded as a realised event. AP (20 Nov 2026): S&",
    "source": "https://thebusinessjournal.com/sp-500-stock-market-selloff-nasdaq-ai-stocks/",
    "added": "2026-11-21"
+  },
+  {
+   "q": "2026Q4",
+   "type": "rate",
+   "v": 0.25,
+   "label": "A rate shock actually happened in quarter zero: the FOMC hiked 25bp on 9 Dec 2026 by a 12-0 vote, the second hike of 202",
+   "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "added": "2026-12-09"
   }
  ],
  "scenarios": [
@@ -830,7 +838,7 @@
     "checks": [
      "OUT: 2027Q4 $581B vs $600–1500B"
     ],
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   },
   {
@@ -877,7 +885,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   },
   {
@@ -1201,10 +1209,10 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $265B vs $225–340B",
-     "ok: 2028Q4 $522B vs $395–675B"
+     "ok: 2027Q4 $266B vs $225–340B",
+     "ok: 2028Q4 $525B vs $395–675B"
     ],
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   },
   {
@@ -1311,14 +1319,15 @@
    "camp": "bear",
    "name": "Concentrated customer base, human-paced usage",
    "who": "Ara Kharazian and Ryan Stevens, Ramp Economics Lab",
-   "when": "30 Nov 2026 (prior reads 19 Nov, 2 Nov, 27 Oct, 14 Oct, 2 Sep 2026)",
-   "thesis": "Demand is concentrated and still human-paced: 80% of OpenAI and Anthropic enterprise revenue comes from 1% of customers, themselves tech and AI firms, and Ramp's 30 Nov note finds token usage follows the workweek — Sunday's share fell from 9.8% in Q4 2025 to 6.3% in Q3 2026, matching card transactions at 6.5% — so the agentic 'software factories' that justify unbounded growth are not in the payments data. In the week ending 27 Nov total token spend fell 10.6% month-on-month while volume rose 8.1%, Anthropic took 60.7% of token spend, and the top 1% of payers spent a median $10,130 per employee per month against $16.22 for the median firm. A drawdown in that narrow cohort pulls the whole demand curve down with it.",
-   "src": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
+   "when": "9 Dec 2026 (prior reads 30 Nov, 19 Nov, 2 Nov, 27 Oct, 14 Oct, 2 Sep 2026)",
+   "thesis": "Demand is concentrated, human-paced and decelerating as firms mature: 80% of OpenAI and Anthropic enterprise revenue comes from 1% of customers, token usage follows the workweek, and Ramp's 9 Dec cut shows a typical firm's AI spend growth falling from about 23% a month in year one to 6.8% a month by month eighteen, with November panel spend up just 0.6% and the two leading labs diverging (OpenAI -6.2%, Anthropic +5.5%). Open-source models are not the escape valve - 1% of business spend, excluding self-hosted - they are a price cap, while spend on frontier models still triples over a firm's first two years. The implication is that aggregate growth is an adoption-cohort effect that fades as the installed base matures.",
+   "src": "https://x.com/arakharazian/status/2130696186558570524",
    "p": {
     "rho": 0.78,
     "betaX": 1.35,
-    "k_oth": 0.07,
-    "orgX": 1
+    "k_oth": 0.09,
+    "orgX": 0.95,
+    "subst": 12
    },
    "e": [
     {
@@ -1338,7 +1347,7 @@
     }
    ],
    "status": "active",
-   "updated": "2026-12-05",
+   "updated": "2026-12-09",
    "added": "2026-09-03",
    "core": false
   },
@@ -1530,9 +1539,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "fms_tailrisk",
@@ -1559,12 +1568,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "36.8%",
-   "sub": "8 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "40.2%",
+   "sub": "9 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "aaii",
@@ -1575,17 +1584,18 @@
    "as_of": "2026-12-02",
    "auto": false,
    "updated": "2026-12-06",
-   "cadence_days": 7
+   "cadence_days": 7,
+   "next_check": "2026-12-12"
   },
   {
    "id": "vix",
    "label": "VIX",
-   "value": "23.3",
-   "sub": "7 Dec 2026 close (CBOE)",
+   "value": "21.8",
+   "sub": "8 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "fed_fsr",
@@ -1612,12 +1622,12 @@
   {
    "id": "h100_rental",
    "label": "H100 rental price",
-   "value": "$3.06/hr H100",
-   "sub": "Turned up while chasing Tunguz's GPU-rent footnote. Silicon Data's daily H100 rental index (the market measure behind the $2.40-3.20/hr range now carried as of 3 Nov) printed $3.06/GPU-hr on 10 Nov, t",
-   "src": "https://www.silicondata.com/blog/hopper-ampere-gpu-rents-coreweave-repricing",
-   "as_of": "2026-11-10",
+   "value": "$3.18/hr H100",
+   "sub": "Newer reading of the same gauge from its own source (Silicon Data's H100 rental index, SDH100RT). Gauge currently shows $3.06 as of 2026-11-10; Silicon Data's 9 Dec research note prints $3.18 spot, wi",
+   "src": "https://www.silicondata.com/blog/anthropic-s1-openai-compute-commitments",
+   "as_of": "2026-12-09",
    "auto": false,
-   "updated": "2026-11-26",
+   "updated": "2026-12-09",
    "cadence_days": 30
   },
   {
@@ -1668,21 +1678,21 @@
    "id": "dgs10",
    "label": "10-year Treasury yield",
    "value": "5.01%",
-   "sub": "4 Dec 2026 (FRED DGS10); Fed funds effective 3.89%",
+   "sub": "8 Dec 2026 (FRED DGS10); Fed funds effective 3.89%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "363bp",
-   "sub": "7 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 96bp",
+   "value": "360bp",
+   "sub": "8 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 95bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "vc_h1",
@@ -1699,11 +1709,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "3.89%",
-   "sub": "4 Dec 2026 (FRED DFF)",
+   "sub": "8 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   },
   {
    "id": "growth_check",
@@ -1711,9 +1721,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "auto": true,
-   "updated": "2026-12-08"
+   "updated": "2026-12-09"
   }
  ],
  "frozen": [],

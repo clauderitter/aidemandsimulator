@@ -1,5 +1,131 @@
 [
  {
+  "date": "2026-12-09",
+  "source": "https://x.com/arakharazian/status/2130696186558570524",
+  "kind": "accepted",
+  "target": "scenario:rampconc",
+  "old": "updated",
+  "new": "updated",
+  "reason": "The same proponent published fresh panel numbers that sharpen the existing concentration-and-maturity thesis, and the restated figures and overrides track the quoted Ramp release."
+ },
+ {
+  "date": "2026-12-09",
+  "source": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+  "kind": "rejected",
+  "target": "sh_swe",
+  "old": null,
+  "new": 22,
+  "reason": "Vercel's three-in-ten dollars is the share of all identified agents, mixing coding harnesses with product agents on a developer-skewed panel, so it measures agent share rather than the software-engineering share and is in any case consistent with the current 20."
+ },
+ {
+  "date": "2026-12-09",
+  "source": "https://x.com/arakharazian/status/2130698838243741874",
+  "kind": "rejected",
+  "target": "k_oth",
+  "old": null,
+  "new": 0.15,
+  "reason": "The quote documents adoption-curve deceleration (23% to 6.8% a month) in per-firm spend, not revenue returned per dollar of token spend and re-spent, and using a slowdown finding to raise a loop gain is not supported."
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "accepted",
+  "target": "subst",
+  "old": 25,
+  "new": 20,
+  "reason": "Ramp's lead economist states open-source uptake is only 1% of business card spend, a fresher dollar-weighted read that argues the Vercel-based 25 overstates migration; moved down one speed-limited step, with the self-hosted exclusion as the reason not to go further. Rule migration_share; “Open source models are definitely a threat to OpenAI and Anthropic, but their uptake is relatively low (1% of business spend, excluding self”",
+  "source": "https://x.com/arakharazian/status/2130698846904717576"
+ },
+ {
+  "date": "2026-12-09",
+  "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "kind": "accepted",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": "rate 0.25",
+  "reason": "The FOMC statement is primary evidence of a realised 25bp hike on 9 Dec 2026, and the recorded 0.25pp matches the quote exactly rather than the larger path assumed by the rate scenario."
+ },
+ {
+  "date": "2026-12-09",
+  "source": "https://www.silicondata.com/blog/anthropic-s1-openai-compute-commitments",
+  "kind": "accepted",
+  "target": "gauge:h100_rental",
+  "old": "$3.06/hr H100",
+  "new": "$3.18/hr H100",
+  "reason": "Same measure from the same primary source (Silicon Data's spot H100 rental index), one month fresher, printing $3.18/GPU-hr."
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-09).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-09).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "H0",
+  "old": 9.84,
+  "new": 8.34,
+  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 2 quarters to 2026Q4 at the current doubling rate.",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "36.8%",
+  "new": "40.2%",
+  "reason": "Observed from source (2026-12-09).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "23.3",
+  "new": "21.8",
+  "reason": "Observed from source (2026-12-08).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "363bp",
+  "new": "360bp",
+  "reason": "Observed from source (2026-12-08).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "3.89%",
+  "new": "3.89%",
+  "reason": "Observed from source (2026-12-08).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.01%",
+  "new": "5.01%",
+  "reason": "Observed from source (2026-12-08).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-08",
   "source": "https://x.com/SemiAnalysis_/status/2130030808941449258",
   "kind": "rejected",
@@ -3474,131 +3600,5 @@
   "new": "+40% vs +24%",
   "reason": "Observed from source (2026-11-01).",
   "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-01",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.4%",
-  "new": "9.7%",
-  "reason": "Observed from source (2026-11-01).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-31",
-  "source": "https://tomtunguz.com/crossing-the-trillion-dollar-chasm/",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 12,
-  "reason": "The quote records that two hyperscalers sold off on earnings day but contains none of the 12% magnitude or risk-gauge moves the event would log, and the quarter is still open."
- },
- {
-  "date": "2026-10-31",
-  "source": "https://x.com/edzitron/status/2116362256065999134",
-  "kind": "rejected",
-  "target": "fin",
-  "old": null,
-  "new": 1.5,
-  "reason": "A single X post about one equity round repricing shows financing terms tightening but not that buildout pace responds more sharply to credit and market conditions, which is what fin governs."
- },
- {
-  "date": "2026-10-31",
-  "source": "https://tomtunguz.com/crossing-the-trillion-dollar-chasm/",
-  "kind": "rejected",
-  "target": "capexGW",
-  "old": null,
-  "new": 48,
-  "reason": "A single self-builder's $38B/GW all-in cost, derived second-hand from one company's capex pace, is not a fleet-wide figure and is weaker evidence than the Nvidia per-GW content that currently sets capexGW, consistent with the 28 September rejection."
- },
- {
-  "date": "2026-10-31",
-  "source": "https://tomtunguz.com/crossing-the-trillion-dollar-chasm/",
-  "kind": "rejected",
-  "target": "R0x",
-  "old": null,
-  "new": 20,
-  "reason": "The quote reports Google Cloud revenue and a token-throughput figure whose magnitude matches Google's all-surfaces token count rather than paid external API revenue, so the proposed $20B rests on an assumed price per token rather than on the quoted evidence."
- },
- {
-  "date": "2026-10-31",
-  "source": "https://futuresearch.ai/anthropic-financial-forecast/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.4,
-  "reason": "This is the same Anthropic Q3 datapoint (+45% sequential, a deceleration from more than doubling) already rejected for orgX on 17, 21 and 28 October, and one lab's revenue is not evidence that token spend across segments is outgrowing the model."
- },
- {
-  "date": "2026-10-31",
-  "source": "https://www.aaii.com/sentimentsurvey",
-  "kind": "accepted",
-  "target": "gauge:aaii",
-  "old": "36.9% / 45.8%",
-  "new": "37.8% / 41.4%",
-  "reason": "AAII's own survey page gives a one-week-fresher reading of the identical measure (week ending 28 Oct: bulls 37.8%, bears 41.4%, spread -3.6pp), so the gauge refreshes from its primary source."
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "34%",
-  "new": "34%",
-  "reason": "Observed from source (2026-10-31).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-10-31).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "9.2%",
-  "new": "9.4%",
-  "reason": "Observed from source (2026-10-31).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "17.2",
-  "new": "19.4",
-  "reason": "Observed from source (2026-10-30).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "314bp",
-  "new": "326bp",
-  "reason": "Observed from source (2026-10-29).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-10-29).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-10-31",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.05%",
-  "new": "4.98%",
-  "reason": "Observed from source (2026-10-29).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
  }
 ]

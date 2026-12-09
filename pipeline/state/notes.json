@@ -1,20 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "notes": [
-   "Ramp Nov index also shows OpenAI token spend +2.1% m/m and Anthropic +0.5% in October vs implied x4.8/yr for software: a case for cutting k_swe to 0.5, not proposed because it directly contradicts the Epoch-based aggregate calibration and is already encoded in the rampconc scenario.",
-   "Ramp: frontier models (Opus, Fable, Sol, Astra) took 69.5% of October spend, up from 67.7% - migration paused; that read is older than the 16 Nov Vercel-based subst=27, so no subst proposal.",
-   "Kedrosky's 24 Nov brief ('AI debt hits $450bn') is paywalled; only aggregator secondaries available, and the $450-680bn AI-debt totals are a different measure from the $284B hyperscaler-bond gauge, so no fin or gauge move.",
-   "Epoch data-centre dashboard 15.1 GW IT power at 43% coverage includes Chinese, Malaysian and Meta sites; not comparable to K0 = frontier-lab GW, so no capacity proposal.",
-   "Epoch's S-1-derived series also implies OpenAI 2025 compute was $8.0B inference vs $8.3B R&D (~50/50), older than the current train=65 basis, so no compute_split move.",
-   "Axios story on unreleased models being 'too powerful to release' (via @kimmonismus) carries no numbers; the VP != VNP and Riemann proof claims are capability anecdotes, so no event proposed.",
-   "Tunguz/Artemis 31,000 PRs per quarter and 4-8 agents per engineer is usage level, not a loop gain, so not proposed under feedback_evidence.",
-   "edzitron's Jefferies $44bn Nvidia revenue figure and the SemiAnalysis China memory-import post are supply/price signals without a per-GW cost figure; no cost_per_gw move.",
-   "web_search and web_fetch budgets ran out mid-session; Vercel's November AI Gateway index (covering October) could not be verified and should be the first check next run, as should the November Fed Financial Stability Report for the fed_fsr gauge.",
-   "No prompt-injection attempts seen in the feeds, posts or pages read today."
-  ]
- },
- {
   "date": "2026-11-25",
   "notes": [
    "Primary Fed pages (Nov 2026 FSR PDF and accessibility tables) were not fetchable from this environment; reading corroborated by CNBC, Axios and multiple other reports all citing 87% vs 50% prior, same survey measure.",
@@ -234,6 +219,23 @@
    "Kedrosky brief also reports Nvidia's NT 10-Q and the Wachtell export-control inquiry (filing due 9 Dec) — governance, not a model input; watch for the filing.",
    "No new METR measurement in the feed; D0/H0 were rewritten by the collector today (3.6→4.2, 8.34→9.84) and metrq4 was updated 6 Dec, so no capability proposal.",
    "No prompt-injection style instructions encountered in the fetched pages or posts this run; Zitron's and Kedrosky's pages carry subscription solicitations only, which I ignored."
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "notes": [
+   "aaii: no newer reading. AAII's own survey page (fetched 2026-12-09) still shows 'This week's results Week ending December 2, 2026' with Bullish 42.7% / Neutral 22.6% / Bearish 34.7%, identical to the current gauge value and as_of date; the week-ending-Dec-9 survey closes today and publishes Thursday Dec 10.",
+   "Checked seekingalpha coverage of the same AAII release (Dec 3-4, 2026: bullish +5.6pp to 42.7%, bearish -10.7pp to 34.7%) - same week, not newer.",
+   "insights.aaii.com latest posts show nothing after the 'Pessimism Falters' (week ended Dec 2) issue.",
+   "orgX / growth_calibration: fast lane is open (15 weeks over threshold) but orgX was just moved 1.4 -> 1.5 on 7 Dec, and today's two best demand reads cut against another raise - Ramp has November panel AI spend up only 0.6% m/m and Silicon Data reports OpenAI's run-rate flat near $50B from September to November, about 20% below its internal Q4 target. Left for next week's ledger.",
+   "R0_epoch: Silicon Data's 9 Dec note puts OpenAI at about $50B (stalled since September) and Anthropic at about $81B after a $10B October. Not proposed - the collector rewrites R0_epoch daily from Epoch and the two components already roughly sum to the current 134.8.",
+   "fin: SemiAnalysis (9 Dec) reports Taiwan ODM net working capital doubling from $64B (end-2024) to $140B (3Q26) and ODM debt from $50B to $108B, heading to ~$176B by 2028 - real financing evidence, but a fin move to 1.6 was rejected on 8 Dec, so not re-proposed this run.",
+   "Anthropic S-1/A: $900.9B of compute commitments, about 11x run-rate; OpenAI's reported at ~$750B through 2030, about 15x. Commitments, not GW and not debt, so no rule fits cleanly; worth a capacity_disclosure proposal if a GW figure is published.",
+   "OpenRouter Insights post on the GPT-5.5 price increase (OpenAI doubling per-token prices) would be material counter-evidence for the price-collapse scenario, but the search/fetch budget ran out before I could verify a quote.",
+   "Vercel: open-weight at 62% of gateway tokens in November (down from a peak above 75% in September) and US providers taking 96 cents of every dollar spent on Chinese open-weight models - used in the subst rationale rather than as a separate proposal.",
+   "Kedrosky's 9 Dec post summarises the same Ramp AI Index; cited the Ramp primary (Kharazian) instead.",
+   "No scenario_new: the four rotating slots are full (rampconc, swarm, harder, metrq4) and nothing today was distinct enough to displace one - the Vercel bifurcation thesis overlaps the existing price and coding scenarios.",
+   "No prompt-injection attempts noticed in the feeds or posts read today; the Silicon Data page carries a 'Summarize with AI' link containing instructions aimed at a chatbot, which I ignored as page furniture."
   ]
  }
 ]
