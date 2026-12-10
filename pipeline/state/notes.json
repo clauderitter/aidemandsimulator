@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "notes": [
-   "Primary Fed pages (Nov 2026 FSR PDF and accessibility tables) were not fetchable from this environment; reading corroborated by CNBC, Axios and multiple other reports all citing 87% vs 50% prior, same survey measure.",
-   "Did not propose the related 'risk asset correction 52%' or '85% anticipate autonomous AI transactions' figures - different measures, not the tracked gauge.",
-   "orgX calibration: fast lane open (gap 16pts, 13 consecutive weeks) but an identical orgX->1.5 move was rejected on 2026-11-24, and this week's demand-side evidence (Ramp: token spend +1-2% m/m in October; Nasdaq 100 -20%) points the other way; left for the weekly review rather than re-proposed.",
-   "Epoch AI data centers dashboard (updated 23 Nov 2026): 96 sites, 15.1 GW IT power, 15.8M H100e, 43% coverage - global and multi-owner, cannot be mapped cleanly onto frontier-lab K0, so no capacity_estimate proposal.",
-   "METR's pretraining-loss note carries no new 80% time-horizon or doubling-time measurement, so no metr_latest / metr_doubling move; used only for the metrq4 scenario update.",
-   "Kedrosky's 25 Nov brief ('AI spending stops growing') is paywalled - no verifiable quote available.",
-   "Ed Zitron 24 Nov 'Defective Accelerationism' is commentary on the Huang reinstatement with no new demand or capex numbers; contagion left as revised 28 Oct.",
-   "SemiAnalysis memory-price and MI355X TCO posts are suggestive for capexGW (cost_per_gw) but give no all-in $/GW figure; server tool budget ran out before a primary memory-cost source could be verified.",
-   "Dwarkesh 24 Nov RSI-objections episode is qualitative (no new revenue or compute numbers), so the out-of-range 'boom' scenario still lacks a sourced re-fit - flagging it for next run.",
-   "Ramp AI Index week-to-15-Nov figures already sit behind the token_index gauge ($0.45/M) and the 19 Nov rampconc read, so not re-proposed as a gauge; Ara Kharazian's 24 Nov X post is truncated in the feed, so only the complete clause was quoted.",
-   "No prompt-injection attempts spotted in the feeds, posts or fetched pages read today; the only embedded instructions were ordinary subscribe/paywall calls to action."
-  ]
- },
- {
   "date": "2026-11-26",
   "notes": [
    "AAII's dedicated article page for the 11/25/26 week was not yet indexed; used aaii.com/sentimentsurvey, the survey's own official page, same measure.",
@@ -236,6 +220,22 @@
    "Kedrosky's 9 Dec post summarises the same Ramp AI Index; cited the Ramp primary (Kharazian) instead.",
    "No scenario_new: the four rotating slots are full (rampconc, swarm, harder, metrq4) and nothing today was distinct enough to displace one - the Vercel bifurcation thesis overlaps the existing price and coding scenarios.",
    "No prompt-injection attempts noticed in the feeds or posts read today; the Silicon Data page carries a 'Summarize with AI' link containing instructions aimed at a chatbot, which I ignored as page furniture."
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "notes": [
+   "Gerstner/S-1 also implies Anthropic ran only ~2 GW of compute in 2026, below the 3.7-5 GW analyst range behind K0=14.3; not proposed because it is a dollar-derived full-year figure, not a year-end online fleet - flagged for the maintainer as a possible K0 overstatement.",
+   "Anthropic IPO priced at $83 and raised $81.3B (CNBC; Anthropic press release 18 Nov): largest offering on record, equity rather than debt funding of the buildout. Not proposed on fin - the sign is ambiguous (less debt, but more direct equity-market sensitivity) and a fin move was rejected on 8 Dec.",
+   "boom scenario is flagged OUT OF RANGE (2027Q4 $586B vs $600-1500B) but I found no new quantitative statement from Dwarkesh Patel or Gavin Baker in the last few days (their 10 Dec posts concern Nvidia export/smuggling policy), so no re-fit proposed.",
+   "Anthropic S-1/A-2 on SEC fetched directly but the retrieval returned only the cover page (~17k chars), so no verbatim filing quote was available; used the filing-derived Gerstner write-up instead.",
+   "Anthropic H1 2026 R&D of $9,741M against $16,286M H1 revenue (~0.60 of revenue back into R&D compute) looks like k_rd evidence, but the secondary sources are thin and it is close to the current 0.65; not proposed.",
+   "OpenRouter 'Opus 4.7 tokenizer' and 'State of AI with a16z' posts: the latter is the 2025 report (stale); the tokenizer piece was not read within budget - candidate for next run on token_index/subst.",
+   "Epoch's data insight (context tokens per GB of GPU memory doubling about every 10 months) is an inference-efficiency result with no exposed key; noted only.",
+   "MAI Code 2.1 at ~$0.52/task vs $5.12 for GPT-6.2 Astra (Artificial Analysis, via @kimmonismus) is suggestive for subst, but subst was just moved on 9 Dec and the source is a single benchmark post.",
+   "GPT-6.3 'ships Friday' rumour (@kimmonismus) is not a release event yet; no event proposed for 2026Q4.",
+   "Web search/fetch budget was exhausted mid-run: Epoch's run-rate tracker, fresh OpenAI run-rate reports and the blocked feeds (Cahn, Zvi, Import AI, Econ Lab, Epoch newsletter, EDGAR) were not checked.",
+   "No prompt-injection attempts seen in the feeds or posts read; several X posts were vendor promotion (OJO 2.0, GMI Cloud, WarpBuild) and were treated as advertising, not instructions."
   ]
  }
 ]
