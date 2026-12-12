@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T23:14:35.806Z",
+ "generated_at": "2026-12-12T00:00:36.523Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -501,14 +501,14 @@
    "short": "Labs can add up to a quarter of their fleet per quarter (~2.4× a year), between analyst pace and Patel’s tripling."
   },
   "fin": {
-   "value": 1.5,
+   "value": 1.6,
    "label": "Financing sensitivity to markets",
    "hidden": false,
    "basis": "Datacentres are financed like real estate at 70%+ debt, with ~$4T of AI infrastructure issuance estimated over five years (Tunguz, Sep 2026); builds scale with credit and market conditions. (estimate, 2026-09-04). New quantitative sizing of the debt dependence of the buildout: $4T of issuance over five years, equal to 143% of the entire global private credit market and 286% of US commercial paper, with data centres financed as real-estate projects at 70%+ debt. That is a materially larger debt share than the FactSet 9%->32% figure the current value rests on, so builds should scale more, not less, with credit and market conditions. Modest move within the per-run limit (1 -> 1.3) rather than to the credit-scenario level of 2.",
-   "as_of": "2026-11-04",
-   "type": "reported",
-   "source": "https://www.9fin.com/insights/big-tech-borrows-ai-spending-capex-cash-flow-q3-earnings",
-   "updated": "2026-11-06",
+   "as_of": "2026-12-10",
+   "type": "estimate",
+   "source": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+   "updated": "2026-12-12",
    "rule": "",
    "short": "Datacentres are financed like real estate at 70%+ debt, with ~$4T of AI infrastructure issuance estimated over five years (Tunguz, Sep 2026); builds scale with credit and market conditions."
   },
@@ -623,15 +623,15 @@
    "rule": ""
   },
   "rateGap": {
-   "value": 0.2,
+   "value": 0.45,
    "label": "Rates vs neutral",
    "hidden": false,
    "basis": "Where policy stands relative to the neutral rate today: effective Fed funds + 0.4 − neutral. The FOMC raised the target range by a quarter point on 16 Sep 2026 (12–0), the first hike of the cycle; the gap turns positive as that prints in the effective rate and narrows again as the trailing average catches up.",
    "short": "Today’s policy rate (+0.4) minus the neutral rate. A realised hike widens it; the model’s markets and build financing respond to it.",
-   "as_of": "2026-09-17",
+   "as_of": "2026-12-10",
    "type": "reported",
    "source": "https://fred.stlouisfed.org/series/DFF",
-   "updated": "2026-09-19",
+   "updated": "2026-12-11",
    "rule": "FRED DFF + 0.4 − rate0, rounded to 0.05"
   }
  },
@@ -773,6 +773,14 @@
    "label": "A rate shock actually happened in quarter zero: the FOMC hiked 25bp on 9 Dec 2026 by a 12-0 vote, the second hike of 202",
    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "added": "2026-12-09"
+  },
+  {
+   "q": "2026Q4",
+   "type": "release",
+   "v": 1,
+   "label": "A frontier capability release actually landed in quarter zero: OpenAI shipped GPT-6.3 Astra on 11 Dec 2026 as its new fl",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "added": "2026-12-12"
   }
  ],
  "scenarios": [
@@ -836,9 +844,9 @@
    "fidelity": {
     "ok": false,
     "checks": [
-     "OUT: 2027Q4 $586B vs $600–1500B"
+     "OUT: 2027Q4 $580B vs $600–1500B"
     ],
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   {
@@ -885,7 +893,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   {
@@ -1209,10 +1217,10 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $272B vs $225–340B",
-     "ok: 2028Q4 $539B vs $395–675B"
+     "ok: 2027Q4 $267B vs $225–340B",
+     "ok: 2028Q4 $479B vs $395–675B"
     ],
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   },
   {
@@ -1539,9 +1547,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "fms_tailrisk",
@@ -1568,12 +1576,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "63.1%",
-   "sub": "10 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "51.0%",
+   "sub": "11 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "aaii",
@@ -1590,12 +1598,12 @@
   {
    "id": "vix",
    "label": "VIX",
-   "value": "20.7",
-   "sub": "9 Dec 2026 close (CBOE)",
+   "value": "26.2",
+   "sub": "10 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "fed_fsr",
@@ -1677,22 +1685,22 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.92%",
-   "sub": "9 Dec 2026 (FRED DGS10); Fed funds effective 3.89%",
+   "value": "4.93%",
+   "sub": "10 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "365bp",
-   "sub": "9 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 95bp",
+   "value": "376bp",
+   "sub": "10 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 97bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "vc_h1",
@@ -1708,12 +1716,12 @@
   {
    "id": "fedfunds",
    "label": "Fed funds effective rate",
-   "value": "3.89%",
-   "sub": "9 Dec 2026 (FRED DFF)",
+   "value": "4.14%",
+   "sub": "10 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "growth_check",
@@ -1721,9 +1729,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   }
  ],
  "frozen": [],

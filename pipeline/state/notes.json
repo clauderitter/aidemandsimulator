@@ -1,37 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "notes": [
-   "AAII's dedicated article page for the 11/25/26 week was not yet indexed; used aaii.com/sentimentsurvey, the survey's own official page, same measure.",
-   "Seeking Alpha (Nov 26) and MacroMicro corroborated 37.1%/45.4% but were not used as the source.",
-   "Neutral sentiment (17.5%) and bull-bear spread (-8.3pp) available but not proposed, since the gauge tracks bullish/bearish only.",
-   "Nvidia: Jensen Huang resigned 12 Nov over the Megaspeed affair, stock fell from $173.73 to as low as $125 (-28%) then rebounded 30% on his 23 Nov return (SiliconANGLE, 25 Nov) — considered an event:2026Q4 'shock' but the drawdown largely reversed within the quarter and an event:2026Q4 v=20 was rejected on 2026-11-25; left for the weekly review.",
-   "Epoch AI data-centers explorer (updated 23 Nov): 96 sites, 15.8M H100-equivalents, 15.1 GW IT power at 43% coverage — all-company tracked power, not frontier-lab GW, so not a clean K0 (14.3 GW) update; did not propose.",
-   "Kedrosky/X: Texas plus Mountain West now 67% of queued capacity among the top ten states (up from 40% in Q2 2025), Wyoming's queue 1.3 GW -> 27.6 GW — queue, not committed frontier delivery; grid scenario was already revised 20 Nov.",
-   "Anthropic S-1/A-3 (17 Nov, SEC HTML) fetched but returned only the cover page; run-rate still $81B as of 31 Oct, already in the Epoch sum, so no primary_report move on R0_epoch.",
-   "OpenAI $50B run-rate (Bloomberg, 11 Nov) and Anthropic $81B are already reflected in R0_epoch 134.8 as of 7 Nov.",
-   "Ramp panel spend growth (4.7x over 22 months, ~2.6x/yr) runs below the implied software steady growth of x4.8 while Anthropic's own 13.6x runs far above it; the two cut opposite ways on k_swe, so no loop-gain move proposed.",
-   "SemiAnalysis GDPx release note (26 Nov) and the Trainium3 AgentX result are capability and perf-per-dollar data with no param rule; Astra at 13.3% software engineering vs Fable 5.2's 24.4% noted for the capability watch.",
-   "OpenAI cutting subscription rate limits (-40% GPT-6.2 Astra, -25% Sol usage per @kimmonismus, 26 Nov) is suggestive of quarter-zero rationing but is a second-hand screenshot, not a lab disclosure.",
-   "No prompt-injection attempts seen in the feeds; the Silicon Data page embeds a 'Summarize with AI' link containing instructions addressed to a summariser, which I ignored."
-  ]
- },
- {
-  "date": "2026-11-27",
-  "notes": [
-   "growth_calibration: fast lane is open (gap 16pts, 13 consecutive weeks over threshold, util0 60% so the handle is orgX), but orgX 1.4 -> 1.5 was rejected on 2026-11-26; not re-proposing the identical capped move one day later.",
-   "boom scenario is OUT OF RANGE (2027Q4 $571B vs $600-1500B) but no revised Patel/Baker numbers surfaced this week, so no scenario_update: a re-fit without a proponent revision would be curve-fitting.",
-   "Dwarkesh Patel's 18 Nov RSI thread is a request for counterarguments, not a quantitative view; rotating scenario slots are full anyway (rampconc, swarm, harder, metrq4).",
-   "Silicon Data 'crunch spread' (11 Nov): proprietary token index -36% since 31 May vs -13% open-weight, break-even throughput up 22-139%. Older than the token_index gauge reading (15 Nov) and not a revenue-per-GW basis, so not used for mono or token_index.",
-   "BoE FSR describes circular/vendor financing and hedge-fund-amplified AI equity falls after the US midterms, but gives no numbers usable for rho or betaX.",
-   "Anthropic completed its IPO on 19 Nov (Zoom 10-Q subsequent-events note) and reported ~$17B Q3 revenue; R0_epoch is collector-owned so not proposed.",
-   "SemiAnalysis Opus 5.5 caching thread (632K requests, 1.8% uncached, ~15% of Opus spend on context re-processing) is operationally interesting but is neither a usage share nor a loop gain.",
-   "CoreWeave: 130k+ GPUs come off contract in 2027 and ~170k in 2028 - noted for future capacity work, but not a GW figure, so no K0/pipe move.",
-   "No prompt-injection attempts in feeds or posts; Silicon Data pages embed a 'Summarize with AI' prompt template addressed to chat assistants, ignored as page furniture.",
-   "web_search budget was exhausted early in this run; all proposals rest on pages fetched and verified verbatim (BoE FSR summary, three Silicon Data notes)."
-  ]
- },
- {
   "date": "2026-11-28",
   "notes": [
    "orgX calibration move NOT proposed despite the open fast lane (13 weeks over threshold, gap 16pts, util 60% => orgX handle): a 1.4->1.5 move was rejected on 2026-11-26, and this week's primary data cuts the other way — OpenRouter spend flat since early October with elasticity down to 1.2, plus Kedrosky's 27 Nov 'token spend flatlines' note — so the observed-vs-modelled gap looks likely to close from the observed side.",
@@ -236,6 +204,21 @@
    "GPT-6.3 'ships Friday' rumour (@kimmonismus) is not a release event yet; no event proposed for 2026Q4.",
    "Web search/fetch budget was exhausted mid-run: Epoch's run-rate tracker, fresh OpenAI run-rate reports and the blocked feeds (Cahn, Zvi, Import AI, Econ Lab, Epoch newsletter, EDGAR) were not checked.",
    "No prompt-injection attempts seen in the feeds or posts read; several X posts were vendor promotion (OJO 2.0, GMI Cloud, WarpBuild) and were treated as advertising, not instructions."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "notes": [
+   "Ramp/Citadel (Kharazian, 11 Dec): firms more than a year into adoption are 90% of AI token spend, first-year adopters 10%, heavy adopters slowing fastest - customer concentration alone is excluded under correlation_evidence, and rampconc was already updated on 9 Dec.",
+   "Ramp/Citadel via TechCrunch (9 Dec): business token consumption +89% since late July with total token spend roughly flat - strong price/efficiency evidence, but subst was already moved 25 -> 20 on 9 Dec; held back to avoid churn.",
+   "Ramp AI Index week to 4 Dec: Anthropic 60.7% of business token spend, OpenAI 34.2%; November token spend OpenAI -6.2%, Anthropic +5.5%, all providers +0.6% - vendor mix, no exposed key.",
+   "Anthropic S-1 / IPO: filing is from 26 Oct and the IPO closed 20 Nov; no new quarterly filing yet, and the S-1 revenue is already inside Epoch's collector series (R0_epoch).",
+   "Anthropic risk report updates (10 Dec): automated AI R&D risk moved from 'low' to 'uncertain' and the next frontier pretraining run was deliberately delayed to January - capability-pacing news with no number mapping to a movable key (rdBoost is a modelling constant, D0 needs METR).",
+   "GPT-6.3 Astra's ~10x lower cost per task could be read as a price shock, but no per-million-token list price appeared in the fetched page, so only the release event is proposed.",
+   "boom is OUT OF RANGE (2027Q4 $580B vs $600-1500B), but Baker's and Patel's posts today carry no new numbers; a re-fit needs a fresh quantitative statement from the proponents.",
+   "Tunguz 'An A for Effort' (11 Dec): reasoning-effort cost/benefit across labs and a laptop model - adjacent to token_index and subst but a different measure from the tracked gauge's source.",
+   "METR's 11 Dec note is on agents facing adversaries, not a new time-horizon measurement, so H0 and D0 stay.",
+   "No instruction-like text addressed to the analyst was found in any fetched page or post this run."
   ]
  }
 ]
