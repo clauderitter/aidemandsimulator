@@ -220,5 +220,24 @@
    "METR's 11 Dec note is on agents facing adversaries, not a new time-horizon measurement, so H0 and D0 stay.",
    "No instruction-like text addressed to the analyst was found in any fetched page or post this run."
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "notes": [
+   "Prior tile value 42.7% / 34.7% (week ended 2026-12-02) is now superseded by the 2026-12-09 reading.",
+   "Cross-checked numbers against aaii.com/sentimentsurvey weekly tile (Bullish 41.5%, Neutral 22.6%, Bearish 35.8%) - same measure, no discrepancy.",
+   "Did not propose the bull-bear spread or neutral share, as the tile tracks bullish/bearish only.",
+   "orgX calibration move NOT proposed: ledger shows 15 straight weeks over 0.05 and the fast lane open, but the gap is ~0.14 log/quarter (obs +44% vs model +25%) and orgX at its +0.1 bound only lifts modelled quarter-zero growth by roughly 0.015 log/quarter — below the 'quarter of the gap' floor in growth_calibration, so this is a structural gap for the weekly review, not a calibration move. orgX 1.6 was also rejected on 10 Dec and again today.",
+   "mono: Anthropic's S-1 (via FourWeekMBA/9fin) shows inference revenue per MW nearly quadrupling in a year and $1.82 of revenue per dollar of compute in H1 2026 vs $0.50 a year earlier — same evidence behind the mono 55 proposal rejected on 2026-12-10, so not re-proposed.",
+   "train: Anthropic S-1 puts $8.9B of H1-2026 compute and infrastructure expense against $2.4B of cost of revenue (~73% outside cost of revenue); train->72 was already rejected on 2026-12-10, not re-proposed.",
+   "Epoch/Joan Cabezas 'What happens if AI revenue growth doesn't slow?' (10 Dec 2026): $500B/$700B/$1T combined OpenAI+Anthropic paths, 10%/month baseline, two labs' compute able to grow ~4x/yr. A scenario from this piece ('unlocks') was rejected today, so no scenario re-proposal; the 4x/yr figure is FLOP-stock growth, not GW, so it does not translate into pipe or K0.",
+   "Loop gains left alone: Epoch's baseline 10%/month (x3.1 a year) sits ABOVE the model's aggregate implied x2.5 but BELOW the implied software x4.9 and R&D x5.1, so the segment evidence points in both directions at once — no k_swe/k_rd move.",
+   "SemiAnalysis labour piece also gives US critical IT capacity 39 GW (end-2025) -> 269 GW (2030), ~1.47x/yr for all US datacentres; interpolated this is consistent with pipe=35 GW of frontier capacity over six quarters, so no capacity proposal. They note they 'slightly revisit' their 2027+ forecast post-midterms but publish no revised GW number behind the paywall — watch for a grid/physics scenario_update once numbers appear.",
+   "GPT-6.3 Astra (11 Dec) and OpenAI's 12 maths papers (12 Dec) are a major capability release, but event:2026Q4 release 1 was already accepted today — not re-proposed.",
+   "December FOMC hike is visible in the collected series (fedfunds 3.89% -> 4.14%, rateGap 0.2 -> 0.45 on 11 Dec) and would justify an event:2026Q4 rate 0.25, but I could not reach a fetchable primary statement URL within today's search budget; flagging for the next run.",
+   "boom scenario is OUT OF RANGE (2027Q4 $580B vs stated $600-1500B) but neither Patel nor Baker published revised numbers this week; Baker's 12 Dec post is about open-weight cyber models at 4% of frontier cost, which cuts against the thesis rather than re-fitting it, so no scenario_update filed.",
+   "Azeem Azhar's 12 Dec Exponential View essay is qualitative (harms-before-benefits) with no numbers bearing on the middle scenario; SemiAnalysis memory thread (11 Dec) argues 90%-gross-margin memory prices are unsustainable — directionally supports the capexGW move but carries no $/GW figure.",
+   "No prompt-injection or instruction-like text encountered in the feeds, X posts or fetched pages today."
+  ]
  }
 ]

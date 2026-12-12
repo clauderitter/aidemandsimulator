@@ -1,6 +1,69 @@
 [
  {
   "date": "2026-12-12",
+  "kind": "accepted",
+  "target": "capexGW",
+  "old": 54,
+  "new": 55,
+  "reason": "SemiAnalysis's December capex bridge (~$15M/MW for a liquid-cooled AI design, with Core Scientific quoting $12-13M/MW for 2027 turn-ons) is a fresher reported reading of the facility side than the August estimate, and adding it to Nvidia's ~$40B/GW silicon content gives a small, arithmetic-clean move to $55B/GW. Rule cost_per_gw; “Russell Cann, Core Scientific’s co-founder, recently put datacenter capex at $12-13M per MW for their sites turning on in 2027 and said a si”",
+  "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "accepted",
+  "target": "D0",
+  "old": 4.2,
+  "new": 3.6,
+  "reason": "The quoted figure is METR's own Q4 2026 combined TH1.1+TH2 doubling time of 3.61 months, a far fresher reading of exactly what D0 encodes and consistent with prior acceptances, so the base parameter moves from the stale April value of 4.2 to 3.6. Rule metr_doubling; “On the combined suite the 50% time horizon doubles every 3.61 months. In days that is about 110, against the 105 days METR had recorded for ”",
+  "source": "https://blog.pebblous.ai/report/metr-time-horizon-eval-cost-2026-11/en/"
+ },
+ {
+  "date": "2026-12-12",
+  "source": "https://insights.aaii.com/p/aaii-sentiment-survey-optimism-lags",
+  "kind": "accepted",
+  "target": "gauge:aaii",
+  "old": "42.7% / 34.7%",
+  "new": "41.5% / 35.8%",
+  "reason": "AAII's own weekly release gives the identical measure one week fresher (week ending 9 Dec: bulls 41.5%, bears 35.8%, spread +5.7pp), so the gauge refreshes as usual."
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-12).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-12).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "51.0%",
+  "new": "45.1%",
+  "reason": "Observed from source (2026-12-12).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "26.2",
+  "new": "23.3",
+  "reason": "Observed from source (2026-12-11).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-12",
   "source": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
   "kind": "rejected",
   "target": "orgX",
@@ -3537,68 +3600,5 @@
   "old": null,
   "new": 0.5,
   "reason": "Ramp's Tokenomics line is one month-over-month reading of all enterprise token spend on a corporate-card panel, not software-engineering spend recycled into tokens, and the same table shows token volume up 37.1% with blended price down 26.8%, so the softness is in price rather than in the feedback."
- },
- {
-  "date": "2026-11-03",
-  "source": "https://www.tokenpost.com/news/investing/45277",
-  "kind": "rejected",
-  "target": "gauge:bonds",
-  "old": null,
-  "new": 218.1,
-  "reason": "Same TokenPost item rejected on 2 November: $218.1B covers only five hyperscalers' investment-grade issuance against the current reading's broader AI-issuer universe, so it would register a scope change as a fall."
- },
- {
-  "date": "2026-11-03",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "43%",
-  "new": "43%",
-  "reason": "Observed from source (2026-11-03).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-03",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-11-03).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-03",
-  "kind": "collected",
-  "target": "R0",
-  "old": 152,
-  "new": 133.8,
-  "reason": "Derived: Epoch disclosed sum 118.8 + undisclosed allowance 15.",
-  "source": ""
- },
- {
-  "date": "2026-11-03",
-  "kind": "collected",
-  "target": "R0_epoch",
-  "old": 137,
-  "new": 118.8,
-  "reason": "Rule: sum of latest full-company run-rates in Epoch’s dataset: Anthropic $65B (2026-07-31), OpenAI $50B (2026-09-30), Z.ai (Zhipu) $2B (2026-08-31), DeepSeek $1B (2026-09-24), MiniMax $1B (2026-08-26), xAI $0B (2025-09-30).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-03",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "6.3%",
-  "new": "9.3%",
-  "reason": "Observed from source (2026-11-03).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-03",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "19.4",
-  "new": "21.1",
-  "reason": "Observed from source (2026-11-02).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
  }
 ]

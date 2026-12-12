@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T00:00:36.523Z",
+ "generated_at": "2026-12-12T22:37:37.983Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -69,14 +69,14 @@
    "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 4.2,
+   "value": 3.6,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-04-07",
-   "type": "reported",
-   "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-08",
+   "as_of": "2026-11-20",
+   "type": "estimate",
+   "source": "https://blog.pebblous.ai/report/metr-time-horizon-eval-cost-2026-11/en/",
+   "updated": "2026-12-12",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -441,14 +441,14 @@
    "short": "First-GW deliveries run 12–18 months from signing; large Stargate sites take longer."
   },
   "capexGW": {
-   "value": 54,
+   "value": 55,
    "label": "Capex per GW",
    "hidden": false,
    "basis": "Nvidia management puts its own revenue opportunity per GW at $18B (Hopper), $25B (Blackwell) and $40B (Vera Rubin); adding shell, power and land, all-in capex per GW sits above the previous $45B estimate. (reported, 2026-08-26). Silicon-and-systems content alone is now $40B per GW under Vera Rubin (2.2x Hopper, 1.6x Blackwell). Adding building, power and land, all-in capex per GW must exceed the current $45B assumption; I move to the +20% per-run cap (54) rather than the $60B+ the arithmetic implies.",
-   "as_of": "2026-08-26",
-   "type": "reported",
-   "source": "https://www.fool.com/earnings/call-transcripts/2026/08/31/nvidia-nvda-q2-2027-earnings-call-transcript/",
-   "updated": "2026-09-03",
+   "as_of": "2026-12-12",
+   "type": "estimate",
+   "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+   "updated": "2026-12-12",
    "rule": "",
    "short": "Nvidia management puts its own revenue opportunity per GW at $18B (Hopper), $25B (Blackwell) and $40B (Vera Rubin); adding shell, power and land, all-in capex per GW sits above the previous $45B estimate."
   },
@@ -846,7 +846,7 @@
     "checks": [
      "OUT: 2027Q4 $580B vs $600–1500B"
     ],
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   {
@@ -893,7 +893,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   {
@@ -1220,7 +1220,7 @@
      "ok: 2027Q4 $267B vs $225–340B",
      "ok: 2028Q4 $479B vs $395–675B"
     ],
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   {
@@ -1547,9 +1547,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "id": "fms_tailrisk",
@@ -1576,34 +1576,33 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "51.0%",
-   "sub": "11 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "45.1%",
+   "sub": "12 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "id": "aaii",
    "label": "AAII retail investors: bullish / bearish",
-   "value": "42.7% / 34.7%",
-   "sub": "AAII weekly survey, week ending Dec 2: bulls +5.6pp to 42.7% (first time above the 37.5% historical average in six weeks), bears -10.7pp to 34.7%; spread flips to +8pp from -8.3pp a week earlier.",
-   "src": "https://insights.aaii.com/p/aaii-sentiment-survey-pessimism-falters",
-   "as_of": "2026-12-02",
+   "value": "41.5% / 35.8%",
+   "sub": "AAII weekly survey, week ended Dec 9: bullish down 1.2pts to 41.5% (still above the 37.5% historical average), bearish up 1.1pts to 35.8%; neutral unchanged at 22.6%.",
+   "src": "https://insights.aaii.com/p/aaii-sentiment-survey-optimism-lags",
+   "as_of": "2026-12-09",
    "auto": false,
-   "updated": "2026-12-06",
-   "cadence_days": 7,
-   "next_check": "2026-12-12"
+   "updated": "2026-12-12",
+   "cadence_days": 7
   },
   {
    "id": "vix",
    "label": "VIX",
-   "value": "26.2",
-   "sub": "10 Dec 2026 close (CBOE)",
+   "value": "23.3",
+   "sub": "11 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   },
   {
    "id": "fed_fsr",
@@ -1729,9 +1728,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-12"
   }
  ],
  "frozen": [],
