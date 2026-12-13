@@ -298,6 +298,13 @@
    "kind": "html",
    "match": "/",
    "added": "2026-11-30"
+  },
+  {
+   "name": "Silicon Continent (Garicano & Imas)",
+   "url": "https://www.siliconcontinent.com",
+   "kind": "html",
+   "match": "/",
+   "added": "2026-12-13"
   }
  ],
  "x_handles": [

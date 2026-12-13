@@ -1,333 +1,5 @@
 [
  {
-  "handle": "SemiAnalysis_",
-  "id": "2128662058983907760",
-  "at": "2026-12-04T01:25:58.000Z",
-  "text": "Then on Nov 12 Nebius guided 2026 revenue to the low end of its range and said DataOne had started retiring temporary generation early, which pushed the remaining Microsoft tranches to 2Q27. This is all ten and a half months after our note. (7/8)",
-  "likes": 11,
-  "url": "https://x.com/SemiAnalysis_/status/2128662058983907760"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128662058015023596",
-  "at": "2026-12-04T01:25:57.000Z",
-  "text": "In September our behind-the-meter deep dive. explained why: permitting forced an emergency pivot away from combustion generation to 328 MW of Bloom fuel cells. Twelve days later New Jersey’s DEP fined DataOne more than $1M for running those 62 gas engines without a permit! (6/8)",
-  "likes": 10,
-  "url": "https://x.com/SemiAnalysis_/status/2128662058015023596"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128662056912003441",
-  "at": "2026-12-04T01:25:57.000Z",
-  "text": "By June we had the whole timeline in our Stop Saying Half of 2026 US Datacenter Capacity Is Canceled. The first 50 MW was meant to take 4 months and took 10-11, which is still quick by industry standards but is not what the market had been told. (5/8) https://t.co/8oHj8Qo68M",
-  "likes": 14,
-  "url": "https://x.com/SemiAnalysis_/status/2128662056912003441"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128662056010236358",
-  "at": "2026-12-04T01:25:57.000Z",
-  "text": "We also looked at power, which is where it gets even more interesting! This is a 300 MW campus and we could only find ~80 MW of permitted onsite gas plus 25 MW from the grid. We called that worrying so close to the delivery date. (4/8)",
-  "likes": 22,
-  "url": "https://x.com/SemiAnalysis_/status/2128662056010236358"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128662054642786437",
-  "at": "2026-12-04T01:25:57.000Z",
-  "text": "Satellite picture, 3 December 2025. Nebius datacenter in Vineland, New Jersey, December 3rd, 2025. Source: SemiAnalysis Datacenter Model. (3/8) https://t.co/zPC1fPn6vO",
-  "likes": 16,
-  "url": "https://x.com/SemiAnalysis_/status/2128662054642786437"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128662053015490856",
-  "at": "2026-12-04T01:25:56.000Z",
-  "text": "Dec 29, 2025: our Nebius deep dive told Datacenter Model clients that New Jersey was late and that the $7-9B ARR target for end-2026 looked too optimistic. DataOne had promised 100 MW energized by year-end and our satellite pictures showed 25 MW. (2/8) https://t.co/krZYjJsE9m",
-  "likes": 25,
-  "url": "https://x.com/SemiAnalysis_/status/2128662053015490856"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128662052000408019",
-  "at": "2026-12-04T01:25:56.000Z",
-  "text": "Nebius New Jersey - Where things stand\nVineland residents filed a federal class action yesterday against Microsoft, Nebius and DataOne over the noise, vibration and pollution from 62 gas generators. Nebius has already pushed the rest of Microsoft’s capacity to 2Q27 and its $7B",
-  "likes": 318,
-  "url": "https://x.com/SemiAnalysis_/status/2128662052000408019"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128614652523291038",
-  "at": "2026-12-03T22:17:35.000Z",
-  "text": "@MiniMax_AI Checkout InferenceX https://t.co/PWkDLxYtf5",
-  "likes": 9,
-  "url": "https://x.com/SemiAnalysis_/status/2128614652523291038"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128614649809498580",
-  "at": "2026-12-03T22:17:34.000Z",
-  "text": "MiniMax’s M4 technical report uses InferenceX for every NVIDIA baseline in its headline chart. Congrats @MiniMax_AI on the launch!\n\nA 2.74T model on Huawei Ascend 950DT serving 1,589 tok/s per chip at 100 tok/s per user is impressive. MiniMax says that matches smaller peers like https://t.co/CPyP7eu7MI",
-  "likes": 352,
-  "url": "https://x.com/SemiAnalysis_/status/2128614649809498580"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128576606142861514",
-  "at": "2026-12-03T19:46:24.000Z",
-  "text": "Thank you @MiniMax_AI for including GDPx in the MiniMax M4 technical report!\n\nGreat to see an open-weight lab report independent evals next to its own. We'll keep testing every new open model on GDPx as they improve. https://t.co/TyTVVPxbFR",
-  "likes": 118,
-  "url": "https://x.com/SemiAnalysis_/status/2128576606142861514"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128565663010640173",
-  "at": "2026-12-03T19:02:55.000Z",
-  "text": "Ultimately, the key is the ratio. Per $1 of litho, Taiwan now imports $0.73 of deposition, up from $0.50, while Korea imports $0.36, down from $0.61.\nSo the 2027 question is where you are looking: Memory favors ASML, the N2/A16 ramp favors Lam and Applied. (6/6)",
-  "likes": 19,
-  "url": "https://x.com/SemiAnalysis_/status/2128565663010640173"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128565661538406866",
-  "at": "2026-12-03T19:02:55.000Z",
-  "text": "ASML is describing memory.\nKorea's litho imports are at an all-time high, 3x the mid-2024 low and now above China. DRAM adds EUV layers every node, and 4F² is even more litho-hungry.\nOver half of ASML's low-NA EUV orders now come from DRAM. (5/6) https://t.co/G3xnQ5NPCL",
-  "likes": 15,
-  "url": "https://x.com/SemiAnalysis_/status/2128565661538406866"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128565660028391657",
-  "at": "2026-12-03T19:02:54.000Z",
-  "text": "Lam and Applied are describing logic.\nGate-all-around at N2 means stacked Si/SiGe layers, ALD inner spacers and new gate metals. CoWoS and SoIC add deposition but barely touch leading-edge litho.\n\nApplied says GAA + backside power lifts its revenue per wafer ~30%. (4/6) https://t.co/Sv4dgulLHe",
-  "likes": 15,
-  "url": "https://x.com/SemiAnalysis_/status/2128565660028391657"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128565658719801376",
-  "at": "2026-12-03T19:02:54.000Z",
-  "text": "Same AI boom. Opposite tool mix. (3/6) https://t.co/YoHbGy36u3",
-  "likes": 15,
-  "url": "https://x.com/SemiAnalysis_/status/2128565658719801376"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128565657478234209",
-  "at": "2026-12-03T19:02:54.000Z",
-  "text": "Here’s the split.\nTaiwan (mostly logic): litho imports +3% vs. the 2023 peak. Deposition +46%.\nKorea (mostly memory): litho +84% vs. the 2021 peak. Deposition +5%. (2/6) https://t.co/cUxni2xyFn",
-  "likes": 19,
-  "url": "https://x.com/SemiAnalysis_/status/2128565657478234209"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2128565656219979951",
-  "at": "2026-12-03T19:02:53.000Z",
-  "text": "AI is driving a mega semicap cycle. But what are chip makers actually buying?\n\n$ASML says more lithography per wafer.\n$LRCX and $AMAT say more deposition and etch.\n\nThe Chipbook team pulled the data to find out, and the answer is that both are right, just not in the same fabs. https://t.co/4zXU37G7wF",
-  "likes": 205,
-  "url": "https://x.com/SemiAnalysis_/status/2128565656219979951"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2128562309899735253",
-  "at": "2026-12-03T18:49:36.000Z",
-  "text": "See results for all 12 models in our full Data Insight: https://t.co/2U8EIFh4OS",
-  "likes": 14,
-  "url": "https://x.com/EpochAIResearch/status/2128562309899735253"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2128562297329336805",
-  "at": "2026-12-03T18:49:33.000Z",
-  "text": "Can people tell AI-generated images from real ones? Not reliably.\n\nIn our study of 761 US adults, people spot AI-generated images from models released since 2025 only 54% of the time—close to the 50% expected by chance.\n\nThat compares with 71% for the earliest Midjourney models https://t.co/Wot2jqSQgP",
-  "likes": 277,
-  "url": "https://x.com/EpochAIResearch/status/2128562297329336805"
- },
- {
-  "handle": "edzitron",
-  "id": "2128858480857759990",
-  "at": "2026-12-04T14:26:28.000Z",
-  "text": "This assumes that the $50bn annualized is a neat calculation that works out to $4.16bn https://t.co/xAiMivZQMp",
-  "likes": 41,
-  "url": "https://x.com/edzitron/status/2128858480857759990"
- },
- {
-  "handle": "edzitron",
-  "id": "2128856782311489832",
-  "at": "2026-12-04T14:19:43.000Z",
-  "text": "No problem at all https://t.co/B2oPRo6Vsi",
-  "likes": 44,
-  "url": "https://x.com/edzitron/status/2128856782311489832"
- },
- {
-  "handle": "edzitron",
-  "id": "2128855797279150494",
-  "at": "2026-12-04T14:15:48.000Z",
-  "text": "https://t.co/uQeAOUpeon https://t.co/CboV9UkLUA",
-  "likes": 150,
-  "url": "https://x.com/edzitron/status/2128855797279150494"
- },
- {
-  "handle": "edzitron",
-  "id": "2128852590699888846",
-  "at": "2026-12-04T14:03:04.000Z",
-  "text": "https://t.co/haTW6kPqLP https://t.co/L3kvSA0UU0",
-  "likes": 544,
-  "url": "https://x.com/edzitron/status/2128852590699888846"
- },
- {
-  "handle": "edzitron",
-  "id": "2128851775755297269",
-  "at": "2026-12-04T13:59:50.000Z",
-  "text": "https://t.co/GOABzN47Vo https://t.co/CboV9UkLUA",
-  "likes": 337,
-  "url": "https://x.com/edzitron/status/2128851775755297269"
- },
- {
-  "handle": "edzitron",
-  "id": "2128851365002932462",
-  "at": "2026-12-04T13:58:12.000Z",
-  "text": "👍 https://t.co/X7DoItKkk4",
-  "likes": 57,
-  "url": "https://x.com/edzitron/status/2128851365002932462"
- },
- {
-  "handle": "edzitron",
-  "id": "2128837219993399321",
-  "at": "2026-12-04T13:01:59.000Z",
-  "text": "Dead as disco https://t.co/FvQ63mlELY",
-  "likes": 315,
-  "url": "https://x.com/edzitron/status/2128837219993399321"
- },
- {
-  "handle": "edzitron",
-  "id": "2128719324202324292",
-  "at": "2026-12-04T05:13:31.000Z",
-  "text": "Yeah I was saying this in December 2025 after a source shared me the list of milestones that Microsoft had set with Nebius. It’s been obvious they were set up to fail from the beginning \n\nhttps://t.co/e6SZ2JCnct https://t.co/q5hWVtVmrc https://t.co/ysN6Wz73y0",
-  "likes": 301,
-  "url": "https://x.com/edzitron/status/2128719324202324292"
- },
- {
-  "handle": "edzitron",
-  "id": "2128718072337023198",
-  "at": "2026-12-04T05:08:32.000Z",
-  "text": "This is actually a very good point - did revenues decline elsewhere considering that OpenAI stayed at $50bn annualized for two months while ads grew? https://t.co/ai8OsJqQbn",
-  "likes": 178,
-  "url": "https://x.com/edzitron/status/2128718072337023198"
- },
- {
-  "handle": "edzitron",
-  "id": "2128717556680949794",
-  "at": "2026-12-04T05:06:29.000Z",
-  "text": "One of OpenAI’s biggest mistakes was having so many free users, the other was bringing Sam Altman back. Other than making a bunch of promises to spend tens or hundreds of billions or occasionally saying the worst thing possible he mostly has them chasing their own tails https://t.co/PVW6uTmyOF",
-  "likes": 496,
-  "url": "https://x.com/edzitron/status/2128717556680949794"
- },
- {
-  "handle": "edzitron",
-  "id": "2128687806994149503",
-  "at": "2026-12-04T03:08:16.000Z",
-  "text": "Also OpenAI had $130bn “in assets” end of Q3 2026, why did it need that $11bn so urgently then? Why is it tightening rate limits and acting broke? Prepayments?",
-  "likes": 54,
-  "url": "https://x.com/edzitron/status/2128687806994149503"
- },
- {
-  "handle": "edzitron",
-  "id": "2128686444382192085",
-  "at": "2026-12-04T03:02:52.000Z",
-  "text": "Because they know their pervert emperor is critical to the circular financing https://t.co/Fm0tx3HHtW",
-  "likes": 1029,
-  "url": "https://x.com/edzitron/status/2128686444382192085"
- },
- {
-  "handle": "edzitron",
-  "id": "2128677738164711661",
-  "at": "2026-12-04T02:28:16.000Z",
-  "text": "I also no longer trust anything out of Sarah friar’s mouth given how she regularly claims random numbers as far as business and enterprise growth goes https://t.co/wVaHr889qF",
-  "likes": 90,
-  "url": "https://x.com/edzitron/status/2128677738164711661"
- },
- {
-  "handle": "edzitron",
-  "id": "2128676712728703044",
-  "at": "2026-12-04T02:24:11.000Z",
-  "text": "OpenAI’s revenue growth has stalled/plateaued - and that’s using “annualized revenue” that includes “yearly projections of recent product usage” - and is “roughly where it stood two months ago” https://t.co/ph7xRtRhoX https://t.co/tAvSIrck3j",
-  "likes": 491,
-  "url": "https://x.com/edzitron/status/2128676712728703044"
- },
- {
-  "handle": "edzitron",
-  "id": "2128664962247926217",
-  "at": "2026-12-04T01:37:30.000Z",
-  "text": "I don't see a single bit of coverage - bloomberg included - that bothered to check if CoreWeave's landlord could afford to build the data centers for Meta's contract! It's like nobody thinks for even a second\n\nhttps://t.co/xucUXlHEWq https://t.co/doS7q5Nftl",
-  "likes": 70,
-  "url": "https://x.com/edzitron/status/2128664962247926217"
- },
- {
-  "handle": "edzitron",
-  "id": "2128663316494979480",
-  "at": "2026-12-04T01:30:57.000Z",
-  "text": "Everyone lost their shit about the demand for CoreWeave's bonds connected to its GPUs for its Meta contract without asking where they're going to be put - and the answer is in unbuilt Applied Digital data centers that need $10bn of yet-to-be-raised debt\nhttps://t.co/1D2c271CvT https://t.co/bx5cNii7kt",
-  "likes": 152,
-  "url": "https://x.com/edzitron/status/2128663316494979480"
- },
- {
-  "handle": "edzitron",
-  "id": "2128637711393427923",
-  "at": "2026-12-03T23:49:13.000Z",
-  "text": "Holy shit https://t.co/Ak37GOEK01",
-  "likes": 1666,
-  "url": "https://x.com/edzitron/status/2128637711393427923"
- },
- {
-  "handle": "edzitron",
-  "id": "2128624322826682866",
-  "at": "2026-12-03T22:56:01.000Z",
-  "text": "Without giving it away: at one point the company that eventually became Applied Digital bought a potato farm owned by the current CEO Wes Cummins https://t.co/3ndJjv1O75",
-  "likes": 77,
-  "url": "https://x.com/edzitron/status/2128624322826682866"
- },
- {
-  "handle": "edzitron",
-  "id": "2128624165326655955",
-  "at": "2026-12-03T22:55:23.000Z",
-  "text": "Premium covers it in detail tomorrow, but the founding story of Applied Digital is one of the strangest things I've ever seen, and the fact it eventually birthed Chronoscale, run by the former Supermicro exec mentioned by @muddywatersre in his short report, only makes it weirder",
-  "likes": 31,
-  "url": "https://x.com/edzitron/status/2128624165326655955"
- },
- {
-  "handle": "edzitron",
-  "id": "2128611247780479383",
-  "at": "2026-12-03T22:04:03.000Z",
-  "text": "He’s roasting Jensen cajun style https://t.co/ETFhYFXbS9",
-  "likes": 410,
-  "url": "https://x.com/edzitron/status/2128611247780479383"
- },
- {
-  "handle": "GavinSBaker",
-  "id": "2128487969137078336",
-  "at": "2026-12-03T13:54:11.000Z",
-  "text": "China Hawks, however well-intentioned, are a significant threat to American national security. https://t.co/qaISYFmxA2",
-  "likes": 1342,
-  "url": "https://x.com/GavinSBaker/status/2128487969137078336"
- },
- {
-  "handle": "ttunguz",
-  "id": "2128596302032470244",
-  "at": "2026-12-03T21:04:40.000Z",
-  "text": "Artemis merged 72,000 pull requests in thirteen weeks with fewer than 25 engineers. That is more than 220 per engineer per week, &amp; the most productive of them run at 250 to 300. https://t.co/nCunoedj7E",
-  "likes": 84,
-  "url": "https://x.com/ttunguz/status/2128596302032470244"
- },
- {
-  "handle": "ttunguz",
-  "id": "2128540108433600907",
-  "at": "2026-12-03T17:21:22.000Z",
-  "text": "Inference is now free via @koahlabs &amp; @sailresearchco \n\nSign up here : \n\nhttps://t.co/hREN1PNxWh https://t.co/VIN50yaJHt",
-  "likes": 24,
-  "url": "https://x.com/ttunguz/status/2128540108433600907"
- },
- {
   "handle": "drorpoleg",
   "id": "2128809840390578644",
   "at": "2026-12-04T11:13:11.000Z",
@@ -4798,5 +4470,333 @@
   "text": "Ramp 🤝 @jasonfurman https://t.co/kE2nXWFYyf",
   "likes": 19,
   "url": "https://x.com/arakharazian/status/2131622151589703823"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2132204469626548396",
+  "at": "2026-12-13T20:02:14.000Z",
+  "text": "You likely carry billions of these in your pocket daily. Check out what we found and how we image them! 👀 \n\nInterested in joining our team? See our open positions: https://t.co/NVaBFeGVWv\nBusiness inquiries: sales@semianalysis.com https://t.co/sxqdxXB5aO",
+  "likes": 25,
+  "url": "https://x.com/SemiAnalysis_/status/2132204469626548396"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2131902072844918922",
+  "at": "2026-12-13T00:00:37.000Z",
+  "text": "By 2030, CoWoS-L is 77% of 2.5D packaging demand and EMIB-T is 17%. CoWoS-S and CoWoS-R, 40% of demand in 2025, are under 5%. Source: SemiAnalysis Accelerator Model. (4/4) https://t.co/iNX6TOZ3hd",
+  "likes": 23,
+  "url": "https://x.com/SemiAnalysis_/status/2131902072844918922"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2131902071582388446",
+  "at": "2026-12-13T00:00:37.000Z",
+  "text": "CoWoS-L splits the difference: silicon only where two dies meet, as small bridges in a molded interposer. It’s the package for HBM3E through HBM5. Intel’s EMIB-T pushes the idea further: no interposer at all, bridges embedded in the substrate, and TSVs through each bridge feeding https://t.co/AkUqw7VxBG",
+  "likes": 40,
+  "url": "https://x.com/SemiAnalysis_/status/2131902071582388446"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2131902070571647237",
+  "at": "2026-12-13T00:00:37.000Z",
+  "text": "CoWoS-S puts every die on one slab of silicon. That worked in the HBM2 and HBM3 era. But every generation adds more compute and more HBM, and a single silicon interposer can only get so big. CoWoS-R goes bigger and cheaper with an organic layer, but it can’t carry the wiring that",
+  "likes": 24,
+  "url": "https://x.com/SemiAnalysis_/status/2131902070571647237"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2131902068990279769",
+  "at": "2026-12-13T00:00:36.000Z",
+  "text": "In 2023, 98% of TSMC’s CoWoS wafers were CoWoS-S. By 2030 it’s 3%. AI chips outgrew their own packaging, and two technologies are taking over: CoWoS-L and EMIB-T. (1/4)🧵 https://t.co/x9Y3FMiQyi",
+  "likes": 225,
+  "url": "https://x.com/SemiAnalysis_/status/2131902068990279769"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132219974148403217",
+  "at": "2026-12-13T21:03:51.000Z",
+  "text": "Adding Lambda to the DeathWatch list along with Firmus and Nscale https://t.co/CQadL2BGGo",
+  "likes": 82,
+  "url": "https://x.com/edzitron/status/2132219974148403217"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132219584577171775",
+  "at": "2026-12-13T21:02:18.000Z",
+  "text": "I think in the end Shanghai Kezhan is going to end up being at the center of the chip smuggling operation, it seems to operate out of the Yangtze River Delta project, a data center reported to have export-restricted GPUs.\n\nAnd Kezhan is owned by Shanghai SkyVault! https://t.co/o6mE0BLRIM",
+  "likes": 38,
+  "url": "https://x.com/edzitron/status/2132219584577171775"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132213188200706336",
+  "at": "2026-12-13T20:36:53.000Z",
+  "text": "“What’s being done to Jensen Huang” - you mean the consequences of his actions? The ones that involved the president getting his job back? https://t.co/ryO3InI04N",
+  "likes": 298,
+  "url": "https://x.com/edzitron/status/2132213188200706336"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132210019118768551",
+  "at": "2026-12-13T20:24:17.000Z",
+  "text": "Love how everyone is now saying shit that would get me/@JG_Nuke/@kakashiii111/@DarioCpx called crazy a year ago https://t.co/DJpA914D06",
+  "likes": 364,
+  "url": "https://x.com/edzitron/status/2132210019118768551"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132203647853551893",
+  "at": "2026-12-13T19:58:58.000Z",
+  "text": "I consider myself fairly “early” to the CoreWeave mess and I was a little under two years later than @JG_Nuke https://t.co/6Pgw8tiwg8",
+  "likes": 238,
+  "url": "https://x.com/edzitron/status/2132203647853551893"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132200923648942461",
+  "at": "2026-12-13T19:48:09.000Z",
+  "text": "40k Blackwell GPUs if they were in a gb200 nvl72 would be, at $4m a pop, about $2.2bn. Seems like a lot to me! Billions of dollars’ worth. https://t.co/7rHwxpqCAB",
+  "likes": 178,
+  "url": "https://x.com/edzitron/status/2132200923648942461"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2132040918333300910",
+  "at": "2026-12-13T09:12:20.000Z",
+  "text": "Feel like I’ve been saying “whaddya know…shaqtus” half my life https://t.co/Y9TSr8tCer",
+  "likes": 176,
+  "url": "https://x.com/edzitron/status/2132040918333300910"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2131999250833953244",
+  "at": "2026-12-13T06:26:46.000Z",
+  "text": "Multiple PR departments being blown up at once like Alderaan over this. The all caps texts are going to be insane. Every single person who chose not to fight this every step of the way should be fired. A masterpiece of the brainlessness of this era https://t.co/zUktOuCp0p",
+  "likes": 18235,
+  "url": "https://x.com/edzitron/status/2131999250833953244"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2131994801998602610",
+  "at": "2026-12-13T06:09:06.000Z",
+  "text": "https://t.co/3cR1OPyWmi https://t.co/vmTrJWTguA",
+  "likes": 72,
+  "url": "https://x.com/edzitron/status/2131994801998602610"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2131967237485744293",
+  "at": "2026-12-13T04:19:34.000Z",
+  "text": "The FCC has announced that it is revoking all licenses to make Lobster Salad jokes. \"There are too many\"",
+  "likes": 142,
+  "url": "https://x.com/edzitron/status/2131967237485744293"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2131948927213850779",
+  "at": "2026-12-13T03:06:48.000Z",
+  "text": "Man I knew hubspot was expensive but I didn’t know they had you doing that https://t.co/cqrl2R6S4c",
+  "likes": 167,
+  "url": "https://x.com/edzitron/status/2131948927213850779"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2131941523021516871",
+  "at": "2026-12-13T02:37:23.000Z",
+  "text": "I love posting and reading posts and when I am not enjoying it I put down my phone. Only way to live https://t.co/GSWnJfobO7",
+  "likes": 93,
+  "url": "https://x.com/edzitron/status/2131941523021516871"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2131883527729995817",
+  "at": "2026-12-12T22:46:56.000Z",
+  "text": "Mind Masters: Brain Warriors https://t.co/pMzvAJcfNJ https://t.co/PufBTwpBcs",
+  "likes": 382,
+  "url": "https://x.com/edzitron/status/2131883527729995817"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2132194415288660478",
+  "at": "2026-12-13T19:22:17.000Z",
+  "text": "Great work from @willdepue finding 27,000 to 40,000 Blackwell GPUs in China. And terrible that any Blackwells were successfully smuggled.\n\nImportant context: Nvidia has sold nearly 10 million Blackwells.\n\nSo the Blackwells that were evidently smuggled into China represent 0.27% https://t.co/pujT5P928X",
+  "likes": 1420,
+  "url": "https://x.com/GavinSBaker/status/2132194415288660478"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2132148426779271315",
+  "at": "2026-12-13T16:19:33.000Z",
+  "text": "Well said. https://t.co/zhPPnowenv",
+  "likes": 646,
+  "url": "https://x.com/GavinSBaker/status/2132148426779271315"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2132138805264339393",
+  "at": "2026-12-13T15:41:19.000Z",
+  "text": "The Senate just enabled the CCP to continue buying American farmland.\n\nChina cannot have old American GPUs (which would keep China dependent on us and guarantee America wins AI) but no problem for China to own farmland stocked with drones next to our military bases.\n\nChecks out.",
+  "likes": 2603,
+  "url": "https://x.com/GavinSBaker/status/2132138805264339393"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2132146367971668134",
+  "at": "2026-12-13T16:11:22.000Z",
+  "text": "In the 1990s, people were getting addicted to... fax machines. https://t.co/21ZOcX12Y3",
+  "likes": 6,
+  "url": "https://x.com/drorpoleg/status/2132146367971668134"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2132101248773931330",
+  "at": "2026-12-13T13:12:04.000Z",
+  "text": "The best Chinese AI models are still 2-3 generations behind American ones. The problem is that many of our defenses are 10 generations behind. https://t.co/vyuLtezGeJ",
+  "likes": 0,
+  "url": "https://x.com/drorpoleg/status/2132101248773931330"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2131951958319661278",
+  "at": "2026-12-13T03:18:51.000Z",
+  "text": "\"Huawei markets its flagship Ascend Atlas 950 and 960 SuperPoDs as all-domestic systems, yet relies on NVIDIA Mellanox networking technology\" ⚠️ https://t.co/PHWKMrW763",
+  "likes": 2,
+  "url": "https://x.com/drorpoleg/status/2131951958319661278"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2131951554697806293",
+  "at": "2026-12-13T03:17:15.000Z",
+  "text": "Important thread, with implications for US, Israeli, and Chinese policy and security. Also for Nvidia, Mellanox, and Huawei. https://t.co/KBkd5EqK7m",
+  "likes": 1,
+  "url": "https://x.com/drorpoleg/status/2131951554697806293"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2131881592918569096",
+  "at": "2026-12-12T22:39:14.000Z",
+  "text": "Cyber, now. Bio, next. https://t.co/EFQNWdswCI",
+  "likes": 2,
+  "url": "https://x.com/drorpoleg/status/2131881592918569096"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132207681041482048",
+  "at": "2026-12-13T20:15:00.000Z",
+  "text": "And you know what still makes me happy? How AI breakthroughs are getting so many people interested in science in general. I've rarely seen this much excitement about science as I have since AI started letting everyone in on it, explaining it and revolutionizing it at the same",
+  "likes": 281,
+  "url": "https://x.com/kimmonismus/status/2132207681041482048"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132188829826355565",
+  "at": "2026-12-13T19:00:05.000Z",
+  "text": "What's actually crazy is how fast the whole game changes.\n\nWhen Opus 5.5 came out, everyone jumped on it. Then Google dropped Gemini 4 Neon, everyone I know was blown away and switched. Now it's 6.3 Astra and it all shifts again. And I have a feeling the next releases will just",
+  "likes": 1020,
+  "url": "https://x.com/kimmonismus/status/2132188829826355565"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132163226469327221",
+  "at": "2026-12-13T17:18:21.000Z",
+  "text": "https://t.co/CD1IkM3JX8",
+  "likes": 16,
+  "url": "https://x.com/kimmonismus/status/2132163226469327221"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132163201160949957",
+  "at": "2026-12-13T17:18:15.000Z",
+  "text": "Anthropic and OpenAI staff are buying secluded doomsday compounds in the Bay Area, Fortune reports. \"It really is a bunker situation.\"\n\ngood to build trust lol. https://t.co/vct9IMGKkX",
+  "likes": 390,
+  "url": "https://x.com/kimmonismus/status/2132163201160949957"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132147282980270142",
+  "at": "2026-12-13T16:15:00.000Z",
+  "text": "iPhone Duo finally arrived. First impressions: I love it. Its probably not a smartphone everyone will like. But using it for X (larger screen), reading news (Bloomberg, WSJ, The Information etc) is so much more fun. But I dont believe everyone will enjoy it as much as I do. https://t.co/LWHB2d9ZET",
+  "likes": 171,
+  "url": "https://x.com/kimmonismus/status/2132147282980270142"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132128578653544781",
+  "at": "2026-12-13T15:00:40.000Z",
+  "text": "Your product could be the star of the next Christmas drama.\n\nIf you'd rather work from Claude Code or Codex, Dreamina says its MCP and CLI give you Happy Wan, PixVerse and Seedance 2.5 for e-commerce ads.\n\nDreamina's introductory price for Seedance 2.5 is $4.90 for the first",
+  "likes": 10,
+  "url": "https://x.com/kimmonismus/status/2132128578653544781"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132128566393684048",
+  "at": "2026-12-13T15:00:37.000Z",
+  "text": "Here's the process:\n\n1. Open Dreamina's website, go to Marketing Studio, then Short Drama Ads.\n2. Add a product photo. I used Dreamina's sample headphones.\n3. Pick a drama template and write a few lines of plot.\n4. Set the length to 15 seconds, check the setup on the canvas and https://t.co/8ne5OxXH6B",
+  "likes": 18,
+  "url": "https://x.com/kimmonismus/status/2132128566393684048"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132128468469219360",
+  "at": "2026-12-13T15:00:14.000Z",
+  "text": "Three Christmas ads for one product, made without a camera crew.\n\nI made these 15-second ads with @dreamina_ai Marketing Studio, for roughly €2 to €5 in credits per ad.\n\nThey run on ByteDance's Seedance 2.5, and Dreamina says its marketing model was trained on a lot of https://t.co/EIWTiW5uOH",
+  "likes": 53,
+  "url": "https://x.com/kimmonismus/status/2132128468469219360"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132102552619520295",
+  "at": "2026-12-13T13:17:15.000Z",
+  "text": "god I love astra. On medium its SO FAST and burns just so few tokens!",
+  "likes": 85,
+  "url": "https://x.com/kimmonismus/status/2132102552619520295"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132097811298537718",
+  "at": "2026-12-13T12:58:25.000Z",
+  "text": "At this point I cant even imagine what Astra 6.5 will enable us to do. Im serious. We are still in 2026 and im addicted to 6.3 at this point. If OpenAI has an even better model (which I highly assume), I genuinely think scientific breakthroughs will happen on a daily basis and",
+  "likes": 1546,
+  "url": "https://x.com/kimmonismus/status/2132097811298537718"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132086885660885043",
+  "at": "2026-12-13T12:15:00.000Z",
+  "text": "So.. what actually happened to Grok 4.8? Wasn't it supposed to be released already?",
+  "likes": 1379,
+  "url": "https://x.com/kimmonismus/status/2132086885660885043"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132068262490095767",
+  "at": "2026-12-13T11:01:00.000Z",
+  "text": "To me, it sounds as though Terrence Tao has offered a *mea culpa*.\n\nThe world's greatest living mathematician, says humanity is no longer the center of the intellectual universe, we are witnessing Copernican turn.\n\n https://t.co/bBgAgsPJVJ",
+  "likes": 1938,
+  "url": "https://x.com/kimmonismus/status/2132068262490095767"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132062339537178968",
+  "at": "2026-12-13T10:37:28.000Z",
+  "text": "Freaking Yes! Lets go! This is so good to read! 3x on 6.3 Astra is permanent! Love it! https://t.co/Y0fzhiUKk2",
+  "likes": 1898,
+  "url": "https://x.com/kimmonismus/status/2132062339537178968"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2132049733430481236",
+  "at": "2026-12-13T09:47:22.000Z",
+  "text": "So cool to see that even people outside the frontierlabs achieve math goals with AI:\n\nJared Lichtman just posted a 6-page proof of the twin prime and Goldbach conjectures for polynomials over finite fields, worked out over several discussions with GPT 6.0-6.2 Astra. The first https://t.co/5KQmP3rTvd https://t.co/78yfbysBur",
+  "likes": 509,
+  "url": "https://x.com/kimmonismus/status/2132049733430481236"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2131888406841922034",
+  "at": "2026-12-12T23:06:19.000Z",
+  "text": "Seriously can’t imagine how much rates 6.3 Sol will have. Makes me honestly excited for the sol release https://t.co/kqZXzZUvFz",
+  "likes": 411,
+  "url": "https://x.com/kimmonismus/status/2131888406841922034"
  }
 ]

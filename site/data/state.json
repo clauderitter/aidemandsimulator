@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T22:37:37.983Z",
+ "generated_at": "2026-12-13T22:11:01.588Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -55,28 +55,28 @@
    "short": "Cattani’s attribution. No public figure supports a trading share; quant demand is real but unquantified."
   },
   "H0": {
-   "value": 8.34,
+   "value": 9.84,
    "label": "80% task horizon today",
    "hidden": false,
    "basis": "METR Time Horizon 1.1: Claude Mythos Preview 3h06m at 80% success (measured Mar 2026), o3 30 min. Fable 5 / Mythos 5 have no METR measurement yet. Horizons are human-expert task length; METR flags measurements above 16 h (50%) as unreliable.",
    "as_of": "2026-04-07",
    "type": "derived",
    "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-09",
+   "updated": "2026-12-13",
    "rule": "latest state-of-the-art 80%-success time horizon in METR’s benchmark file, in hours",
    "short": "Latest state-of-the-art 80%-success horizon in METR’s benchmark file (Claude Mythos Preview, measured March 2026).",
    "meas_value": 3.1,
    "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 3.6,
+   "value": 4.2,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-11-20",
-   "type": "estimate",
-   "source": "https://blog.pebblous.ai/report/metr-time-horizon-eval-cost-2026-11/en/",
-   "updated": "2026-12-12",
+   "as_of": "2026-04-07",
+   "type": "reported",
+   "source": "https://metr.org/time-horizons/",
+   "updated": "2026-12-13",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -846,7 +846,7 @@
     "checks": [
      "OUT: 2027Q4 $580B vs $600–1500B"
     ],
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    }
   },
   {
@@ -893,7 +893,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    }
   },
   {
@@ -1217,10 +1217,10 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $267B vs $225–340B",
-     "ok: 2028Q4 $479B vs $395–675B"
+     "ok: 2027Q4 $266B vs $225–340B",
+     "ok: 2028Q4 $477B vs $395–675B"
     ],
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    }
   },
   {
@@ -1508,17 +1508,17 @@
    "camp": "structural",
    "name": "Ideas are getting harder to find",
    "who": "Luis Garicano (IE/LSE) and Alex Imas (Chicago Booth), Silicon Continent",
-   "when": "13 Nov 2026",
-   "thesis": "METR's apparent acceleration was bought, not discovered: Anthropic's capability index improved 1.91x faster after Oct 2025 while annualised R&D spend went from $3.55B to $22.00B (6.19x) and technical staff from 630 to 1,960, so capability per dollar fell ~69% and per researcher-year ~38%. Fitted research production functions show a one-time step, not increasing returns: no intelligence explosion yet. R&D token spend keeps compounding, but it buys progressively less capability, so the capability channel into demand weakens while the spending loop stays hot.",
+   "when": "13 Nov 2026, substantially revised 2 Dec 2026",
+   "thesis": "Progress is bought, not discovered: ϕ is below one for every assumed starting stock of R&D, returns sit near 0.65 (14-15 index points per doubling of total R&D), and virtually all of the post-October-2025 acceleration in inputs came from capital, not hiring. Sustaining the current pace of capability growth without an intelligence explosion requires R&D spending to roughly quadruple every year, which hits financial and physical limits. The 2 Dec update concedes the no-speedup finding is sensitive to the pre-2024 stock, so the scenario allows somewhat more capability response to spend than before.",
    "src": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence",
    "p": {
     "k_rd": 0.75,
-    "rdBoost": 0.08,
-    "D0": 6
+    "rdBoost": 0.12,
+    "D0": 5.5
    },
    "e": [],
    "status": "active",
-   "updated": "2026-11-15",
+   "updated": "2026-12-13",
    "added": "2026-11-15"
   },
   {
@@ -1547,9 +1547,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-13",
    "auto": true,
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "id": "fms_tailrisk",
@@ -1576,12 +1576,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "45.1%",
-   "sub": "12 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "47.7%",
+   "sub": "13 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-13",
    "auto": true,
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "id": "aaii",
@@ -1618,12 +1618,12 @@
   {
    "id": "nvda_short",
    "label": "Nvidia short interest",
-   "value": "1.32% of float",
-   "sub": "Short % of float rose to 1.32% (305.33M shares) at the Nov 13 settlement, up from 1.21% (279.58M) on Oct 30.",
+   "value": "1.44% of float",
+   "sub": "Short interest up to 333.75M shares = 1.44% of float (1.39% of shares out), from 305.33M / 1.32% a settlement earlier; days to cover 1.58.",
    "src": "https://stockanalysis.com/stocks/nvda/statistics/",
-   "as_of": "2026-11-13",
+   "as_of": "2026-11-30",
    "auto": false,
-   "updated": "2026-11-30",
+   "updated": "2026-12-13",
    "cadence_days": 30
   },
   {
@@ -1728,9 +1728,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-13",
    "auto": true,
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   }
  ],
  "frozen": [],

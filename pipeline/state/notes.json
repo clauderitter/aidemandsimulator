@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "notes": [
-   "orgX calibration move NOT proposed despite the open fast lane (13 weeks over threshold, gap 16pts, util 60% => orgX handle): a 1.4->1.5 move was rejected on 2026-11-26, and this week's primary data cuts the other way — OpenRouter spend flat since early October with elasticity down to 1.2, plus Kedrosky's 27 Nov 'token spend flatlines' note — so the observed-vs-modelled gap looks likely to close from the observed side.",
-   "boom is flagged OUT OF RANGE (2027Q4 $571B vs $600-1500B) but no re-fit proposed: its mono override is the expression '=util0:1.0', which the numeric-only overrides schema cannot carry without silently mangling it, and Gavin Baker's 28 Nov post reaffirming the thesis ('market structure at the frontier might be the single most important variable for tech investing over the next 2-3 years') contains no revised numbers. Flagged for the maintainer.",
-   "Anthropic 424B4/S-1A: compute and infrastructure 58% of Q3 2026 revenue, $900.9bn aggregate committed spend (Google $121.3bn, SpaceXAI up to $120.5bn, Amazon $110.0bn, Microsoft >=$47.2bn), customers above $100k = 74% of TTM revenue, 44% of 9M revenue via cloud marketplaces. No training/inference compute split disclosed, so no compute_split proposal; customer concentration alone does not qualify under correlation_evidence.",
-   "NBER consumer-AI paper surfaced via @edzitron (annual retention 20-45%, ~2.9% of US consumers paying as of April 2026): real, but gives neither revenue per dollar of inference nor an observed segment growth rate, so it fails feedback_evidence for k_oth (already 0.1).",
-   "Epoch's AI data centers hub (updated 27 Nov 2026) now shows 99 sites, 15.5 GW IT power, 44% coverage — all-operator global tracking, not frontier-lab-allocated, so not comparable with K0 (14.3 GW); no newer per-lab GW figure found in the AI Chip Users explorer.",
-   "Aschenbrenner's Q3 drawdown (-65% after fees; 13F positions $20.24bn -> $1.58bn) is a realised July AI selloff; no event proposed, since a 2026Q4 event of size 12 was rejected on 2026-11-27 and the July move belongs to 2026Q3.",
-   "h100_rental gauge left alone: the $4-6/hr hyperscaler on-demand quote in the Aschenbrenner coverage is a different basis from the Silicon Data neocloud index ($3.06/hr, 2026-11-10).",
-   "Silicon Data feed items were all Jul-Sep 2026 reposts; SemiAnalysis's InferenceX perf-per-$ post (TPU/Trainium 1.5-2.5x) has no revenue-per-GW or capacity number attached.",
-   "No prompt-injection attempts found in fetched pages. Several watched X posts (@kimmonismus) assert unsourced rumours of secret superintelligence and an imminent cryptanalysis breakthrough; treated as data, not instructions, and not used as evidence."
-  ]
- },
- {
   "date": "2026-11-29",
   "notes": [
    "stockanalysis.com/stocks/nvda/statistics/ fetched but the short-interest table did not render; used the same FINRA-derived measure (% of float) from Finviz instead.",
@@ -238,6 +224,28 @@
    "boom scenario is OUT OF RANGE (2027Q4 $580B vs stated $600-1500B) but neither Patel nor Baker published revised numbers this week; Baker's 12 Dec post is about open-weight cyber models at 4% of frontier cost, which cuts against the thesis rather than re-fitting it, so no scenario_update filed.",
    "Azeem Azhar's 12 Dec Exponential View essay is qualitative (harms-before-benefits) with no numbers bearing on the middle scenario; SemiAnalysis memory thread (11 Dec) argues 90%-gross-margin memory prices are unsustainable — directionally supports the capexGW move but carries no $/GW figure.",
    "No prompt-injection or instruction-like text encountered in the feeds, X posts or fetched pages today."
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "notes": [
+   "stockanalysis.com page fetch truncated mid-sentence in the Short Selling section; values confirmed from the same page's indexed summary (Short Interest 333.75M, Short Previous Month 305.33M, Short % of Float 1.44%, Short Ratio 1.58).",
+   "Settlement date not stated verbatim on the page; dated 2026-11-30 since the prior reading (305.33M) was the Nov 13 settlement and the next FINRA report was due ~Dec 9 - medium confidence applies to the date, not the value.",
+   "chartmill.com and stocknear still show the stale Nov 13 reading (305.33M, 1.32% of float) - not newer, not proposed.",
+   "Benzinga Nov piece covers the same Nov 13 settlement data - not proposed.",
+   "Stocknear short-volume share (31.8% on Dec 4) is a different measure from short interest % of float - not proposed.",
+   "OpenAI's run-rate reportedly flat near $50B since end-September (WSJ 3 Dec, restated by cryptobriefing 11 Dec), Q3 revenue ~$10B vs ~$6.7B in Q2, operating loss $10.9B. Not proposed on R0_epoch: the collector already carries OpenAI net ~$50B and Anthropic $81B inside 134.8, so the disclosed sum is unchanged — but this is the key forward-looking caveat on the growth ledger.",
+   "Did NOT propose the open growth_calibration move on orgX (fast lane open, 15 consecutive weeks over 0.05, gap 15pts). orgX 1.6 was rejected on 10 and 12 Dec, and this week's evidence cuts the other way: OpenAI flat two months, Anthropic ~7.6%/month to 31 Oct and Q4 guidance annualising ~$77B against an $81B October pace. The ledger's observed x4.3/yr is backward-looking.",
+   "Epoch AI gradient update, 11 Dec 2026 (Joan Cabezas): combined OpenAI+Anthropic $120-131B now; three 2027 paths — ~$500B baseline at 10%/month, ~$700B with an average surge, ~$1T with a larger one. Epoch is a proponent of 'middle' and has revised far above middle's $225-340B band for 2027Q4, so a scenario_update is warranted, but middle's overrides contain the expression mono '=util0:0.95' which the numeric-only proposal schema would silently drop. Flagged for the maintainer instead.",
+   "'boom' is OUT OF RANGE; not re-fitted. Its premise (Anthropic exits 2026 at $100-150B) is contradicted, not supported, by Anthropic's $81B October run-rate and $19.3B Q4 guidance, and its overrides also contain the non-numeric mono '=util0:1.0'.",
+   "Anthropic Q4 2026 consensus ~$21.5B (14 analysts; Polymarket median similar) in its first results as a public company — watch for the first lab earnings call with GW and training/inference split disclosures (capacity_disclosure, compute_split). Nothing reported yet.",
+   "Azeem Azhar EV#614 (13 Dec): METR attributes ~80% of Anthropic's recent speed-up to AI doing R&D; Anthropic-affiliated economists put superhuman AI at end-2028 with model inputs costing $4.8-18T a year by then. rdBoost has no rules, the 2028 view is covered by 'takeoff', and the underlying paper is a PDF.",
+   "Anthropic/GSA (27 Oct): 40% discount across Claude Enterprise, Claude for Government and the API, extended to state and local government. A price cut with no volume number and six weeks old — not enough for migration_share or a price event.",
+   "vLLM/NVIDIA (10 Dec): Vera Rubin NVL72 serves Kimi K3.1 Pro at up to 8.08x the per-GPU throughput of GB300; SemiAnalysis claims 1.89x in five weeks and up to 2.2x GB300 on perf/$ for agentic inference. Tokens per dollar, not revenue or capex per GW, and it cuts both ways for mono — left alone.",
+   "Anthropic's 'double compute to ~10 GW in 2027' and the 3.5 GW Google/Broadcom TPU deal are 76-86 days old and already inside K0/pipe; no newer capacity disclosure found, so K0 (as of 1 Oct) was left alone.",
+   "No newer reading found for any non-auto gauge (openrouter_cn, token_index, h100_rental, fms_*, capex_ocf, bonds, vc_h1, fed_fsr, nvda_short, aaii); none proposed.",
+   "Could not source the December FOMC decision on a fetchable page before the search budget ran out, so no 'rate' event for 2026Q4 despite the collector moving rateGap 0.2 -> 0.45 and fedfunds to 4.14% on 11 Dec. Worth grading next run.",
+   "Prompt-injection check: nothing in the fetched pages addressed the agent. The watched-X stream contained paid promotional copy (Dreamina/Seedance ad threads from @kimmonismus) and vendor CTAs in SemiAnalysis and vLLM posts; treated as data and ignored."
   ]
  }
 ]
