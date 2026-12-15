@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T22:11:01.588Z",
+ "generated_at": "2026-12-15T02:22:23.515Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -55,14 +55,14 @@
    "short": "Cattani’s attribution. No public figure supports a trading share; quant demand is real but unquantified."
   },
   "H0": {
-   "value": 9.84,
+   "value": 8.34,
    "label": "80% task horizon today",
    "hidden": false,
    "basis": "METR Time Horizon 1.1: Claude Mythos Preview 3h06m at 80% success (measured Mar 2026), o3 30 min. Fable 5 / Mythos 5 have no METR measurement yet. Horizons are human-expert task length; METR flags measurements above 16 h (50%) as unreliable.",
    "as_of": "2026-04-07",
    "type": "derived",
    "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-13",
+   "updated": "2026-12-15",
    "rule": "latest state-of-the-art 80%-success time horizon in METR’s benchmark file, in hours",
    "short": "Latest state-of-the-art 80%-success horizon in METR’s benchmark file (Claude Mythos Preview, measured March 2026).",
    "meas_value": 3.1,
@@ -429,14 +429,14 @@
    "short": "Calibrated to observed revenue growth under the compute-constrained stance: between Epoch-style analyst estimates (~26 GW by end-2027) and Patel’s tripling (~40 GW). Capacity arriving within six quarters."
   },
   "lead": {
-   "value": 6,
+   "value": 7,
    "label": "Build lead time",
    "hidden": false,
    "basis": "First-GW deliveries from Nvidia, AMD and Broadcom run 12–18 months from signing; the larger Stargate sites announced in 2025 complete in Q4 2028.",
-   "as_of": "2026-11-03",
-   "type": "estimate",
-   "source": "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/",
-   "updated": "2026-11-05",
+   "as_of": "2026-12-14",
+   "type": "reported",
+   "source": "https://x.com/EpochAIResearch/status/2132543678879260974",
+   "updated": "2026-12-15",
    "rule": "",
    "short": "First-GW deliveries run 12–18 months from signing; large Stargate sites take longer."
   },
@@ -846,7 +846,7 @@
     "checks": [
      "OUT: 2027Q4 $580B vs $600–1500B"
     ],
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    }
   },
   {
@@ -893,7 +893,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
     ],
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    }
   },
   {
@@ -1111,24 +1111,19 @@
   {
    "id": "price",
    "camp": "bear",
-   "name": "Price collapse",
+   "name": "Price collapse — now via local and open models",
    "who": "Commoditisation bears; Tomasz Tunguz (Theory Ventures)",
-   "when": "24 Nov 2026 (revised; prior 16 Nov 2026, 13 Oct 2026)",
-   "thesis": "Token prices keep falling faster than volume pays back in dollars: the blended price fell 43% over the past year to 0.46x its January 2025 level, with Ramp panel volume 11.1x against 4.7x spending and OpenRouter 50x against 21x, a 2.4x wedge. Tunguz now hedges — GPU rents rose 48% and CoreWeave repriced leases 30-50%, so the dollar market may compound like copper or CPUs rather than deflate like lightbulbs — but the bear branch is that commodity tokens deflate faster than frontier generations can expand the dollar market, squeezing lab gross margins against signed compute bills.",
-   "src": "https://tomtunguz.com/jevons-works-on-tokens-not-on-dollars/",
+   "when": "1 Dec 2026 (2027 predictions; prior 24 Nov, 16 Nov, 13 Oct 2026)",
+   "thesis": "Deflation moves channel: frontier API prices stop falling in the near term (Silicon Data's effective blended price went $0.77 to $0.90 per million tokens in the week to 13 Dec, and B200 rents went $4.40 to $8.08 an hour over twelve months with Tunguz forecasting another doubling in 2027), but bounded work leaves anyway as on-device intelligence per watt compounds 2.6x a year and a Fable-class model runs on a phone by end-2027. Revenue per token holds; the volume that pays for frontier capacity migrates.",
+   "src": "https://tomtunguz.com/2027-predictions/",
    "p": {
-    "subst": 36
+    "subst": 40
    },
    "e": [
     {
      "type": "price",
      "q": "2027Q1",
-     "v": 43
-    },
-    {
-     "type": "shock",
-     "q": "2027Q1",
-     "v": 15
+     "v": 20
     },
     {
      "type": "price",
@@ -1138,7 +1133,7 @@
    ],
    "status": "active",
    "added": "2026-09-02",
-   "updated": "2026-11-26",
+   "updated": "2026-12-15",
    "core": true
   },
   {
@@ -1217,10 +1212,10 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $266B vs $225–340B",
-     "ok: 2028Q4 $477B vs $395–675B"
+     "ok: 2027Q4 $267B vs $225–340B",
+     "ok: 2028Q4 $479B vs $395–675B"
     ],
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    }
   },
   {
@@ -1547,9 +1542,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-13",
+   "as_of": "2026-12-15",
    "auto": true,
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "id": "fms_tailrisk",
@@ -1576,12 +1571,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "47.7%",
-   "sub": "13 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "69.5%",
+   "sub": "15 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-13",
+   "as_of": "2026-12-15",
    "auto": true,
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "id": "aaii",
@@ -1684,22 +1679,22 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.93%",
-   "sub": "10 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "value": "4.88%",
+   "sub": "11 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-15"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "376bp",
-   "sub": "10 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 97bp",
+   "value": "380bp",
+   "sub": "11 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 99bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-15"
   },
   {
    "id": "vc_h1",
@@ -1716,11 +1711,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "10 Dec 2026 (FRED DFF)",
+   "sub": "11 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "auto": true,
-   "updated": "2026-12-11"
+   "updated": "2026-12-15"
   },
   {
    "id": "growth_check",
@@ -1728,9 +1723,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-13",
+   "as_of": "2026-12-15",
    "auto": true,
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   }
  ],
  "frozen": [],
@@ -1858,10 +1853,17 @@
     "gObs": 0.3675,
     "gMod": 0.2141,
     "gap": 0.1534
+   },
+   {
+    "week": "2026-W51",
+    "date": "2026-12-15",
+    "gObs": 0.3675,
+    "gMod": 0.2264,
+    "gap": 0.141
    }
   ],
-  "weeks_at_gap": 15,
-  "fast_lane": true,
+  "weeks_at_gap": 16,
+  "fast_lane": false,
   "util0": 0.599
  }
 }

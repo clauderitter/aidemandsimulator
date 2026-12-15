@@ -1,44 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "notes": [
-   "stockanalysis.com/stocks/nvda/statistics/ fetched but the short-interest table did not render; used the same FINRA-derived measure (% of float) from Finviz instead.",
-   "ORTEX (Nov 9, 2026) shows 1.3% of free float, but it is a modelled estimate rather than the FINRA settlement measure - not proposed.",
-   "altindex and optionsanalysissuite cover the same Nov 13 settlement but express it as 1.26% of shares outstanding (different denominator) - not proposed.",
-   "OpenRouter 'Is Jevons Paradox holding?' (26 Nov) could read as a scenario, but Tunguz's active 'price' scenario already states the same volume-vs-spend divergence with its own numbers; not proposed as scenario_new.",
-   "Anthropic IPO/S-1 numbers ($81B run-rate at 31 Oct, ~$900B infrastructure commitments, $70.7B due within 12 months) look already absorbed: R0_epoch is collector-written and the contagion/credit scenarios cite the S-1; fin -> 1.7 was rejected 27 Nov.",
-   "fool.com datum via that digest (top 5% of enterprise Claude Code users spend ~20x other users) is customer concentration, not a usage share, so no sh_swe move.",
-   "Google DeepMind chief on recursive self-improvement (FT, via @kimmonismus 29 Nov): capability claim with no numbers; D0/H0 are collector-written anyway (D0 set to 4.2 on 27 Nov).",
-   "SemiAnalysis posts in the window were China WFE, a UCIe teardown and college-football threads: no GW, $/GW or revenue-per-GW numbers, so no K0/pipe/mono move.",
-   "Silicon Data blog items in the feed are Mar-Jun 2026 reprints, older than the h100_rental gauge reading of 10 Nov; no gauge proposal.",
-   "Epoch Gradient Updates, econlab, dcahn, thezvi and importai: epochai.substack.com archive returned an empty body and the remaining blocked feeds could not be checked before the search/fetch budget ran out.",
-   "Exponential View EV-612 was not yet published at fetch time (paywalled placeholder), so nothing citable.",
-   "edzitron on IREN bond prices and a Gartner '80% of neoclouds die' report would be financing_evidence, but the Gartner primary could not be verified within budget.",
-   "No prompt-injection or instruction-like text was found in any feed item, X post or page read today."
-  ]
- },
- {
-  "date": "2026-11-30",
-  "notes": [
-   "stockanalysis.com fetch was truncated before the Short Selling Information block; the 1.32% Short % of Float / 305.33M figures come from that same page's indexed content, cross-checked against finviz (Nov 13, 2026 settlement: 305.33M, 1.32% short float) - hence medium confidence.",
-   "ORTEX (app.ortex.com/s/Nasdaq/NVDA, Nov 6, 2026) shows ~1.3% of free float but is a modeled estimate on a different date/methodology - not proposed.",
-   "StatMuse readings (1.12%/1.22%/1.27% of float) are older snapshots of the same measure - superseded, not proposed.",
-   "Benzinga Nov 2026 short-interest piece covers AMD, not NVDA - not proposed.",
-   "Weekly re-baseline R0_epoch: Anthropic disclosed an $81B run-rate (11 Nov) and OpenAI's Q3 revenue was $10B, ~$40B annualised (TechCrunch, 11 Nov); 81 + ~40 + ~14 other disclosed labs reconciles with the collector's 134.8, so no primary_report move.",
-   "Re-baseline R0x 15: no new evidence on Gemini API or hyperscaler-native inference this week; left unchanged.",
-   "Re-baseline H0: the collector already pulled 8.34h from METR's benchmark file on 28 Nov; METR's 20 Nov Q4 update is a 50%-horizon suite and does not supersede it.",
-   "Re-baseline K0 14.3 GW, pipe 35, train 65, capexGW 54, sh_rd 20 / sh_swe 20 / sh_trd 15: no new capacity, cost or usage-share disclosure this week; my from-scratch figures (K0 ~14, pipe ~35, train ~65, capexGW ~54, shares unchanged) sit inside the per-run limits, so no rebaseline proposals.",
-   "METR 30 Nov note 'Measuring AI Uplift on a Fixed Research Task': 1.8x speed-up (95% CI 0.98-3.7x), hybrid runs matching autonomous agents at ~$1,100-$2,100 including $150/hr wages. Not a horizon or doubling measurement and not a spend-to-revenue loop gain, so no rule fits; flagged for the weekly rdBoost discussion.",
-   "Ramp AI Index 'Cracks in the AI Thesis Part 3' in the feed is the October 2026 edition (published 14 Oct), older than the 19 Nov reads already inside the rampconc scenario; skipped.",
-   "Kedrosky's 30 Nov brief (GPU rents rise, token prices fall) is subscriber-only; no quotable number for h100_rental or token_index.",
-   "Exponential View 30 Nov ('three in four technology booms that needed a physical buildout ended in a bust') is a historical base rate rather than a parameter rule, and Azhar already backs the 'middle' scenario.",
-   "Tunguz 'Scoring 2026's Predictions' (27-hour task horizons, agents cheaper per task) is a self-scorecard; his live quantitative view is carried by the 'price' scenario, revised 24 Nov.",
-   "Analyst run-rate chatter (Jeff Pu / GF Securities seeing Anthropic near $89-90B on 30 Nov) is an estimate ahead of disclosure; not proposed against R0_epoch, which takes reported figures.",
-   "subst and mono left alone: no new production-traffic or revenue-per-GW data since the 24 Nov Vercel read, and recent proposals on both were rejected.",
-   "No prompt-injection style instructions were found in any fetched page or post this run."
-  ]
- },
- {
   "date": "2026-12-02",
   "notes": [
    "aaii — no newer reading. AAII's survey page as of today still shows 'This week's results Week ending November 25, 2026' with Bullish 37.1% / Neutral 17.5% / Bearish 45.4%, identical to the current gauge value, so nothing proposed.",
@@ -246,6 +207,20 @@
    "No newer reading found for any non-auto gauge (openrouter_cn, token_index, h100_rental, fms_*, capex_ocf, bonds, vc_h1, fed_fsr, nvda_short, aaii); none proposed.",
    "Could not source the December FOMC decision on a fetchable page before the search budget ran out, so no 'rate' event for 2026Q4 despite the collector moving rateGap 0.2 -> 0.45 and fedfunds to 4.14% on 11 Dec. Worth grading next run.",
    "Prompt-injection check: nothing in the fetched pages addressed the agent. The watched-X stream contained paid promotional copy (Dreamina/Seedance ad threads from @kimmonismus) and vendor CTAs in SemiAnalysis and vLLM posts; treated as data and ignored."
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "notes": [
+   "Silicon Continent 'The Anthropic tax' (14 Dec, Garicano & Saa-Requejo): argues AI creates a negative-sum cybersecurity contest; no quantified parameter for our keys, and the harder scenario was already updated 13 Dec.",
+   "Tunguz 'Watts in Store for 2027' (pub 4 Nov, modified 11 Dec): 38 GW US fleet earning ~$140B, 40% of GPU hours inference, $9.4B rising to $15.1B per inference GW. mono (as of 2026-11-04) and train (2026-11-09) were already set from this post; the modification carries no new numbers I could verify.",
+   "Gerstner via Tunguz: 43 GW online in 2027, 38 GW cumulative end-2026, 10-15 GW possibly slipping — US-wide capacity, not frontier-lab GW, so not a clean capacity_estimate for K0/pipe.",
+   "Silicon Data H100 index showed $3.20 (+3.2% 7D) in passing against the gauge's $3.18 on 2026-12-09, with no observation date on the listing; too small and too vaguely dated to propose.",
+   "Tunguz prediction #1 (security tokens overtake coding tokens, sourced to a paywalled Information piece) would be usage_share evidence if confirmed by data rather than forecast; not proposed.",
+   "edzitron posts on TeraWulf 11% bonds with Anthropic covering 2.4% of interest: potentially financing_evidence, but no primary filing or report located.",
+   "DeepSeek V4.1 benchmark jumps and local Opus-class models (via @kimmonismus): capability/migration relevant but sourced only to a hype account; no primary benchmark page checked.",
+   "Epoch AI data-centers hub and data-insights pages: fetch budget exhausted before I could read the underlying timeline insight, so the lead proposal cites Epoch's own X post text.",
+   "No prompt-injection attempts noticed in the fetched pages or posts; the Silicon Data blog embeds a 'Summarize with AI' link containing summarisation instructions aimed at a chatbot, which I ignored."
   ]
  }
 ]
