@@ -1,5 +1,122 @@
 [
  {
+  "date": "2026-12-16",
+  "source": "https://www.anthropic.com/institute/scaling-agents",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://www.anthropic.com/institute",
+  "reason": "The Institute publishes a recurring first-party quantitative series on internal agent use and AI R&D pace on a URL outside the watched Anthropic news feed, so watching it directly is worthwhile."
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://openai.com/index/enterprise-ai-in-2027",
+  "kind": "rejected",
+  "target": "k_oth",
+  "old": null,
+  "new": 0.15,
+  "reason": "Output tokens per active user at typical enterprises is adoption-side usage growth, not revenue returned per dollar of token spend and re-spent, so it cannot lift the loop gain for bounded 'everything else' work — consistent with the 9 December rejection."
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://www.anthropic.com/institute/scaling-agents",
+  "kind": "rejected",
+  "target": "k_rd",
+  "old": null,
+  "new": 0.72,
+  "reason": "A 500-fold rise in internal agent hours measures how many agents one lab runs, not revenue returned per dollar of token spend and re-spent, and the same report's 500x-hours-for-2.2x-capability finding points to weakening, not strengthening, returns on R&D spend."
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://www.9fin.com/insights/terawulf-bonds-anthropic-interest-costs",
+  "kind": "rejected",
+  "target": "fin",
+  "old": null,
+  "new": 1.75,
+  "reason": "A near-11% print on one TeraWulf deal is a price level on a single financing — and TeraWulf states the project's economics 'largely held up despite higher borrowing costs', i.e. the build is not flexing — consistent with the 8 December and 2 December rejections of spread-level and single-deal evidence."
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "accepted",
+  "target": "subst",
+  "old": 20,
+  "new": 23,
+  "reason": "OpenRouter's full-year read (3.13 quadrillion tokens: 78% of tokens and roughly a quarter of dollars to open-weight models) is the same gateway-spend measure as the current Vercel basis on a larger sample and a fresher date, supporting one speed-limited step from 20 to 23. Rule migration_share; “Open-weight models took 78% of the tokens, & closed models kept about three quarters of the dollars.”",
+  "source": "https://tomtunguz.com/state-of-ai-2026-office-hours/"
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://www.freemalaysiatoday.com/category/business/2026/12/16/nvidia-s-shares-down-50-wiping-out-almost-us-2-9tril-in-market-value",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 30,
+  "reason": "The article documents a 50% fall in one stock driven by an idiosyncratic smuggling-and-affair scandal, not a ~30% repricing of the AI complex — and the proposal's own observation that the Nasdaq is roughly flat on the year argues against a sector-wide valuation shock."
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:polymarket",
+  "old": "69.5%",
+  "new": "99.8%",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "23.3",
+  "new": "25.4",
+  "reason": "Observed from source (2026-12-15).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "380bp",
+  "new": "385bp",
+  "reason": "Observed from source (2026-12-14).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-14).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.88%",
+  "new": "4.86%",
+  "reason": "Observed from source (2026-12-14).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-15",
   "source": "https://tomtunguz.com/2027-predictions/",
   "kind": "accepted",
@@ -3483,122 +3600,5 @@
   "old": "$225B",
   "new": "$284B",
   "reason": "Unlike the narrower investment-grade tallies rejected earlier this month, 9fin's $284bn is a later, broader and larger reading of the same 2026-to-date big-tech bond issuance measure, consistent with the ~$400B full-year path already noted."
- },
- {
-  "date": "2026-11-06",
-  "kind": "accepted",
-  "target": "fin",
-  "old": 1.35,
-  "new": 1.5,
-  "reason": "9fin's Q3 review adds aggregate evidence beyond the Amazon-only move accepted on 2 November — ~$284bn of 2026 bond sales, negative free cash flow at four of six big-tech builders and hyperscaler spreads widening from 96bp to 156bp — showing builds now ride on credit that is visibly repricing. Rule financing_evidence; “Debt is filling the gap: the group has sold about $284bn of bonds this year, more than the previous six years combined.”",
-  "source": "https://www.9fin.com/insights/big-tech-borrows-ai-spending-capex-cash-flow-q3-earnings"
- },
- {
-  "date": "2026-11-06",
-  "source": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-  "kind": "rejected",
-  "target": "D0",
-  "old": null,
-  "new": 3.2,
-  "reason": "METR's 1.9x figure is the growth rate of Anthropic's internal capability index (AECI), not the 80%-task-horizon doubling time that D0 encodes, so halving the horizon trend from it is an inference the source does not make."
- },
- {
-  "date": "2026-11-06",
-  "source": "https://fourweekmba.com/ai-anthropic-run-rate-tops-80b-as-ipo-raise-may-shrink-to-80b/",
-  "kind": "rejected",
-  "target": "R0_epoch",
-  "old": null,
-  "new": 130,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://fourweekmba.com/ai-anthropic-run-rate-tops-80b-as-ipo-raise-m."
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "43%",
-  "new": "47%",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+40% vs +24%",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "8.2%",
-  "new": "7.6%",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "16.6",
-  "new": "28.2",
-  "reason": "Observed from source (2026-11-05).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "340bp",
-  "new": "332bp",
-  "reason": "Observed from source (2026-11-04).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-04).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-06",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "4.95%",
-  "new": "4.90%",
-  "reason": "Observed from source (2026-11-04).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-05",
-  "source": "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.4,
-  "reason": "This is the same Anthropic Q3 sequential revenue figure already rejected for orgX on 17, 21, 28 and 31 October: one lab's revenue is not evidence that token spend across the model's segments is outgrowing the fit."
- },
- {
-  "date": "2026-11-05",
-  "kind": "accepted",
-  "target": "lead",
-  "old": 5,
-  "new": 6,
-  "reason": "Goldman's 50–60% on-time delivery rate and JPMorgan's finding that over 60% of 2027-planned capacity is not yet under construction are general, named institutional estimates far newer than the April 2026 fit, and support one quarter of added delivery lead. Rule delivery_timeline; “Goldman Sachs Commodities Research puts on-time data center delivery over the next one to two years at 50% to 60% (40% to 50% delayed), & JP”",
-  "source": "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/"
- },
- {
-  "date": "2026-11-05",
-  "source": "https://tomtunguz.com/watts-in-store-for-2027-inference/",
-  "kind": "rejected",
-  "target": "pipe",
-  "old": null,
-  "new": 30,
-  "reason": "Gerstner's podcast remark that he \"could see\" 10–15 GW slip is a speculative caution relayed second-hand, and it cannot outweigh the documented under-construction capacity from SemiAnalysis accepted for this input the day before; the same article's headline figure is 43 GW arriving in 2027."
  }
 ]

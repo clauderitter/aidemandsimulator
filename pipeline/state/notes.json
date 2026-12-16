@@ -222,5 +222,21 @@
    "Epoch AI data-centers hub and data-insights pages: fetch budget exhausted before I could read the underlying timeline insight, so the lead proposal cites Epoch's own X post text.",
    "No prompt-injection attempts noticed in the fetched pages or posts; the Silicon Data blog embeds a 'Summarize with AI' link containing summarisation instructions aimed at a chatbot, which I ignored."
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "notes": [
+   "aaii: no newer reading. aaii.com/sentimentsurvey (fetched 2026-12-15) still shows 'This week's results Week ending December 9, 2026' with Bullish 41.5% / Neutral 22.6% / Bearish 35.8% — identical to the current gauge value; next release due Thursday 2026-12-17.",
+   "Checked insights.aaii.com and syndicated copies (Seeking Alpha, Dec 10 2026 'Optimism Lags'): same week-ending 2026-12-09 figures, nothing more recent.",
+   "Bull-bear spread (+5.7 pp) is available but is a different measure than the bullish/bearish pair the gauge tracks, so not proposed.",
+   "METR 15 Dec 'Measuring AI Abilities to Conceal and Detect Off Task Actions' is a monitorability study, not a new 80% time-horizon or doubling-time measurement: no metr_latest/metr_doubling proposal.",
+   "Anthropic Institute 'Evidence from scaling agents' would make a coherent bull scenario (team scaling factor 0.38-0.91, agents 30k to 43k, capability index 2.2x above trend) but the view is already carried by the active 'swarm' scenario (Noam Brown: epsX 1.4, k_rd 0.85, rdBoost 0.45); used for a parameter proposal instead.",
+   "Ramp (@arakharazian, 15 Dec): GPT-6.3 Astra at 9% of AI spend in three days, December tracking possible double-digit MoM growth; relevant to the 16-week calibration gap, but the orgX handle was proposed and rejected on 15 Dec, so not re-proposed.",
+   "OpenAI Enterprise Signals also reports agentic products at 76% of enterprise output tokens in November, up from 38% six months earlier and 3% a year ago; the denominator differs from the Codex 64% figure behind the current sh_swe basis, so I did not propose a share move on it.",
+   "Zitron (15 Dec) on Crusoe/Stargate Abilene missing its mid-2026 energisation date bears on lead, but lead was just moved 6 to 7 on 15 Dec; no re-proposal.",
+   "Nvidia vendor-financing/channel-stuffing reporting (GPUs shipped to Amazon with year-long payment terms, $15.7bn) is revenue-recognition evidence, not buildout financing; not proposed.",
+   "Apollo Daily Spark 'Europe's Growing Exposure to US AI Returns' (possible correlation_evidence for rho) could not be read: web tool budget was exhausted before the fetch. Worth a look next run.",
+   "No prompt-injection or instruction-like text aimed at this pipeline appeared in the feeds or posts read today; Zitron's 'SkyVault Doesn't Want You Reading This Article' is a headline about legal threats, not an instruction."
+  ]
  }
 ]

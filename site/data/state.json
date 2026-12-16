@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T02:22:23.515Z",
+ "generated_at": "2026-12-16T02:37:41.132Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -393,14 +393,14 @@
    "short": "Assumption: bounded tasks stop pulling demand once the horizon passes a working week."
   },
   "subst": {
-   "value": 20,
+   "value": 23,
    "label": "Migration to non-frontier models",
    "hidden": false,
    "basis": "Vercel AI Gateway (tens of trillions of production tokens/month): open-weight models ran 71.5% of gateway tokens and took 23% of spend in September 2026, up from 56% and 14% in August — direct production-traffic evidence of bounded work migrating off frontier endpoints, with frontier spend still growing in absolute terms. (estimate, 2026-10-15). Same series that set the current value: Vercel AI Gateway production index (tens of trillions of production tokens/month). September data: open weight 71.5% of tokens (vs 56% in August) and 23% of spend (vs 14%), a share of spend that 'has more than quadrupled since June'. The article also reports 'Since December, spend on frontier models has grown tenfold; spend on open-weight models has grown more than seventyfold' and that almost one in three teams switched their most-used lab in September, an index record - bounded work keeps leaving frontier",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-15",
    "type": "estimate",
-   "source": "https://x.com/arakharazian/status/2130698846904717576",
-   "updated": "2026-12-09",
+   "source": "https://tomtunguz.com/state-of-ai-2026-office-hours/",
+   "updated": "2026-12-16",
    "rule": "",
    "short": "Vercel AI Gateway (tens of trillions of production tokens/month): open-weight models ran 71.5% of gateway tokens and took 23% of spend in September 2026, up from 56% and 14% in August — direct production-traffic evidence of bounded work migrating off frontier endpoints, with frontier spend still growing in absolute terms."
   },
@@ -844,9 +844,9 @@
    "fidelity": {
     "ok": false,
     "checks": [
-     "OUT: 2027Q4 $580B vs $600–1500B"
+     "OUT: 2027Q4 $551B vs $600–1500B"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   },
   {
@@ -891,9 +891,9 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: growth 2026Q4→2027Q4 ×5.6 vs ×4–8"
+     "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   },
   {
@@ -1215,7 +1215,7 @@
      "ok: 2027Q4 $267B vs $225–340B",
      "ok: 2028Q4 $479B vs $395–675B"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   },
   {
@@ -1542,9 +1542,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "auto": true,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "fms_tailrisk",
@@ -1571,12 +1571,12 @@
   {
    "id": "polymarket",
    "label": "Polymarket: AI bubble bursts in 2026",
-   "value": "69.5%",
-   "sub": "15 Dec 2026 · “AI bubble burst in 2026?”",
+   "value": "99.8%",
+   "sub": "16 Dec 2026 · “AI bubble burst in 2026?”",
    "src": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "auto": true,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "aaii",
@@ -1587,17 +1587,18 @@
    "as_of": "2026-12-09",
    "auto": false,
    "updated": "2026-12-12",
-   "cadence_days": 7
+   "cadence_days": 7,
+   "next_check": "2026-12-19"
   },
   {
    "id": "vix",
    "label": "VIX",
-   "value": "23.3",
-   "sub": "11 Dec 2026 close (CBOE)",
+   "value": "25.4",
+   "sub": "15 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-15",
    "auto": true,
-   "updated": "2026-12-12"
+   "updated": "2026-12-16"
   },
   {
    "id": "fed_fsr",
@@ -1679,22 +1680,22 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.88%",
-   "sub": "11 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "value": "4.86%",
+   "sub": "14 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "auto": true,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "380bp",
-   "sub": "11 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 99bp",
+   "value": "385bp",
+   "sub": "14 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 101bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "auto": true,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "vc_h1",
@@ -1711,11 +1712,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "11 Dec 2026 (FRED DFF)",
+   "sub": "14 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "auto": true,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   },
   {
    "id": "growth_check",
@@ -1723,9 +1724,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "auto": true,
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
   }
  ],
  "frozen": [],

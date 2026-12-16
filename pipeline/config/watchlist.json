@@ -305,6 +305,13 @@
    "kind": "html",
    "match": "/",
    "added": "2026-12-13"
+  },
+  {
+   "name": "Anthropic Institute (Wang, Favaro, Clark)",
+   "url": "https://www.anthropic.com/institute",
+   "kind": "html",
+   "match": "/institute",
+   "added": "2026-12-16"
   }
  ],
  "x_handles": [
