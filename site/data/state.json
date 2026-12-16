@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T02:37:41.132Z",
+ "generated_at": "2026-12-16T17:32:29.708Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -844,7 +844,7 @@
    "fidelity": {
     "ok": false,
     "checks": [
-     "OUT: 2027Q4 $551B vs $600–1500B"
+     "OUT: 2027Q4 $548B vs $600–1500B"
     ],
     "date": "2026-12-16"
    }
@@ -1212,8 +1212,8 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $267B vs $225–340B",
-     "ok: 2028Q4 $479B vs $395–675B"
+     "ok: 2027Q4 $264B vs $225–340B",
+     "ok: 2028Q4 $471B vs $395–675B"
     ],
     "date": "2026-12-16"
    }
@@ -1690,10 +1690,10 @@
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "385bp",
-   "sub": "14 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 101bp",
+   "value": "391bp",
+   "sub": "15 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 103bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "auto": true,
    "updated": "2026-12-16"
   },

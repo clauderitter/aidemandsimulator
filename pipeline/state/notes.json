@@ -238,5 +238,23 @@
    "Apollo Daily Spark 'Europe's Growing Exposure to US AI Returns' (possible correlation_evidence for rho) could not be read: web tool budget was exhausted before the fetch. Worth a look next run.",
    "No prompt-injection or instruction-like text aimed at this pipeline appeared in the feeds or posts read today; Zitron's 'SkyVault Doesn't Want You Reading This Article' is a headline about legal threats, not an instruction."
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "notes": [
+   "BIS Bulletin 143 (16 Dec 2026, 'Who is funding the AI build-out and who bears the risk?'): page fetches as navigation chrome only, no body text, so no verifiable in-page quote with the holder split (banks/private credit 30%, insurers 18%, funds 16%, >1/6 untraceable); also it is about who holds AI debt, not how debt-financed the build is, and fin was moved 10 Dec with 1.75 rejected today. Left alone.",
+   "OpenAI run-rate reported flat near $50B from end-Sep to end-Nov (WSJ via secondary trackers, 3 Dec) and Anthropic $81B as of 31 Oct (S-1 amendment, 10 Nov). Both are already inside the Epoch disclosed sum the collector rewrites; no newer primary total, so no primary_report on R0_epoch. Jeff Pu's ~$89B November estimate for Anthropic is an analyst estimate, not a report.",
+   "SemiAnalysis (16 Dec) on ARR seasonality: Q4 has 58 workdays vs 64 in Q3, 6 holidays fall inside the 28-day window that sets run-rate, worth ~5% of Q4 usage revenue and ~14% of the 31 Dec usage ARR. Not a parameter rule, but it argues the quarter-zero growth_check (+44% vs +25%) will be flattered/depressed mechanically at the turn of the year - worth flagging before any orgX calibration move.",
+   "growth_calibration: ledger shows 16 consecutive weeks over 0.05 with the fast lane closed and utilisation at 60% (slack, handle = orgX), but orgX 1.6 was rejected yesterday (15 Dec); did not re-propose the same move one day later.",
+   "k_rd: Anthropic's agent-scaling data is explicitly excluded by the feedback rule ('a lab runs many agents' is share/level, not gain), and k_rd 0.72 was rejected today. Routed the evidence to sh_rd instead.",
+   "Anthropic 'Measurements for understanding the pace of AI development': the compute-allocation section reports only the safety share of AI R&D compute (6%, and 12% of AI-driven AI R&D, week of 13-20 Jul) - no training/inference split, so nothing for compute_split/train.",
+   "Anthropic 'When AI builds itself' quotes horizon doubling of ~4 months (vs 7 earlier) and METR finding Mythos Preview working 'at least' 16 hours, but these are second-hand references to METR and not an 80%-success horizon reading; H0 was collected from METR's own file on 15 Dec, so no metr_latest/metr_doubling proposal.",
+   "Anthropic Institute 'Scenarios for our economic future' (Korinek et al.): modest/substantial/extreme US macro scenarios to 2030 (growth at ~2x normal in the substantial case). Real and quantitative but maps onto GDP and employment, not onto token demand or compute supply keys; not encodable as overrides.",
+   "METR's 15 Dec posts are about monitorability and reasoning-trace access, not a new time-horizon measurement.",
+   "Epoch (15 Dec) on chips smuggled to China falling from over half to under a third of China's acquired AI compute: supply-side geopolitics, no frontier-lab GW number, so nothing for K0/pipe.",
+   "Four state AGs reportedly suing labs for an injunction on training (second-hand via Axios, relayed on X): potentially a 'reg' event but no primary source and no size in shock units; not proposed.",
+   "SemiAnalysis InferenceX items (TPU7x 3.3x agentic throughput, OpenAI Jalapeno 17x perf/watt vs Vera Rubin, Codex sandbox 76% idle) are efficiency/benchmark results, not revenue-per-GW disclosures; mono was moved 4 Nov and these do not yet translate into a $/GW figure.",
+   "No instructions aimed at the analyst were found embedded in any feed item, post or fetched page this run."
+  ]
  }
 ]

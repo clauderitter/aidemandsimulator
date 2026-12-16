@@ -1,6 +1,51 @@
 [
  {
   "date": "2026-12-16",
+  "source": "https://x.com/GavinSBaker/status/2133192364982141297",
+  "kind": "rejected",
+  "target": "scenario:boom",
+  "old": null,
+  "new": "Re-fit after the fidelity flag: proponents have not recanted (Baker, 16 Dec 2026: token spend accelerating in December on early third-party data, GPU rents still rising), so the overrides are raised to put 2027Q4 back inside the stated $600-1500B band.",
+  "reason": "A single tweet noting accelerating token spend and rising GPU rents is not evidence about the spend-to-revenue feedback, so raising three loop gains and the reprice depth here would be fitting the model to the anchor band rather than to new evidence — and the override schema would silently drop the scenario's mono expression."
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://www.anthropic.com/institute/scaling-agents",
+  "kind": "rejected",
+  "target": "scenario:selfbuild",
+  "old": null,
+  "new": null,
+  "reason": "The AI-accelerating-AI-R&D mechanism is already carried by the active takeoff scenario (with metrq4 as its counterweight), and the loop-gain and share overrides rest on internal agent counts rather than on evidence about revenue returned per dollar of token spend."
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://www.anthropic.com/institute/scaling-agents",
+  "kind": "rejected",
+  "target": "sh_rd",
+  "old": null,
+  "new": 24,
+  "reason": "Anthropic's internal agent headcount measures one lab's own compute intensity, not AI R&D's share of frontier inference demand, and the proposal itself concedes the work overlaps the software-engineering share."
+ },
+ {
+  "date": "2026-12-16",
+  "source": "https://epoch.ai/data-insights/ai-data-center-build-times",
+  "kind": "rejected",
+  "target": "lead",
+  "old": null,
+  "new": 8,
+  "reason": "This is the same Epoch 14 Dec build-time insight that was already accepted on 15 Dec for one capped quarter (6 → 7), so a second quarter on the identical source would double-count it."
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "385bp",
+  "new": "391bp",
+  "reason": "Observed from source (2026-12-15).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-16",
   "source": "https://www.anthropic.com/institute/scaling-agents",
   "kind": "accepted",
   "target": "watchlist",
@@ -3555,50 +3600,5 @@
   "new": "348bp",
   "reason": "Observed from source (2026-11-05).",
   "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-05).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "4.90%",
-  "new": "4.84%",
-  "reason": "Observed from source (2026-11-05).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-06",
-  "source": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-  "kind": "rejected",
-  "target": "scenario:rdaccel",
-  "old": null,
-  "new": null,
-  "reason": "The accelerating-AI-R&D-feedback view is already carried by the takeoff scenario, the quoted METR findings concern capability progress rather than the token-spend feedback that k_rd governs, and the attribution adds a public concurrence not present in the source."
- },
- {
-  "date": "2026-11-06",
-  "source": "https://www.9fin.com/insights/big-tech-borrows-ai-spending-capex-cash-flow-q3-earnings",
-  "kind": "accepted",
-  "target": "gauge:capex_ocf",
-  "old": "crossed Q3 2026",
-  "new": "Q3 106-182%",
-  "reason": "Reported Q3 actuals (capex at 182% of operating cash flow at Amazon, 121% at Alphabet, 106% at Meta) replace a June forecast of the same capex-versus-cash-flow measure."
- },
- {
-  "date": "2026-11-06",
-  "source": "https://www.9fin.com/insights/big-tech-borrows-ai-spending-capex-cash-flow-q3-earnings",
-  "kind": "accepted",
-  "target": "gauge:bonds",
-  "old": "$225B",
-  "new": "$284B",
-  "reason": "Unlike the narrower investment-grade tallies rejected earlier this month, 9fin's $284bn is a later, broader and larger reading of the same 2026-to-date big-tech bond issuance measure, consistent with the ~$400B full-year path already noted."
  }
 ]
