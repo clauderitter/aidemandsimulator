@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T17:32:29.708Z",
+ "generated_at": "2026-12-17T13:36:59.203Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -781,6 +781,14 @@
    "label": "A frontier capability release actually landed in quarter zero: OpenAI shipped GPT-6.3 Astra on 11 Dec 2026 as its new fl",
    "source": "https://openai.com/index/introducing-gpt-6-3-astra",
    "added": "2026-12-12"
+  },
+  {
+   "q": "2026Q4",
+   "type": "release",
+   "v": 1,
+   "label": "A capability release shock actually landed in quarter zero: SemiAnalysis's GDPx benchmark records the largest single-rel",
+   "source": "https://x.com/SemiAnalysis_/status/2133319815573934530",
+   "added": "2026-12-17"
   }
  ],
  "scenarios": [
@@ -846,7 +854,7 @@
     "checks": [
      "OUT: 2027Q4 $548B vs $600–1500B"
     ],
-    "date": "2026-12-16"
+    "date": "2026-12-17"
    }
   },
   {
@@ -893,7 +901,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-16"
+    "date": "2026-12-17"
    }
   },
   {
@@ -1215,7 +1223,7 @@
      "ok: 2027Q4 $264B vs $225–340B",
      "ok: 2028Q4 $471B vs $395–675B"
     ],
-    "date": "2026-12-16"
+    "date": "2026-12-17"
    }
   },
   {
@@ -1542,9 +1550,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "auto": true,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "fms_tailrisk",
@@ -1593,12 +1601,12 @@
   {
    "id": "vix",
    "label": "VIX",
-   "value": "25.4",
-   "sub": "15 Dec 2026 close (CBOE)",
+   "value": "23.8",
+   "sub": "16 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "auto": true,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "fed_fsr",
@@ -1680,12 +1688,12 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.86%",
-   "sub": "14 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "value": "4.84%",
+   "sub": "15 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "auto": true,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "hy_oas",
@@ -1712,21 +1720,21 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "14 Dec 2026 (FRED DFF)",
+   "sub": "15 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "auto": true,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "growth_check",
    "label": "Observed vs modelled revenue growth",
    "value": "+44% vs +25%",
-   "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
+   "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "auto": true,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   }
  ],
  "frozen": [],

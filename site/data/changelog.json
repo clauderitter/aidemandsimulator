@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-17",
+  "source": "https://www.apollo.com/institutional/insights-news/insights/outlook/2027/year-in-13-sparks",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://www.apollo.com/institutional/the-daily-spark",
+  "reason": "Apollo's page confirms the Daily Spark is Slok's regular published outlet, and Slok is already a named proponent in the contagion scenario, making it a legitimate source feed for financing and capex evidence."
+ },
+ {
+  "date": "2026-12-17",
+  "source": "https://metr.org/time-horizons/",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://metr.org/notes/",
+  "reason": "METR's own time-horizons page now states it is no longer actively updated, so the notes index is the correct primary feed for future horizon and doubling-time evidence."
+ },
+ {
+  "date": "2026-12-17",
+  "source": "https://x.com/arakharazian/status/2133277100648055148",
+  "kind": "rejected",
+  "target": "scenario:rampconc",
+  "old": null,
+  "new": "Ramp/Apollo 16 Dec read: >99% of AI spend from 10% of customers, and buyers building neocloud/inference off-ramps from OpenAI and Anthropic",
+  "reason": "The quote supports only the qualitative shift toward neocloud and third-party inference buying; the headline '>99% of spend from 10% of customers' figure is absent from the evidence and a contagion (rho) bump is not supported by a note about substitution channels."
+ },
+ {
+  "date": "2026-12-17",
+  "source": "https://x.com/SemiAnalysis_/status/2133319815573934530",
+  "kind": "accepted",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": "release 1",
+  "reason": "SemiAnalysis's own benchmark report of the largest single-release jump it has measured (GPT-6.3 Astra, 29.3% on GDPx, +10pts) supports logging a standard-size capability release shock in the current quarter."
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-17).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-17).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "25.4",
+  "new": "23.8",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-15).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.86%",
+  "new": "4.84%",
+  "reason": "Observed from source (2026-12-15).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-16",
   "source": "https://x.com/GavinSBaker/status/2133192364982141297",
   "kind": "rejected",
@@ -3519,86 +3600,5 @@
   "old": "$2.00/hr",
   "new": "$2.40-3.20/hr",
   "reason": "Same house as the current reading (SemiAnalysis/Patel) reports actual H100 rental transactions at $2.40-3.20/hr with its one-year contract index up ~21% since March, a fresher and reported-grade reading of the same hourly rent that supersedes the stale $2.00 model tier."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://www.techflowpost.com/en-US/article/35176",
-  "kind": "rejected",
-  "target": "train",
-  "old": null,
-  "new": 68,
-  "reason": "An offhand conference remark relayed second-hand that Claude Code uses tens of MW of Anthropic's 4 GW is an anecdote about one product, not a measured training/inference split, and it does not outrank the audited S-1 recast already behind the current value (nor does 68 sit inside this input's monthly drift window)."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://seekingalpha.com/article/4963520-aaii-sentiment-survey-pessimism-revives (AAII weekly survey, also at https://www.aaii.com/sentimentsurvey)",
-  "kind": "accepted",
-  "target": "gauge:aaii",
-  "old": "37.8% / 41.4%",
-  "new": "34.1% / 48.4%",
-  "reason": "Identical weekly AAII measure one week fresher (week ending 4 Nov: bulls 34.1%, bears 48.4%, spread -14.3pp), so the gauge refreshes as usual."
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "47%",
-  "new": "52%",
-  "reason": "Observed from source (2026-11-07).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+40% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-07).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "R0",
-  "old": 133.8,
-  "new": 149.8,
-  "reason": "Derived: Epoch disclosed sum 134.8 + undisclosed allowance 15.",
-  "source": ""
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "R0_epoch",
-  "old": 118.8,
-  "new": 134.8,
-  "reason": "Rule: sum of latest full-company run-rates in Epoch’s dataset: Anthropic $81B (2026-10-31), OpenAI $50B (2026-09-30), Z.ai (Zhipu) $2B (2026-08-31), DeepSeek $1B (2026-09-24), MiniMax $1B (2026-08-26), xAI $0B (2025-09-30).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.6%",
-  "new": "7.6%",
-  "reason": "Observed from source (2026-11-07).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "28.2",
-  "new": "25.6",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-07",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "332bp",
-  "new": "348bp",
-  "reason": "Observed from source (2026-11-05).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
  }
 ]

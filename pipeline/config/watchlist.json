@@ -312,6 +312,20 @@
    "kind": "html",
    "match": "/institute",
    "added": "2026-12-16"
+  },
+  {
+   "name": "METR Notes (time-horizon and capability updates)",
+   "url": "https://metr.org/notes/",
+   "kind": "html",
+   "match": "/notes/",
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Apollo Daily Spark (Torsten Slok)",
+   "url": "https://www.apollo.com/institutional/the-daily-spark",
+   "kind": "html",
+   "match": "/institutional/the-daily-spark",
+   "added": "2026-12-17"
   }
  ],
  "x_handles": [

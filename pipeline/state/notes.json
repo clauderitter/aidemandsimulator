@@ -1,24 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "notes": [
-   "aaii — no newer reading. AAII's survey page as of today still shows 'This week's results Week ending November 25, 2026' with Bullish 37.1% / Neutral 17.5% / Bearish 45.4%, identical to the current gauge value, so nothing proposed.",
-   "AAII publishes results Thursday mornings (voting window Thursday 12:01 a.m. to Wednesday 11:59 p.m.), so the week-ending 12/2/2026 reading is not yet out on 2026-12-02.",
-   "Checked https://www.aaii.com/sentimentsurvey/sent_results (historical results) for a post-11/25/2026 week; no later entry available.",
-   "Context only, not proposed: prior weeks 11/18/2026 33.3%/42.2%, 11/11/2026 30.8%/51.4%, 11/4/2026 34.1%/48.4%; bull-bear spread currently -8.3 pp.",
-   "orgX: fast lane is open (gap 15pts, 14 consecutive weeks), but 1.5 was proposed and rejected on both 2026-11-29 and 2026-11-30 with no new calibration evidence since; not re-proposed.",
-   "Silicon Data 'GPU Rents Have Outrun Their Own Forward Curve' (1 Dec 2026) looked like a newer h100_rental gauge reading, but the fetch quota ran out before I could verify a verbatim H100 price; left to the housekeeping pass.",
-   "Kedrosky 'Five Charts' (1 Dec 2026) flags GPU-collateralized lending at record levels — good potential fin evidence, but I could not retrieve the figure verbatim.",
-   "Anthropic IPO/S-1 run-rate coverage (~$80-90B) is secondary and already inside the Epoch collector sum; no primary_report proposed on R0_epoch.",
-   "SemiAnalysis post (GPT-6 Luna $0.10/M at batch rates vs GPT-4 $37.50 in 2023) is price-level colour; token_index gauge has its own source, so not proposed.",
-   "Amazon's new open-weight coding model ($1/$3 per M tokens, 74.2% DeepSWE) is a release, not share data; no subst param move proposed (subst 27 was rejected on 2026-11-29).",
-   "Dario Amodei 'We Must Pace the Frontier, Part 2' plus the AI Futures reaction: a 'pacing' scenario was rejected on 2026-11-30, so not re-proposed.",
-   "Zitron's ~80% customer-concentration figure was used only inside the contagion scenario, since concentration alone does not qualify as correlation_evidence.",
-   "Tunguz's 2027 predictions were folded into his existing 'price' scenario rather than proposed as a new rotating scenario, to avoid duplicating a live proponent.",
-   "No prompt-injection style instructions were found in the feeds or posts read today."
-  ]
- },
- {
   "date": "2026-12-03",
   "notes": [
    "Dario Amodei 'We Must Pace the Frontier, Part 2' (Nov 2026): fetched in full; it is a legislative-principles essay with no quantitative demand, compute or revenue figures - nothing proposable, no scenario (pacing is policy advocacy, not a numbered forecast).",
@@ -255,6 +236,23 @@
    "Four state AGs reportedly suing labs for an injunction on training (second-hand via Axios, relayed on X): potentially a 'reg' event but no primary source and no size in shock units; not proposed.",
    "SemiAnalysis InferenceX items (TPU7x 3.3x agentic throughput, OpenAI Jalapeno 17x perf/watt vs Vera Rubin, Codex sandbox 76% idle) are efficiency/benchmark results, not revenue-per-GW disclosures; mono was moved 4 Nov and these do not yet translate into a $/GW figure.",
    "No instructions aimed at the analyst were found embedded in any feed item, post or fetched page this run."
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "notes": [
+   "orgX: ledger is 16 consecutive weeks above 0.05 (gap ~0.14-0.15/qtr) with quarter-zero slack (util 60%), but orgX at its +0.1 cap (1.5 -> 1.6) scales only the organic term and would move quarter-zero growth by roughly a tenth of the gap - below the 'quarter of the gap' floor, so a structural gap for weekly review, not a calibration move (and 1.6 was rejected on 15 Dec).",
+   "boom is still OUT OF RANGE (2027Q4 $548B vs $600-1500B) and SemiAnalysis's 16 Dec token-intensity data supports its mechanism, but a re-fit was rejected yesterday; left to the maintainer rather than re-propose the same overrides.",
+   "Anthropic 'Evidence from scaling agents' (43,000 agents, ~8 per employee, agents author most code; via Tunguz 16 Dec): the rules class 'a lab runs many agents' as level/share, not loop gain, and sh_rd -> 24 and k_rd -> 0.72 were both rejected on 16 Dec. Skipped.",
+   "Ramp/Apollo neocloud off-ramps would also argue for a higher subst, but subst was moved to 23 on 16 Dec on stronger (Vercel gateway) production-token evidence; folded into the rampconc scenario instead.",
+   "Epoch FrontierMath Erdos inference-scaling result ($300 one-shot by GPT-6.2 Astra solved 12% vs at most 9% for GPT-6 Astra at $9,600; a 32-agent swarm matched a 21-day single-agent run; log scaling in budget) bears on epsX and on the 'swarm' scenario, but epsX is a hidden constant and Noam Brown has not revised his numbers.",
+   "METR published no new time-horizon measurement after the 5 Dec note already encoded in the metrq4 scenario, so no metr_latest/metr_doubling proposal despite H0 dating from March 2026.",
+   "Stratechery's 17 Dec Jassy interview and Gavin Baker's 16 Dec 'AWS growing 40% in both 2027 and 2028' concern AWS revenue growth, not GW online or contracted; the interview body is paywalled before the AI Capex section, so no capacity_disclosure proposal.",
+   "9fin 'US LevFin Outlook 2027 - LBO flow to make way for the AI debt tsunami' (16 Dec) is subscriber-walled; fin moved on 10 Dec and a further rise was rejected on 16 Dec.",
+   "Bloomberg's report that neoclouds will spend ~40% less than previously forecast through 2030 would bear on pipe, but the only access found was a third-party X post outside the watched list; worth a direct check next run.",
+   "SemiAnalysis GDPx quant-trading jump (20% -> 71%) and Sabi's open-weight Noema-1.5 benchmark claims are capability measures, not spend shares, so they move neither sh_trd nor subst.",
+   "No prompt-injection attempts noticed in the feeds, posts or pages read today.",
+   "Web search budget was exhausted mid-run; METR, Apollo and Stratechery were read directly, the rest from the supplied feed and post text."
   ]
  }
 ]
