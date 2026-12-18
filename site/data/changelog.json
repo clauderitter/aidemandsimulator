@@ -1,5 +1,113 @@
 [
  {
+  "date": "2026-12-18",
+  "source": "https://www.silicondata.com/blog/anthropic-s1-openai-compute-commitments",
+  "kind": "accepted",
+  "target": "watchlist",
+  "old": null,
+  "new": "https://www.silicondata.com/blog",
+  "reason": "Silicon Data is already cited inside the price scenario and publishes GPU rental, token-price and lab run-rate series on a useful cadence, so adding its blog as a watched feed is low-risk and relevant."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "https://fourweekmba.com/ai-anthropics-run-rate-hit-81b-october-added-2-2x-2025-sales/",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.6,
+  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://fourweekmba.com/ai-anthropics-run-rate-hit-81b-october-added-."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "https://www.silicondata.com/blog/anthropic-s1-openai-compute-commitments",
+  "kind": "rejected",
+  "target": "R0_epoch",
+  "old": null,
+  "new": 144.8,
+  "reason": "The proposed 144.8 is not Epoch's disclosed sum but a hand-built figure that mixes a 31 Oct Anthropic run-rate with a November OpenAI one and assumes an unquoted $13.8B residual for the rest of Epoch's set."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "accepted",
+  "target": "gauge:token_index",
+  "old": "$0.42/M tok",
+  "new": "$0.43/M tok",
+  "reason": "Same Ramp blended OpenAI+Anthropic price per million tokens as the current tile, refreshed to the week ending 11 Dec 2026 ($0.43, roughly flat month over month)."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+  "kind": "rejected",
+  "target": "gauge:fms_crowded",
+  "old": null,
+  "new": 24,
+  "reason": "Gate: quote not found in source (match 17%)."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+  "kind": "rejected",
+  "target": "gauge:fms_tailrisk",
+  "old": null,
+  "new": 35,
+  "reason": "Gate: quote not found in source (match 0%)."
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-18).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-18).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "23.8",
+  "new": "20.4",
+  "reason": "Observed from source (2026-12-17).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "391bp",
+  "new": "389bp",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.84%",
+  "new": "4.90%",
+  "reason": "Observed from source (2026-12-16).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-17",
   "source": "https://www.apollo.com/institutional/insights-news/insights/outlook/2027/year-in-13-sparks",
   "kind": "accepted",
@@ -3492,113 +3600,5 @@
   "new": "7.8%",
   "reason": "Observed from source (2026-11-09).",
   "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-09",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "348bp",
-  "new": "342bp",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-08",
-  "source": "https://epoch.ai/latest",
-  "kind": "accepted",
-  "target": "watchlist",
-  "old": null,
-  "new": "https://epoch.ai/latest",
-  "reason": "Adds a live primary feed for compute-capacity data to replace the dead Epoch substack, with a dated Nov 2026 insight confirming the page carries the series the model uses."
- },
- {
-  "date": "2026-11-08",
-  "source": "https://enoumen.substack.com/p/voters-wall-street-and-cfos-send",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 12,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://enoumen.substack.com/p/voters-wall-street-and-cfos-send."
- },
- {
-  "date": "2026-11-08",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "52%",
-  "new": "52%",
-  "reason": "Observed from source (2026-11-08).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-08",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-08).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-08",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.6%",
-  "new": "8.2%",
-  "reason": "Observed from source (2026-11-08).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-07",
-  "source": "https://tomtunguz.com/a-90-dollar-key-into-your-companys-secrets/",
-  "kind": "rejected",
-  "target": "scenario:secloop",
-  "old": null,
-  "new": null,
-  "reason": "The quoted evidence shows the cost of an autonomous intrusion falling 99% in five months — a point about price commoditisation already carried by the active 'price' scenario — and says nothing about revenue returned per dollar of token spend and re-spent on tokens, so it cannot justify setting the loop gain k_oth or the procyclicality betaX from a single blog post."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://www.techflowpost.com/en-US/article/35176",
-  "kind": "accepted",
-  "target": "scenario:physics",
-  "old": "updated",
-  "new": "updated",
-  "reason": "Patel's own 3 Nov 2026 Runtime figures supersede his earlier August numbers and show the two big labs doubling (~4 GW end-2025 to ~10 GW now to >20 GW end-2027) rather than tripling, so the slower build cap, revised pipeline and training-heavy fleet override follow directly from the quoted source."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://x.com/ttunguz/status/2118750257425109297",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 12,
-  "reason": "A single post citing post-earnings falls in two stocks is not a measured market-wide 12% valuation drawdown, and the same post stresses that consumption kept setting records."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://x.com/SemiAnalysis_/status/2118863370677895453",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 10,
-  "reason": "The quoted ~21% rise is cumulative since March 2026, not a 10% repricing realised in 2026Q4, so the event's size and timing are the proposer's arithmetic rather than the source's claim."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://x.com/SemiAnalysis_/status/2118863370677895453",
-  "kind": "rejected",
-  "target": "fin",
-  "old": null,
-  "new": 1.35,
-  "reason": "'At most 2-3 GW of 2027 capacity at risk' describes a pipeline already locked in by lead times rather than how the build flexes with credit, so a single X-post estimate does not undo the reported issuance and leverage evidence behind the current value."
- },
- {
-  "date": "2026-11-07",
-  "source": "https://www.techflowpost.com/en-US/article/35176",
-  "kind": "accepted",
-  "target": "gauge:h100_rental",
-  "old": "$2.00/hr",
-  "new": "$2.40-3.20/hr",
-  "reason": "Same house as the current reading (SemiAnalysis/Patel) reports actual H100 rental transactions at $2.40-3.20/hr with its one-year contract index up ~21% since March, a fresher and reported-grade reading of the same hourly rent that supersedes the stale $2.00 model tier."
  }
 ]

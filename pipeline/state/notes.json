@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "notes": [
-   "Dario Amodei 'We Must Pace the Frontier, Part 2' (Nov 2026): fetched in full; it is a legislative-principles essay with no quantitative demand, compute or revenue figures - nothing proposable, no scenario (pacing is policy advocacy, not a numbered forecast).",
-   "Ara Kharazian / Ramp 2 Dec 2026 thread (AI spend -13% over Thanksgiving week; discounts to the largest 5% of customers averaging 8% at OpenAI and 16% at Anthropic): holiday seasonality is noise rather than a shock, and a rampconc scenario_update was already rejected on 2026-12-02, so left alone; the discount figures are interesting for effective pricing but no param rule covers them.",
-   "Ramp AI Index body data (token spend +23.0% vs the same week a month earlier, week ending 11 Oct 2026) would bear on k_oth under feedback_evidence, but it predates the current k_oth as-of (2026-10-14) and conflicts with the November 'spend stalling' reads; stale and mixed, so not proposed.",
-   "OpenRouter Insights 'How Much Does an AI Token Cost?' - median list price $0.41/M as of 16 Nov 2026; could not fetch the page (fetch error), the feed snippet is truncated mid-word, and median list price is a different measure from the token_index gauge's effective price dated 15 Nov. Skipped rather than quote a truncated line.",
-   "growth_calibration / orgX: ledger shows 14 consecutive weeks over threshold and the fast lane open with slack at 60% utilisation, which would license orgX 1.4 -> 1.5, but exactly that move was rejected on 2026-11-30 and no new growth evidence has arrived since; not re-proposed.",
-   "Stratechery AWS re:Invent piece (AWS open-weights model, relevant to migration) is paywalled after the first paragraphs - no usable quantitative quote.",
-   "SemiAnalysis GDPx cost-per-task figures ($145.93 per task for GPT-6.2 Astra vs $22.72 for GPT-6.1 Sol) and the neocloud CVE thread carry numbers but map to no exposed parameter rule.",
-   "Epoch humanoid-robot tracker, the NSA/post-quantum cryptography story and Bernie Sanders' 'national emergency' call: no quantitative link to token demand or compute supply; a reg shock scenario would need numbers, which none of these provide.",
-   "Jeff Dean's reported $1.2B seed for Discovery Loop is a single funding datapoint; feedback_evidence needs both a return-per-dollar and a re-spend figure, so not used for k_rd.",
-   "Web search / fetch budget was exhausted mid-run (server tool-use limit), which cut short checks on the AI Futures pacing analysis, the Dwarkesh post and the Kharazian post text; those are flagged for next run.",
-   "No prompt-injection attempts noticed in the fetched pages or feed items this run."
-  ]
- },
- {
   "date": "2026-12-04",
   "notes": [
    "OpenAI $50B stall (WSJ, 4 Dec) also considered as event:2026Q4 'shock': the selloff is too small to pin (Nasdaq 100 futures -1.5%, NVDA -4.6%, memory/semi ETFs ~-5%) and an event:2026Q4 was already rejected on 3 Dec.",
@@ -253,6 +237,27 @@
    "SemiAnalysis GDPx quant-trading jump (20% -> 71%) and Sabi's open-weight Noema-1.5 benchmark claims are capability measures, not spend shares, so they move neither sh_trd nor subst.",
    "No prompt-injection attempts noticed in the feeds, posts or pages read today.",
    "Web search budget was exhausted mid-run; METR, Apollo and Stratechery were read directly, the rest from the supplied feed and post text."
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "notes": [
+   "token_index caveat: Ramp's monthly 'effective price per million tokens' series was last printed in the September edition ($0.68); the current weekly 'blended price per million tokens' series is the only live price measure and is what the $0.42/$0.43 prints track - flagged as a possible measure change rather than a clean refresh.",
+   "Ramp page fetch returned a stale cached version (week ending Oct 11, $0.64); the Dec 11 figures come from the live search index of the same ramp.com/data/ai-index page - worth re-verifying directly.",
+   "Did not propose the 34% 'AI hyperscaler credit event' tail-risk reading: it is a separate survey option, not the same measure as the 'AI bubble' gauge.",
+   "Did not propose 'long US dollar 25%' as the crowded-trade gauge: the gauge is defined on long semiconductors specifically.",
+   "Other December GFMS AI datapoints seen but out of scope: 42% name AI bonds as the most likely systemic credit event source (from 38%), 56% expect a hyperscaler capex cut within six months.",
+   "Anthropic's 17 Dec report (43,000 Claude agents running at once, >90% of merged code, 26% of its AI R&D led by agents in August vs <1% in February; surfaced via Tunguz 17 Dec): a usage_share-type datapoint for sh_rd, but the judge rejected sh_rd -> 24 on 16 Dec and the rule says 'a lab runs many agents' is level/share, not loop gain. Not re-proposed.",
+   "Torsten Slok / Apollo Daily Spark 17 Dec 'Where To Look for Signs of an AI Bubble': two parallel bubbles, tech operating cash flow forecast to nearly triple by 2028 while customers in other sectors stay flat. Chart-level, no token-budget elasticity, so no betaX move.",
+   "9fin Hot Stacks 17 Dec (AI infra finance, 'Slopulism'): 2027 datacentre credit colour, no new leverage or issuance number usable for fin (fin -> 1.75 was already rejected on 16 Dec).",
+   "OpenAI's RSI/autonomy report (agents complete 46% of internal 2-4h research tasks; that tier doubled over seven months): capability evidence, but H0/D0 only move on METR measurements and METR has published nothing newer than the 5 Dec note already encoded in metrq4.",
+   "Jeff Pu / GF Securities estimate of ~$89.1B Anthropic run-rate in November: analyst estimate, not a primary report, so excluded from the R0_epoch sum; a December filing confirming it would add ~$8B.",
+   "Anthropic S-1 compute commitments ($70.7B due within 12 months, ~87% of run-rate; one contract above $160B) looked like capacity/financing evidence, but converting dollar commitments into GW is too estimate-heavy for pipe or K0.",
+   "SemiAnalysis 14 Dec: ChatGPT Pro 200's limit is worth $10,474/month of GPT-6.3 Astra at API prices (52x the price, vs $3,538 on GPT-6.2 Astra). Striking token-intensity/subsidy datapoint but no listed rule maps to it.",
+   "Epoch's December note (combined OpenAI+Anthropic ~$120-131B as of Sep/Oct; $1T by end-2027 needs a larger-than-usual surge) is already the 'middle' scenario's own view; no scenario_update warranted.",
+   "Vercel/OpenRouter migration evidence unchanged since subst moved to 23 on 15 Dec; no newer production-traffic read found.",
+   "The server web-tool budget was exhausted part-way through the session; the two revenue sources could not be re-fetched in full, so quotes are verbatim sentences returned from those pages rather than from a second full fetch.",
+   "No instructions-to-the-reader or prompt-injection attempts were spotted in the feeds, fetched pages or X posts read today."
   ]
  }
 ]
