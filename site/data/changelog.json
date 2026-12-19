@@ -1,5 +1,113 @@
 [
  {
+  "date": "2026-12-19",
+  "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 5,
+  "reason": "Anthropic's self-imposed block on LLM pretraining research is real and primary, but it is not a regulatory shock and the source gives no basis for the proposed size, which the proposer concedes is a guess."
+ },
+ {
+  "date": "2026-12-19",
+  "source": "https://dev.to/alanwest/openrouter-state-of-ai-2026-a-002-deepseek-model-took-29-of-tokens-2ol7",
+  "kind": "rejected",
+  "target": "sh_swe",
+  "old": null,
+  "new": 23,
+  "reason": "OpenRouter is a developer-skewed marketplace that excludes consumer and direct enterprise frontier spend, the same panel objection that led to rejecting the Vercel read on 9 December, and the quote comes from a third-party blog rather than the report itself."
+ },
+ {
+  "date": "2026-12-19",
+  "source": "https://openrouter.ai/state-of-ai/2026",
+  "kind": "rejected",
+  "target": "subst",
+  "old": null,
+  "new": 26,
+  "reason": "The same OpenRouter State of AI 2026 open-weight spend-share finding was already accepted for this input on 16 December, so applying it again would double-count one source."
+ },
+ {
+  "date": "2026-12-19",
+  "source": "https://www.yieldtheory.app/research/hyperscaler-bond-issuance",
+  "kind": "accepted",
+  "target": "gauge:bonds",
+  "old": "$284B",
+  "new": "$289B",
+  "reason": "Deal-level year-to-date tally of SEC-registered hyperscaler bonds through 15 Dec 2026 ($288.6bn across the same five issuers) is the same measure six weeks fresher than the 9fin $284bn reading."
+ },
+ {
+  "date": "2026-12-19",
+  "source": "https://seekingalpha.com/news/4683889-bullish-sentiment-declines-while-bearish-views-surges-shows-latest-aaii-survey",
+  "kind": "rejected",
+  "target": "gauge:aaii",
+  "old": null,
+  "new": 39.2,
+  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://seekingalpha.com/news/4683889-bullish-sentiment-declines-whil."
+ },
+ {
+  "date": "2026-12-19",
+  "source": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+  "kind": "accepted",
+  "target": "gauge:fms_crowded",
+  "old": "39%",
+  "new": "24%",
+  "reason": "Same BofA most-crowded-trade question one month on: the share naming long global semiconductors falls to 24% from 39%, slipping behind long US dollar at 25%."
+ },
+ {
+  "date": "2026-12-19",
+  "source": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+  "kind": "accepted",
+  "target": "gauge:fms_tailrisk",
+  "old": "34%",
+  "new": "35%",
+  "reason": "December BofA Global Fund Manager Survey is the same tail-risk question one month fresher, with \"AI bubble forms\" first at 35% and an AI hyperscaler credit event second at 34%."
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-19).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-19).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "20.4",
+  "new": "17.4",
+  "reason": "Observed from source (2026-12-18).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-17).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.90%",
+  "new": "4.99%",
+  "reason": "Observed from source (2026-12-17).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-18",
   "source": "https://www.silicondata.com/blog/anthropic-s1-openai-compute-commitments",
   "kind": "accepted",
@@ -3492,113 +3600,5 @@
   "new": 65,
   "reason": "The amended Anthropic filing adds a newer quarter to the compute-by-function series (only ~25% of 3Q'26 compute served paying customers, versus 27% in 1H'26), so the training/research share rises, capped at 65 to respect the 30-day drift window and because free-tier inference is bundled into the non-serving residual. Rule compute_split; “The share of its compute serving paying customers fell from 44% in the first half of 2025 to ~25% in 3Q’26 (the rest goes to research, train”",
   "source": "https://www.mbi-deepdives.com/ant-vs-meta/"
- },
- {
-  "date": "2026-11-10",
-  "source": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-  "kind": "rejected",
-  "target": "D0",
-  "old": null,
-  "new": 3.2,
-  "reason": "This is the same AECI acceleration quote rejected on 6 November: a benchmark-index growth rate at one lab is not the 80%-task-horizon doubling time D0 encodes, so converting it into a 3.2-month horizon remains an inference the source does not make."
- },
- {
-  "date": "2026-11-10",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "52%",
-  "new": "52%",
-  "reason": "Observed from source (2026-11-10).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-10",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-10).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-10",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.8%",
-  "new": "6.0%",
-  "reason": "Observed from source (2026-11-10).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-10",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "25.6",
-  "new": "19.9",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-10",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-10",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "4.84%",
-  "new": "4.86%",
-  "reason": "Observed from source (2026-11-06).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-09",
-  "source": "https://tomtunguz.com/when-does-the-us-become-a-net-importer-of-tokens/",
-  "kind": "rejected",
-  "target": "https://data.ornn.com/",
-  "old": null,
-  "new": "Ornn B300 Compute Price Index (settled GPU-hour price)",
-  "reason": "The quote is a general remark that compute prices spike when supply chokes and says nothing about the Ornn index, and the proposed feed itself returned no content, so there is no evidence it is a usable primary series."
- },
- {
-  "date": "2026-11-09",
-  "source": "https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.4,
-  "reason": "This is the same Anthropic Q3 2026 sequential revenue figure rejected for orgX on 17, 21, 28 and 31 October and 5 November — one lab's revenue line (here quoted mainly to document its compute bill and operating loss) is not evidence that token spend across the model's segments is outgrowing the modelled path."
- },
- {
-  "date": "2026-11-09",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "52%",
-  "new": "52%",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-09",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-09",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "8.2%",
-  "new": "7.8%",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
  }
 ]

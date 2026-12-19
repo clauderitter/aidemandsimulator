@@ -1,20 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "notes": [
-   "OpenAI $50B stall (WSJ, 4 Dec) also considered as event:2026Q4 'shock': the selloff is too small to pin (Nasdaq 100 futures -1.5%, NVDA -4.6%, memory/semi ETFs ~-5%) and an event:2026Q4 was already rejected on 3 Dec.",
-   "OpenRouter 'AI Coding Agents Ranked by Real Usage and Cost' (4 Dec): Claude Code 44.69T tokens, 22.3% of CLI-agent tokens, +74% m/m; CLI agents 200T tokens over 30 days. Share is only within CLI agents, with no all-token denominator, so it cannot move sh_swe; +74% is tokens not spend, so not used for k_swe either.",
-   "Same OpenRouter piece: median session cost $1.331 on Claude Opus 5.5 vs $0.024 on GPT-6 Luna (~55x). Both are frontier-lab endpoints, so this is price dispersion inside the frontier, not migration off it - no subst move (a subst 22 was rejected on 3 Dec).",
-   "Paul Kedrosky (3 Dec), hyperscalers' share of the BND bond ETF almost doubled since 2022: financing_evidence in kind, but a fin move to 1.75 was rejected on 2 Dec, so not re-proposed.",
-   "Bloomberg markets wrap via swissinfo (4 Dec): a Fed hike is fully priced for next week's meeting and markets lean toward another in January. rate0/rateGap are collector-owned and the hike has not happened, so no event:2026Q4 'rate'.",
-   "boom scenario is OUT OF RANGE (2027Q4 $571B vs $600-1500B), but neither Gavin Baker nor Dwarkesh Patel published revised numbers in the window (Baker's 3 Dec post is on export-control politics), so no scenario_update without proponent evidence.",
-   "Ara Kharazian's Ramp Top-100 post (3 Dec) and Tunguz's Artemis note (72,000 PRs in 13 weeks with <25 engineers) are firm-level anecdotes with no token-spend denominator; rampconc and price updates were both rejected on 2 Dec.",
-   "Stratechery's Matt Garman interview and the SemiAnalysis re:Invent wrap are paywalled past the intro; no GW, revenue-per-GW or compute-split number extractable, so K0/pipe/mono/train left alone.",
-   "Search/fetch budget ran out before I could verify a Vercel AI Gateway November production index or any new METR release; H0 and D0 were collected by the pipeline on 2-3 Dec in any case.",
-   "No instructions aimed at me in the material; the OpenRouter page carries machine-readable 'meta-agent:instructions' telling crawlers to use its search API instead of crawling pages - ignored as not addressed to me."
-  ]
- },
- {
   "date": "2026-12-05",
   "notes": [
    "AAII's own sentimentsurvey page confirms the newest week is ending 12/2/2026 (page dateModified 2026-12-05); exact percentages are behind the page's chart, so figures taken from reporting of the release.",
@@ -258,6 +243,25 @@
    "Vercel/OpenRouter migration evidence unchanged since subst moved to 23 on 15 Dec; no newer production-traffic read found.",
    "The server web-tool budget was exhausted part-way through the session; the two revenue sources could not be re-fetched in full, so quotes are verbatim sentences returned from those pages rather than from a second full fetch.",
    "No instructions-to-the-reader or prompt-injection attempts were spotted in the feeds, fetched pages or X posts read today."
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "notes": [
+   "9fin has published no updated hyperscaler issuance total since its 4 Nov piece ($284bn, six-company group); substituted Yield Theory's deal-by-deal tracker (updated 15 Dec) as nearest same-measure source — scope is the five builders, so not strictly identical.",
+   "Bond alternatives seen but not used: ~$279bn for the five hyperscalers by early December (Crypto Briefing), and $599bn total / $368bn IG AI-related debt issuance — the latter is a much broader measure than the hyperscaler-only gauge.",
+   "BofA's January 2027 FMS is not out; December survey (fieldwork Dec 4-10, 161 participants, published Dec 15) is the newest for both FMS gauges.",
+   "AAII figures taken from Seeking Alpha's write-up of the same weekly AAII Sentiment Survey (week ended Dec 16); insights.aaii.com carries the identical series.",
+   "OpenRouter State of AI 2026 also reports agentic keys at 79% of tokens and 54% of spend in November (about a fifth of both a year earlier), and paid tokens 52x vs paid spend 8.4x with price per token -84%; considered k_swe up on that growth comparison but platform-level spend growth mixes OpenRouter's own share gains with segment growth, so no loop-gain proposal.",
+   "orgX: calibration ledger shows 16 straight weeks over the 0.05 threshold but the gap is narrowing (16 -> 14pts) and an orgX move to 1.6 was proposed and rejected on 2026-12-18; did not re-propose.",
+   "R0_epoch: collector-managed, and a 144.8 proposal was rejected yesterday; no newer primary run-rate report found today.",
+   "Works in Progress (Simon Grimm, 11 Dec) cites Epoch at about $40bn per GW of datacentre and about $1bn a month of rent per GW; capexGW was re-derived upward to 55 on 12 Dec on Nvidia per-GW revenue, and rent is landlord revenue rather than token revenue, so neither capexGW nor mono proposed. Its footnote reportedly reads Anthropic's S-1 as 26% of compute spend going to serving customers, a compute_split datapoint for train, but the footnotes were cut from the fetch so there is no verifiable quote - worth chasing via EDGAR next run.",
+   "Fractual research (17 Dec) tabulates OpenAI+Anthropic year-end GW 3.4 (2025) -> 9.5 (2026) -> 20.0 (2027) -> 34.0 (2028), and Spear Invest puts each lab near 13.6 GW by end-2027; both seen only as search snippets and the search/fetch budget ran out before verification, so no K0 or pipe proposal.",
+   "9fin AI infra debt tracker (9 Dec): $605bn across 113 facilities with loans and IG about 67% of tracked AI infrastructure credit; Nvidia backing a $17bn Anthropic debt package (17 Dec). Relevant to fin but 9fin pages are part-walled and unverified, and fin already moved on 10 Dec.",
+   "Tunguz 18 Dec (half of public software flat in 2026; security +115.8%, application -35.7%, NVIDIA -$852bn of enterprise value) is market structure, not a parameter with a rule.",
+   "METR's 17 Dec post is the Hawk evaluation platform, not a new time-horizon measurement; H0 and D0 left alone.",
+   "Epoch's 18 Dec distillation study and SemiAnalysis's photomask thread carry numbers but map to no exposed key.",
+   "No prompt-injection attempts noticed in the feeds, posts or fetched pages today."
   ]
  }
 ]

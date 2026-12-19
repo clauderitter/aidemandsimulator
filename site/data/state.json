@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T13:31:03.731Z",
+ "generated_at": "2026-12-19T12:42:10.397Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -854,7 +854,7 @@
     "checks": [
      "OUT: 2027Q4 $548B vs $600–1500B"
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    }
   },
   {
@@ -901,7 +901,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    }
   },
   {
@@ -1223,7 +1223,7 @@
      "ok: 2027Q4 $264B vs $225–340B",
      "ok: 2028Q4 $471B vs $395–675B"
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    }
   },
   {
@@ -1550,33 +1550,31 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "auto": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "id": "fms_tailrisk",
    "label": "“AI bubble” as top tail risk, BofA fund managers",
-   "value": "34%",
-   "sub": "BofA Nov-2026 Global FMS: \"AI bubble\" named biggest tail risk by 34%, up from 23% in October; AI hyperscaler credit event second at 31%, so AI risks total 65%.",
-   "src": "https://www.tradingview.com/news/seekingalpha:060a0d77f094b:0-ai-bubble-emerges-as-top-market-tail-risk-in-bofa-survey/",
-   "as_of": "2026-11-18",
+   "value": "35%",
+   "sub": "December BofA FMS: \"AI bubble\" still the #1 tail risk at 35% vs 34% in November; a related \"AI hyperscaler credit event\" adds 34%, so AI risks are ~69% of answers.",
+   "src": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "as_of": "2026-12-15",
    "auto": false,
-   "updated": "2026-11-20",
-   "cadence_days": 30,
-   "next_check": "2026-12-19"
+   "updated": "2026-12-19",
+   "cadence_days": 30
   },
   {
    "id": "fms_crowded",
    "label": "Most crowded trade: long semiconductors",
-   "value": "39%",
-   "sub": "BofA November FMS: 39% name long global semis the most crowded trade, down from 45% in Oct and July's record 82%; still far ahead of short China (14%).",
-   "src": "https://www.tradingview.com/news/seekingalpha:4cb1dbfe0094b:0-long-semiconductors-remains-the-most-crowded-trade-bofa-says/",
-   "as_of": "2026-11-18",
+   "value": "24%",
+   "sub": "Share naming long global semis the most crowded trade fell to 24% from 39%; it lost the top spot to long US dollar (25%) after six months on top, and is far off July's record 82%.",
+   "src": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "as_of": "2026-12-15",
    "auto": false,
-   "updated": "2026-11-21",
-   "cadence_days": 30,
-   "next_check": "2026-12-19"
+   "updated": "2026-12-19",
+   "cadence_days": 30
   },
   {
    "id": "polymarket",
@@ -1598,17 +1596,17 @@
    "auto": false,
    "updated": "2026-12-12",
    "cadence_days": 7,
-   "next_check": "2026-12-19"
+   "next_check": "2026-12-20"
   },
   {
    "id": "vix",
    "label": "VIX",
-   "value": "20.4",
-   "sub": "17 Dec 2026 close (CBOE)",
+   "value": "17.4",
+   "sub": "18 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "auto": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "id": "fed_fsr",
@@ -1679,23 +1677,23 @@
   {
    "id": "bonds",
    "label": "Hyperscaler bond issuance, 2026 to date",
-   "value": "$284B",
-   "sub": "Newer reading of the same gauge (hyperscaler bond issuance, 2026 to date): $225B as of 31 Jul 2026 → ~$284bn as of 4 Nov 2026, from a credit-market primary source (9fin, covering Alphabet, Amazon, Met",
-   "src": "https://www.9fin.com/insights/big-tech-borrows-ai-spending-capex-cash-flow-q3-earnings",
-   "as_of": "2026-11-04",
+   "value": "$289B",
+   "sub": "Deal-level tally of SEC-registered hyperscaler bonds YTD: $288.6B in 19 deals for Amazon/Alphabet/Meta/Microsoft/Oracle vs $108.4B in 2025; different compiler from 9fin's $284B, and issuance has nearl",
+   "src": "https://www.yieldtheory.app/research/hyperscaler-bond-issuance",
+   "as_of": "2026-12-15",
    "auto": false,
-   "updated": "2026-11-06",
+   "updated": "2026-12-19",
    "cadence_days": 45
   },
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.90%",
-   "sub": "16 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "value": "4.99%",
+   "sub": "17 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "auto": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "id": "hy_oas",
@@ -1722,11 +1720,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "16 Dec 2026 (FRED DFF)",
+   "sub": "17 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "auto": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "id": "growth_check",
@@ -1734,9 +1732,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "auto": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   }
  ],
  "frozen": [],
