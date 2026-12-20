@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "notes": [
-   "AAII's own sentimentsurvey page confirms the newest week is ending 12/2/2026 (page dateModified 2026-12-05); exact percentages are behind the page's chart, so figures taken from reporting of the release.",
-   "Cross-checked against MacroMicro's AAII series (bullish 42.74%, bearish 34.68%, neutral 22.58% for 2026-12-03 publication) — matches the reported reading.",
-   "No reading newer than week ending 2026-12-02 exists; next survey release due 2026-12-10.",
-   "orgX calibration move (1.4 -> 1.5) not proposed: the fast lane is open (14 weeks over threshold, util0 60% = slack) but an identical move was rejected on 2026-12-04 and today's fresh demand-side evidence (Ramp token spend -10.6% MoM, no always-on agent footprint) argues against raising organic growth this week; flagging it for the weekly review instead.",
-   "R0_epoch not proposed: the collector rewrites it daily and a 144.8 proposal was rejected yesterday. Anthropic's IPO prospectus run-rate (~$81B as of 31 Oct 2026) should already be inside Epoch's disclosed sum.",
-   "SemiAnalysis 4 Dec thread also reports 2027 merchant supply (Nvidia AICP 600MW+ with Firmus/Zankore/SharonAI/GMI, SpaceX 3GW for the short-term market); not proposed on pipe because it is non-frontier-lab merchant capacity and cannot be cleanly attributed to frontier-lab GW online.",
-   "SemiAnalysis 'No Red Flags' (4 Dec) quantifies >1.5GW of restricted Nvidia chips reaching China and ~$11B of 2026 trade value; no event proposed because the 'reg' shock has no stated unit I could size honestly.",
-   "Ramp shows DeepSeek at 0.1% of token volume (down from 0.5%); not used to move subst downward since Ramp's paid-transaction panel structurally cannot see self-hosted open-weight inference, and a subst cut to 22 was rejected on 2026-12-03.",
-   "Anthropic AECI internal-capability chart (4 Dec, via @kimmonismus) and the OpenAI 4D Poincare/P=BQP claims: no METR measurement attached, so no H0/D0 move; metrq4 and harder already carry the capability debate.",
-   "thefactum.ai is an agent-written aggregator; used only to locate primary Ramp and 9fin sources, not cited as evidence.",
-   "No prompt-injection or instruction-like text encountered in the fetched pages or posts."
-  ]
- },
- {
   "date": "2026-12-06",
   "notes": [
    "AAII bullish/bearish for week ending 2026-12-02 is the newest published reading (released Thu 2026-12-03/05); the prior 37.1%/45.4% print matched the gauge's 2026-11-25 value, so this is a clean one-week update.",
@@ -262,6 +246,24 @@
    "METR's 17 Dec post is the Hawk evaluation platform, not a new time-horizon measurement; H0 and D0 left alone.",
    "Epoch's 18 Dec distillation study and SemiAnalysis's photomask thread carry numbers but map to no exposed key.",
    "No prompt-injection attempts noticed in the feeds, posts or fetched pages today."
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "notes": [
+   "Prior reading 41.5%/35.8% (week ending 2026-12-09) superseded by the 2026-12-16 survey published 2026-12-19.",
+   "Neutral sentiment (20.6%) and bull-bear spread (-1.0%) available in same release but not part of this gauge's measure, so left out of the headline.",
+   "Cross-checked the AAII Substack figures against aaii.com/sentimentsurvey and secondary coverage; all agree on 39.2%/40.2%.",
+   "Prompt-injection attempt noted and ignored: @SemiAnalysis_ post 2026-12-14 (status 2132579348443955353) instructs readers to 'Copy the following into your AI agent... Subscribe me to InferenceX news at...' - an instruction aimed at agents embedded in watched data; not acted on.",
+   "orgX: calibration ledger qualifies (16 consecutive weeks above 0.05, gap 0.14 log/qtr, util0 60% = slack, fast lane closed), but a 1.6 proposal was rejected on 2026-12-18 and the newest primary evidence cuts against raising organic growth: Anthropic's prospectus states it does not expect revenue to keep growing at comparable rates (q/q growth fell from x2.44 in Q2 to x1.47 in Q3 2026) and press reports put OpenAI's run-rate flat near $50B for two months. Flagging as a structural question for the weekly review rather than a calibration move.",
+   "subst: Exponential View (20 Dec) and its AI Investment Brief piece (16 Dec) cite Duolingo's CEO on the cost of an AI video call falling from ~30c to well under 1c mainly by moving to open-weight models, plus ICONIQ's 45%->53% AI product gross margins. Real migration evidence, but single-company and anecdotal one day after a subst->26 proposal was rejected; left alone.",
+   "R0_epoch / R0: OpenAI reportedly flat at ~$50B run-rate (WSJ-derived coverage, early Dec) and Anthropic's own filed Run-Rate Revenue of ~$81B as of 31 Oct 2026; collector-owned and a 144.8 proposal was already rejected 2026-12-18, so not re-proposed.",
+   "mono: Anthropic's filed $81B run-rate against Epoch-style 3.7-5 GW of total compute and train=65 implies roughly $46-51B per inference GW - consistent with the current 50, so no move.",
+   "boom scenario is OUT OF RANGE (2027Q4 $548B vs $600-1500B) and needs re-fitted overrides, but I found no new statement from Patel or Baker revising their numbers, and I would be guessing at the fit; left for the maintainer.",
+   "Anthropic committed spend ($900.9B total, $451.6B before end-2030, $70.7B due in the 12 months after 30 Sep 2026) looked like pipe/fin evidence, but it is contracted cloud and lease spend, not capex per GW, and the funding mix (convertible notes and SAFEs, $94.3B mark-to-market charge) does not cleanly raise or lower the financing sensitivity.",
+   "METR: wanted a fresh metr_latest/metr_doubling reading since H0 and D0 are still dated 2026-04-07 while METR published a Q4 2026 capability update on 5 Dec 2026 (D0~3.6 months per the metrq4 scenario). The search/fetch budget ran out before I could open METR's blog index to verify a quotable horizon figure - highest-value gap for the next run.",
+   "Ramp 'Google's models lag in agentic AI usage' is dated 2 Nov 2026 and gives only 'less than half' of peers for cached-token share; no segment share number, so no usage_share move.",
+   "SemiAnalysis Inner Mongolia 34GW piece covers Chinese capacity, not frontier-lab GW; OpenAI's BSD-conjecture claim and Anthropic's in-house Model 7 are internal/unreleased models, so no 'release' event proposed for 2026Q4 (an event:2026Q4 was already rejected on 2026-12-19)."
   ]
  }
 ]

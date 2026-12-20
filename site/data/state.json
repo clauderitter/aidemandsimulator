@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T12:42:10.397Z",
+ "generated_at": "2026-12-20T12:46:40.551Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -854,7 +854,7 @@
     "checks": [
      "OUT: 2027Q4 $548B vs $600–1500B"
     ],
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    }
   },
   {
@@ -901,7 +901,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    }
   },
   {
@@ -1223,7 +1223,7 @@
      "ok: 2027Q4 $264B vs $225–340B",
      "ok: 2028Q4 $471B vs $395–675B"
     ],
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    }
   },
   {
@@ -1550,9 +1550,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-19",
+   "as_of": "2026-12-20",
    "auto": true,
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   },
   {
    "id": "fms_tailrisk",
@@ -1589,14 +1589,13 @@
   {
    "id": "aaii",
    "label": "AAII retail investors: bullish / bearish",
-   "value": "41.5% / 35.8%",
-   "sub": "AAII weekly survey, week ended Dec 9: bullish down 1.2pts to 41.5% (still above the 37.5% historical average), bearish up 1.1pts to 35.8%; neutral unchanged at 22.6%.",
-   "src": "https://insights.aaii.com/p/aaii-sentiment-survey-optimism-lags",
-   "as_of": "2026-12-09",
+   "value": "39.2% / 40.2%",
+   "sub": "AAII weekly survey, week ending Dec 16: bulls down 2.3pt to 39.2%, bears up to 40.2% (vs averages 37.5%/31.5%); bull-bear spread flips negative to -1.0%.",
+   "src": "https://insights.aaii.com/p/aaii-sentiment-survey-pessimism-bounces",
+   "as_of": "2026-12-16",
    "auto": false,
-   "updated": "2026-12-12",
-   "cadence_days": 7,
-   "next_check": "2026-12-20"
+   "updated": "2026-12-20",
+   "cadence_days": 7
   },
   {
    "id": "vix",
@@ -1698,12 +1697,12 @@
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "389bp",
-   "sub": "16 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 103bp",
+   "value": "371bp",
+   "sub": "17 Dec 2026 · ICE BofA US high-yield spread (FRED)",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "auto": true,
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "vc_h1",
@@ -1732,9 +1731,9 @@
    "value": "+44% vs +25%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-19",
+   "as_of": "2026-12-20",
    "auto": true,
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   }
  ],
  "frozen": [],

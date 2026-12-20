@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-20",
+  "source": "https://airacescoreboard.com/compute/",
+  "kind": "rejected",
+  "target": "https://airacescoreboard.com/compute/",
+  "old": null,
+  "new": "AI Race Scoreboard - compute and lab disclosures",
+  "reason": "The page is a secondary aggregator restating Epoch AI estimates and filing disclosures that the model already tracks at source, so it adds a restatement layer rather than new primary evidence."
+ },
+ {
+  "date": "2026-12-20",
+  "source": "https://airacescoreboard.com/blog/anthropic-revenue-and-profit/",
+  "kind": "rejected",
+  "target": "k_rd",
+  "old": null,
+  "new": 0.6,
+  "reason": "This is a secondary blog restating the same Anthropic S-1/A and 424B4 nine-month compute-and-revenue figures already applied to k_rd on 10 November (and rejected as double-counting on 24 November), and its as-of (30 Sep 2026) is older than the current input's."
+ },
+ {
+  "date": "2026-12-20",
+  "source": "https://insights.aaii.com/p/aaii-sentiment-survey-pessimism-bounces",
+  "kind": "accepted",
+  "target": "gauge:aaii",
+  "old": "41.5% / 35.8%",
+  "new": "39.2% / 40.2%",
+  "reason": "AAII's own weekly release gives the identical measure one week fresher (week ending 16 Dec: bulls down 2.3pp to 39.2%, bears up to 40.2%, spread flipping negative to -1.0%), so the gauge refreshes as usual."
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-20).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-20).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-20",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "389bp",
+  "new": "371bp",
+  "reason": "Observed from source (2026-12-17).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
   "date": "2026-12-19",
   "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "kind": "rejected",
@@ -3546,59 +3600,5 @@
   "new": "3.88%",
   "reason": "Observed from source (2026-11-09).",
   "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "4.86%",
-  "new": "4.88%",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-10",
-  "source": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-  "kind": "accepted",
-  "target": "scenario:takeoff",
-  "old": "updated",
-  "new": "updated",
-  "reason": "The takeoff scenario was flagged out of range against its own stated x4–8 revenue anchor, and METR's in-lab assessment — ~2x faster capability progress on well-specified tasks, mostly AI-attributable, with no visible 12-month bottleneck — is a fresh primary source for the acceleration this scenario assumes, so the re-fit is a faithful repair with attribution intact."
- },
- {
-  "date": "2026-11-10",
-  "source": "https://x.com/EpochAIResearch/status/2119903415363113088",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 1,
-  "reason": "A single Epoch post noting a new ECI high of 174 versus 169 documents an incremental record, not a release shock of the same magnitude as the model's breakthrough events, and the cited METR rule does not fit an Epoch index datapoint."
- },
- {
-  "date": "2026-11-10",
-  "source": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
-  "kind": "rejected",
-  "target": "subst",
-  "old": null,
-  "new": 33,
-  "reason": "The quoted sentence measures how gateway dollars split between OpenAI and Anthropic, not the share of bounded token work migrating off frontier endpoints, so it does not support a higher substitution share."
- },
- {
-  "date": "2026-11-10",
-  "kind": "accepted",
-  "target": "k_rd",
-  "old": 0.7,
-  "new": 0.65,
-  "reason": "New 3Q'26 filing data on both halves of the R&D loop — revenue per R&D dollar flat-to-down (1.91 → 1.78) and R&D spend growing ~5x a year against the ~6.3x implied by k_rd=0.7 — is a direct growth-versus-implied comparison and is not the compute-cost figure applied in October, so the gain steps down. Rule feedback_evidence; “On that measure, it climbed from $0.74 in 4Q’25 to $1.91 in 2Q’26, even as R&D was ramping, then slipped to $1.78 in 3Q’26 as R&D rose faste”",
-  "source": "https://www.mbi-deepdives.com/ant-vs-meta/"
- },
- {
-  "date": "2026-11-10",
-  "kind": "accepted",
-  "target": "train",
-  "old": 60,
-  "new": 65,
-  "reason": "The amended Anthropic filing adds a newer quarter to the compute-by-function series (only ~25% of 3Q'26 compute served paying customers, versus 27% in 1H'26), so the training/research share rises, capped at 65 to respect the 30-day drift window and because free-tier inference is bundled into the non-serving residual. Rule compute_split; “The share of its compute serving paying customers fell from 44% in the first half of 2025 to ~25% in 3Q’26 (the rest goes to research, train”",
-  "source": "https://www.mbi-deepdives.com/ant-vs-meta/"
  }
 ]
