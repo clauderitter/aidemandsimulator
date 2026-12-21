@@ -1,5 +1,70 @@
 [
  {
+  "date": "2026-12-21",
+  "source": "https://x.com/GavinSBaker/status/2135021599455576107",
+  "kind": "accepted",
+  "target": "scenario:boom",
+  "old": "updated",
+  "new": "updated",
+  "reason": "The scenario is failing its own stated anchor while its proponent publicly reaffirms accelerating lab revenue, so a re-fit of the bull parameterisation is warranted — with the existing mono override preserved, since the tool cannot carry the expression."
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "accepted",
+  "target": "orgX",
+  "old": 1.5,
+  "new": 1.6,
+  "reason": "A seventeen-week observed-vs-modelled growth gap (+44% vs +25% per quarter) with capacity slack is the growth-calibration rule's own trigger, and Baker's 21 Dec report of accelerating five-lab ARR and Astra 6.3 token volume corroborates that the gap is demand-side rather than a stale collector. Rule growth_calibration; “The sum of OpenAI, Anthropic, Google, Grok and Muse ARR looks like it has accelerated significantly in December. Astra 6.3 having the same t” Capped: target 1.6, continues next run.",
+  "source": "https://x.com/GavinSBaker/status/2135021599455576107",
+  "capped": true,
+  "target_value": 1.6
+ },
+ {
+  "date": "2026-12-21",
+  "source": "https://www.9fin.com/insights/ai-shadow-debt",
+  "kind": "rejected",
+  "target": "fin",
+  "old": null,
+  "new": 1.8,
+  "reason": "9fin's issuance tally measures how much AI debt was raised in 2026, not how sharply the pace of building flexes with credit conditions, which is the only evidence that has moved this input (cf. the accepted Nscale ramp-down on 12 Dec)."
+ },
+ {
+  "date": "2026-12-21",
+  "source": "https://openai.com/index/voyager",
+  "kind": "rejected",
+  "target": "mono",
+  "old": null,
+  "new": 55,
+  "reason": "The GPT-Ada benchmark is a per-dollar hardware-cost result for one model family, not evidence about revenue a gigawatt of inference power can carry, and the proposal itself concedes much of such a gain passes through to lower prices."
+ },
+ {
+  "date": "2026-12-21",
+  "source": "https://openai.com/index/voyager",
+  "kind": "accepted",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": "release 1",
+  "reason": "OpenAI's own 21 Dec announcement confirms a frontier model (GPT-Ada) actually reaching outside partners in quarter zero, and size 1 fits a gated partner programme rather than the broad release that was rejected on 19 Dec."
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-21).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-21).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
   "date": "2026-12-20",
   "source": "https://airacescoreboard.com/compute/",
   "kind": "rejected",
@@ -3537,68 +3602,5 @@
   "old": null,
   "new": 1.37,
   "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://dataconomy.com/2026/11/11/openai-revenue-hits-10-billion-as-o."
- },
- {
-  "date": "2026-11-11",
-  "source": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
-  "kind": "accepted",
-  "target": "scenario:takeoff",
-  "old": "updated",
-  "new": "updated",
-  "reason": "The 10 Nov Q3.5 update is the scenario's own proponent (AI Futures Project) publishing a more recent, primary revision of the numbers the scenario rests on — the quote directly supports a 1.7x AI-attributable acceleration and an AIFM SAR median of Feb 2027, which justifies the faster horizon doubling, higher R&D boost and the release shock moving one quarter earlier."
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "52%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-11).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +22%",
-  "reason": "Observed from source (2026-11-11).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "6.0%",
-  "new": "6.9%",
-  "reason": "Observed from source (2026-11-11).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "19.9",
-  "new": "19.5",
-  "reason": "Observed from source (2026-11-10).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "342bp",
-  "new": "334bp",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-11",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-09).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
  }
 ]
