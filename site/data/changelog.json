@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-22",
+  "source": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "kind": "rejected",
+  "target": "sh_rd",
+  "old": null,
+  "new": 17,
+  "reason": "Anthropic's 12% figure measures one lab's internal compute spent on capabilities research during a model's first two weeks, not AI R&D's share of frontier inference demand, so it is a different measure from sh_rd and repeats the mismatch already rejected on 2026-12-16."
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-22).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+44% vs +26%",
+  "reason": "Observed from source (2026-12-22).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "17.4",
+  "new": "17.0",
+  "reason": "Observed from source (2026-12-21).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "371bp",
+  "new": "365bp",
+  "reason": "Observed from source (2026-12-18).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-18).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "4.99%",
+  "new": "4.98%",
+  "reason": "Observed from source (2026-12-18).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-21",
   "source": "https://x.com/GavinSBaker/status/2135021599455576107",
   "kind": "accepted",
@@ -3539,68 +3602,5 @@
   "old": null,
   "new": 23,
   "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://econlab.substack.com/p/ai-index-nov-2026."
- },
- {
-  "date": "2026-11-12",
-  "source": "https://www.9fin.com/insights/socgen-stargate-data-center-debt",
-  "kind": "rejected",
-  "target": "fin",
-  "old": null,
-  "new": 1.8,
-  "reason": "A single bank shopping ~$300m of Stargate loans at 95 cents shows financing terms tightening on one deal, not that buildout pace flexes more sharply with credit, which is what fin governs — the same ground on which single-deal evidence was rejected on 31 October."
- },
- {
-  "date": "2026-11-12",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-12).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-12",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +22%",
-  "new": "+44% vs +22%",
-  "reason": "Observed from source (2026-11-12).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-12",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "6.9%",
-  "new": "6.3%",
-  "reason": "Observed from source (2026-11-12).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-12",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "19.5",
-  "new": "17.5",
-  "reason": "Observed from source (2026-11-11).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-12",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "334bp",
-  "new": "330bp",
-  "reason": "Observed from source (2026-11-11).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-11",
-  "source": "https://dataconomy.com/2026/11/11/openai-revenue-hits-10-billion-as-operating-losses-widen/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.37,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://dataconomy.com/2026/11/11/openai-revenue-hits-10-billion-as-o."
  }
 ]

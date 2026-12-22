@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T16:02:44.223Z",
+ "generated_at": "2026-12-22T14:29:34.064Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -596,8 +596,7 @@
    "updated": "2026-12-21",
    "rule": "growth_calibration",
    "pending_since": "2026-12-21",
-   "pending_reason": "A seventeen-week observed-vs-modelled growth gap (+44% vs +25% per quarter) with capacity slack is the growth-calibratio",
-   "pending_target": 1.6
+   "pending_reason": "A seventeen-week observed-vs-modelled growth gap (+44% vs +25% per quarter) with capacity slack is the growth-calibratio"
   },
   "scarce": {
    "value": 0.5,
@@ -859,11 +858,11 @@
     }
    ],
    "fidelity": {
-    "ok": false,
+    "ok": true,
     "checks": [
-     "OUT: 2027Q4 $548B vs $600–1500B"
+     "ok: 2027Q4 $951B vs $600–1500B"
     ],
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   },
   {
@@ -910,7 +909,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   },
   {
@@ -1232,7 +1231,7 @@
      "ok: 2027Q4 $264B vs $225–340B",
      "ok: 2028Q4 $471B vs $395–675B"
     ],
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    }
   },
   {
@@ -1559,9 +1558,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "auto": true,
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   {
    "id": "fms_tailrisk",
@@ -1609,12 +1608,12 @@
   {
    "id": "vix",
    "label": "VIX",
-   "value": "17.4",
-   "sub": "18 Dec 2026 close (CBOE)",
+   "value": "17.0",
+   "sub": "21 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "auto": true,
-   "updated": "2026-12-19"
+   "updated": "2026-12-22"
   },
   {
    "id": "fed_fsr",
@@ -1696,22 +1695,22 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.99%",
-   "sub": "17 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "value": "4.98%",
+   "sub": "18 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "auto": true,
-   "updated": "2026-12-19"
+   "updated": "2026-12-22"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "371bp",
-   "sub": "17 Dec 2026 · ICE BofA US high-yield spread (FRED)",
+   "value": "365bp",
+   "sub": "18 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 97bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "auto": true,
-   "updated": "2026-12-20"
+   "updated": "2026-12-22"
   },
   {
    "id": "vc_h1",
@@ -1728,21 +1727,21 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "17 Dec 2026 (FRED DFF)",
+   "sub": "18 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "auto": true,
-   "updated": "2026-12-19"
+   "updated": "2026-12-22"
   },
   {
    "id": "growth_check",
    "label": "Observed vs modelled revenue growth",
-   "value": "+44% vs +25%",
-   "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.4 a year)",
+   "value": "+44% vs +26%",
+   "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "auto": true,
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   }
  ],
  "frozen": [],

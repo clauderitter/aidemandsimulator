@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-10-22",
-  "est_usd": 2.934,
-  "input": 98,
-  "output": 45975,
-  "cache_read": 1763820,
-  "cache_write": 125106,
-  "searches": 12,
-  "fetches": 15,
-  "calls": 3,
-  "by": {
-   "housekeeping": 0.553,
-   "researcher": 2.279,
-   "judge": 0.101
-  }
- },
- {
   "date": "2026-10-23",
   "est_usd": 1.318,
   "input": 50,
@@ -943,6 +927,21 @@
    "researcher": 1.495,
    "judge": 0.184,
    "memo": 0.429
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "est_usd": 1.444,
+  "input": 58,
+  "output": 16749,
+  "cache_read": 1126447,
+  "cache_write": 64205,
+  "searches": 6,
+  "fetches": 10,
+  "calls": 2,
+  "by": {
+   "researcher": 1.401,
+   "judge": 0.042
   }
  }
 ]
