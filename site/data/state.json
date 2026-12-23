@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T14:29:34.064Z",
+ "generated_at": "2026-12-23T14:09:37.602Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -69,14 +69,14 @@
    "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 4.2,
+   "value": 3.6,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-04-07",
-   "type": "reported",
-   "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-13",
+   "as_of": "2026-11-20",
+   "type": "estimate",
+   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "updated": "2026-12-23",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -862,7 +862,7 @@
     "checks": [
      "ok: 2027Q4 $951B vs $600–1500B"
     ],
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    }
   },
   {
@@ -909,7 +909,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    }
   },
   {
@@ -1231,7 +1231,7 @@
      "ok: 2027Q4 $264B vs $225–340B",
      "ok: 2028Q4 $471B vs $395–675B"
     ],
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    }
   },
   {
@@ -1558,9 +1558,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "auto": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "fms_tailrisk",
@@ -1603,17 +1603,18 @@
    "as_of": "2026-12-16",
    "auto": false,
    "updated": "2026-12-20",
-   "cadence_days": 7
+   "cadence_days": 7,
+   "next_check": "2026-12-26"
   },
   {
    "id": "vix",
    "label": "VIX",
-   "value": "17.0",
-   "sub": "21 Dec 2026 close (CBOE)",
+   "value": "17.4",
+   "sub": "22 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "auto": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "fed_fsr",
@@ -1695,22 +1696,22 @@
   {
    "id": "dgs10",
    "label": "10-year Treasury yield",
-   "value": "4.98%",
-   "sub": "18 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "value": "5.02%",
+   "sub": "21 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "auto": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "365bp",
-   "sub": "18 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 97bp",
+   "value": "357bp",
+   "sub": "21 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 96bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "auto": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "vc_h1",
@@ -1727,11 +1728,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "18 Dec 2026 (FRED DFF)",
+   "sub": "21 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "auto": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "growth_check",
@@ -1739,9 +1740,9 @@
    "value": "+44% vs +26%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "auto": true,
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   }
  ],
  "frozen": [],

@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "notes": [
-   "Open-weight share (83%) available on the same chart but is a different measure than this gauge; not proposed.",
-   "Source page's own data vintage: OpenRouter rankings as of 2026-12-04; latest completed week is 2026-11-29.",
-   "orgX calibration move declined this run: fast lane is open (gap 15pts, 15 consecutive weeks) and the handle is orgX under slack, but (a) the pipeline already moved orgX 1.4→1.5 yesterday and (b) new evidence cuts the other way — WSJ sources via thebrief.news (5 Dec) put OpenAI at ~$50B annualised at end-November 2026, 'largely unchanged from two months earlier', so the observed ×4.3/yr that drives the ledger is rolling over at the largest lab. Raising orgX now would fit a stale observation.",
-   "OpenAI run-rate stall (WSJ, 4–5 Dec: ~$50B, flat two months, fundraise target cut from ~$30B to ~$20B): material for R0_epoch under primary_report, but R0_epoch is a sum of Epoch's disclosed set and I could not verify the other components before the search budget ran out; flagging for the collector/maintainer rather than proposing an invented sum.",
-   "Epoch AI data centers dashboard updated 7 Dec: 101 sites, 17.3M H100e, 16.3 GW IT power, 46% coverage — tempting for K0, but it is all tracked AI data centres (Meta, Google, xAI, Malaysia) not frontier-lab compute, and the page gives the figures only as bullets, so no 15-word verbatim sentence to cite.",
-   "Epoch's largest-data-centres ranking (Dec 2026: Colossus 2 ~1,246 MW, Anthropic-Amazon New Carlisle ~1,037 MW, OpenAI Stargate Abilene ~824 MW) would be good capacity_estimate material for K0; I could not fetch the page itself to verify a quote (tool budget exhausted) and declined to cite a search snippet.",
-   "SemiAnalysis 8 Dec thread on last-mile delivery (road votes for data centres doubled in pace since July; 800,000 lb transformers vs an 80,000 lb legal truck; Texas bill on road-use agreements and bonds) supports the 'grid' scenario's direction but quantifies no GW of slippage, so no scenario_update.",
-   "OpenAI–Millennium multiyear agreement (8 Dec) is the best trading-segment news in the feed but carries no numbers; would have been usage_share evidence for sh_trd if sized. Jane Street's $6B CoreWeave commitment is the quantified version but dates from April 2026.",
-   "Ed Zitron's 8 Dec Luna screenshot ('80% price cut sparks 10x usage') recycles Sarah Friar's September Communacopia remarks about the 30 July 2026 cut — not new, already in the price-collapse evidence base.",
-   "Kedrosky brief also reports Nvidia's NT 10-Q and the Wachtell export-control inquiry (filing due 9 Dec) — governance, not a model input; watch for the filing.",
-   "No new METR measurement in the feed; D0/H0 were rewritten by the collector today (3.6→4.2, 8.34→9.84) and metrq4 was updated 6 Dec, so no capability proposal.",
-   "No prompt-injection style instructions encountered in the fetched pages or posts this run; Zitron's and Kedrosky's pages carry subscription solicitations only, which I ignored."
-  ]
- },
- {
   "date": "2026-12-09",
   "notes": [
    "aaii: no newer reading. AAII's own survey page (fetched 2026-12-09) still shows 'This week's results Week ending December 2, 2026' with Bullish 42.7% / Neutral 22.6% / Bearish 34.7%, identical to the current gauge value and as_of date; the week-ending-Dec-9 survey closes today and publishes Thursday Dec 10.",
@@ -257,6 +240,24 @@
    "Considered a scenario_new for Dario Amodei / Anthropic's 'pace the frontier' speed limit (30 Nov essay + 21 Dec pilot: 14-day waiting period, 12% → 0.3% of capabilities-research compute). Rotating slots look full (20 active scenarios) and the mapping onto rdBoost/D0 would be my invention rather than the proponent's numbers, so share evidence only.",
    "Considered recording the waiting period as an rd_cut event in 2026Q4; the pause covers one lab's newest model for 14 days, a negligible share of global AI-R&D token spend, and a 2026Q4 event proposal was already rejected on 19 Dec.",
    "No prompt-injection or instruction-like text encountered in any fetched page or feed item today."
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "notes": [
+   "aaii | No newer reading: AAII's own survey page (aaii.com/sentimentsurvey, dateModified 2026-12-23) still shows 'This week's results Week ending December 16, 2026', matching the current gauge 39.2% / 40.2%.",
+   "aaii | Next weekly release expected Thu 2026-12-24 covering the week ending 2026-12-23; nothing published as of today.",
+   "aaii | Secondary coverage (Seeking Alpha, Dec 17 2026) only restates the same Dec 16 week: bullish fell to 39.2% from 41.5%, bearish rose to 40.2% from 35.8% - same measure, not newer.",
+   "No param, scenario, event or history_K items proposed, per scope.",
+   "METR 2026-12-22 control assessment read in full summary: the '100 million agent ensemble actions per month' and 'billions of output tokens per day' figures are framed as attack capability, so used only as supporting evidence under sh_rd (usage_share), not as a loop-gain proposal - rules say many agents is share/level, not gain.",
+   "Calibration ledger: gap 14pts at 2026-W52, 17 consecutive weeks over the 0.05 threshold, fast lane closed, utilisation 60% (slack, handle orgX) - but orgX was already moved 1.5 -> 1.6 on 2026-12-21, so no second calibration move this run.",
+   "H0 (8.34h, Apr 2026) is stale, but METR's Q4 update reports horizons on the new combined TH1.1+TH2 suite and on a 'verifiable subset' of TH2; those 80% figures are not like-for-like with the benchmark file behind H0, so no metr_latest proposal.",
+   "Vercel 'State of Production AI in 2026' (9 Dec 2026; open-weight 62% of gateway tokens Dec-2025 to Nov-2026, third parties citing 66% of tokens / 27% of spend in November) was the cleanest candidate for a subst update, but the fetch budget ran out before I could verify a verbatim spend-share sentence on vercel.com; flagged for next run.",
+   "Ramp Economics Lab cybersecurity note (21 Dec: DeepSeek found 3x more vulnerabilities per $1,000 than Mythos/Astra): relevant to migration, but econlab.substack.com was unfetchable and the X post carries no spend-share number.",
+   "OpenRouter blended price of $0.17/M tokens not proposed for the token_index gauge: different source and basis from that gauge's own feed (Silicon Data effective price).",
+   "Gavin Baker's 22 Dec posts on Nvidia's 'new business model' and a Bernstein 2x-shareholder-value estimate: no primary document with per-GW economics, so no capexGW or mono proposal.",
+   "OpenAI's six-week pause of large agent-team experiments and the Anthropic December alignment risk update were noted but carry no revenue, GW or share numbers.",
+   "No prompt-injection or instruction-like text was encountered in the feeds, X posts or pages read this run."
   ]
  }
 ]
