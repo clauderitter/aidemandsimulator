@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T14:09:37.602Z",
+ "generated_at": "2026-12-24T14:13:58.583Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -55,28 +55,28 @@
    "short": "Cattani’s attribution. No public figure supports a trading share; quant demand is real but unquantified."
   },
   "H0": {
-   "value": 8.34,
+   "value": 9.84,
    "label": "80% task horizon today",
    "hidden": false,
    "basis": "METR Time Horizon 1.1: Claude Mythos Preview 3h06m at 80% success (measured Mar 2026), o3 30 min. Fable 5 / Mythos 5 have no METR measurement yet. Horizons are human-expert task length; METR flags measurements above 16 h (50%) as unreliable.",
    "as_of": "2026-04-07",
    "type": "derived",
    "source": "https://metr.org/time-horizons/",
-   "updated": "2026-12-15",
+   "updated": "2026-12-24",
    "rule": "latest state-of-the-art 80%-success time horizon in METR’s benchmark file, in hours",
    "short": "Latest state-of-the-art 80%-success horizon in METR’s benchmark file (Claude Mythos Preview, measured March 2026).",
    "meas_value": 3.1,
    "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 3.6,
+   "value": 4.2,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-11-20",
-   "type": "estimate",
-   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-   "updated": "2026-12-23",
+   "as_of": "2026-04-07",
+   "type": "reported",
+   "source": "https://metr.org/time-horizons/",
+   "updated": "2026-12-24",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -860,9 +860,9 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $951B vs $600–1500B"
+     "ok: 2027Q4 $949B vs $600–1500B"
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   {
@@ -909,7 +909,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   {
@@ -1228,10 +1228,10 @@
    "fidelity": {
     "ok": true,
     "checks": [
-     "ok: 2027Q4 $264B vs $225–340B",
-     "ok: 2028Q4 $471B vs $395–675B"
+     "ok: 2027Q4 $263B vs $225–340B",
+     "ok: 2028Q4 $469B vs $395–675B"
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   },
   {
@@ -1263,15 +1263,15 @@
   {
    "id": "grid",
    "camp": "structural",
-   "name": "Grid bottleneck",
-   "who": "SemiAnalysis (Maya Barkin, Wayne Ma, Reyk Knuhtsen, Jeremie Eliahou Ontiveros, Dylan Patel)",
-   "when": "20 Nov 2026 (prior revisions 1 Nov, 24 Oct, 15 Sep, Jun-Jul 2026)",
-   "thesis": "Firm power, turbines, transformers and now permitting politics set the pace, and the politics just got worse: Texas elected a governor who campaigned on a datacenter moratorium, its environmental permits have been frozen since 21 Sept and the freeze plausibly lasts eight months to a year, with Georgia and Ohio electing governors on the same platform. 2027 is largely locked in (about three-quarters of the GW due across the top 20 states is under construction); 2028, when Texas alone is close to 30% of US net additions, is the fight.",
-   "src": "https://x.com/SemiAnalysis_/status/2123602895513755882",
+   "name": "Grid bottleneck - labour is regional, politics still binds",
+   "who": "SemiAnalysis (Nicolas Bontigui, Jeremie Eliahou Ontiveros, Reyk Knuhtsen, Dylan Patel)",
+   "when": "12 Dec 2026 (prior revisions 20 Nov, 1 Nov, 24 Oct, 15 Sep, Jun-Jul 2026)",
+   "thesis": "Firm power, turbines, transformers and permitting politics still set the pace, but SemiAnalysis's Labor Model now says craft labour is a hyper-local rather than national constraint: the US has enough electricians, and with modularisation (~19% of 2028 MW and ~31% of 2030 MW as all-in-one modules), developer-run camps, wider apprentice ratios and retention the late-2028 premium needed to fill every seat falls from +160% to at or below today's +142%. US critical IT capacity goes from 39 GW at end-2025 to 269 GW by 2030 and 2027 is the inflection year, so the build cap and pipeline loosen a notch (buildMax 0.19, pipe 33 GW) while the post-midterms political backlash keeps a 2028 capex cut on the table.",
+   "src": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
    "p": {
-    "buildMax": 0.17,
+    "buildMax": 0.19,
     "lead": 7,
-    "pipe": 30
+    "pipe": 33
    },
    "e": [
     {
@@ -1282,7 +1282,7 @@
    ],
    "status": "active",
    "added": "2026-09-02",
-   "updated": "2026-11-20",
+   "updated": "2026-12-24",
    "core": true
   },
   {
@@ -1558,9 +1558,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "auto": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "fms_tailrisk",
@@ -1609,12 +1609,12 @@
   {
    "id": "vix",
    "label": "VIX",
-   "value": "17.4",
-   "sub": "22 Dec 2026 close (CBOE)",
+   "value": "15.7",
+   "sub": "23 Dec 2026 close (CBOE)",
    "src": "https://www.cboe.com/tradable_products/vix/",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "auto": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "fed_fsr",
@@ -1697,21 +1697,21 @@
    "id": "dgs10",
    "label": "10-year Treasury yield",
    "value": "5.02%",
-   "sub": "21 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
+   "sub": "22 Dec 2026 (FRED DGS10); Fed funds effective 4.14%",
    "src": "https://fred.stlouisfed.org/series/DGS10",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "auto": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "357bp",
-   "sub": "21 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 96bp",
+   "value": "358bp",
+   "sub": "22 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 97bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "auto": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "vc_h1",
@@ -1728,11 +1728,11 @@
    "id": "fedfunds",
    "label": "Fed funds effective rate",
    "value": "4.14%",
-   "sub": "21 Dec 2026 (FRED DFF)",
+   "sub": "22 Dec 2026 (FRED DFF)",
    "src": "https://fred.stlouisfed.org/series/DFF",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "auto": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "growth_check",
@@ -1740,9 +1740,9 @@
    "value": "+44% vs +26%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "auto": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   }
  ],
  "frozen": [],

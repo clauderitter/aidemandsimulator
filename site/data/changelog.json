@@ -1,5 +1,104 @@
 [
  {
+  "date": "2026-12-24",
+  "source": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+  "kind": "rejected",
+  "target": "scenario:contagion",
+  "old": null,
+  "new": "Zitron's year-end Hater's Guide (23 Dec 2026) restates the circle and pulls the timing forward: >$1T of lab compute commitments, >50% of hyperscaler backlogs, ~$200B of GPUs uninstalled.",
+  "reason": "The substantive change is a one-quarter pull-forward of every shock, but that rests on an X post rather than the cited guide, which actually says things \"might be taking a little longer than expected\"."
+ },
+ {
+  "date": "2026-12-24",
+  "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+  "kind": "accepted",
+  "target": "scenario:grid",
+  "old": "updated",
+  "new": "updated",
+  "reason": "SemiAnalysis's own 12 December Labor Model is a fresher statement from the scenario's proponents, and its 39 GW to 269 GW US capacity path with a 2027 inflection supports loosening the build cap and pipeline a notch while leaving the permitting-politics constraint and 2028 capex cut intact."
+ },
+ {
+  "date": "2026-12-24",
+  "source": "https://www.silicondata.com/blog/anthropic-s1-openai-compute-commitments",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.7,
+  "reason": "The same seventeen-week calibration gap was already cashed in on 21 December, and this older (9 Dec) note reporting OpenAI's run-rate stalling near $50B is if anything evidence against a further step up in organic growth."
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-24).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +26%",
+  "new": "+44% vs +26%",
+  "reason": "Observed from source (2026-12-24).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "D0",
+  "old": 3.6,
+  "new": 4.2,
+  "reason": "Rule: METR since-2023 doubling time 129 days ÷ 30.4 (latest frontier measurement 2026-04-07).",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "H0",
+  "old": 8.34,
+  "new": 9.84,
+  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 2 quarters to 2026Q4 at the current doubling rate.",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "17.4",
+  "new": "15.7",
+  "reason": "Observed from source (2026-12-23).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "357bp",
+  "new": "358bp",
+  "reason": "Observed from source (2026-12-22).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-22).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.02%",
+  "new": "5.02%",
+  "reason": "Observed from source (2026-12-22).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-23",
   "source": "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
   "kind": "rejected",
@@ -3503,104 +3602,5 @@
   "old": null,
   "new": 1.21,
   "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://www.marketbeat.com/stocks/NASDAQ/NVDA/."
- },
- {
-  "date": "2026-11-14",
-  "source": "https://www.aaii.com/latest/article/568394-aaii-sentiment-survey-optimism-falters",
-  "kind": "accepted",
-  "target": "gauge:aaii",
-  "old": "34.1% / 48.4%",
-  "new": "30.8% / 51.4%",
-  "reason": "AAII's own release gives the identical weekly measure one week fresher (week ending 11 Nov: bulls 30.8%, bears 51.4%, spread -20.7pp), so the gauge refreshes as usual."
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-14).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +22%",
-  "new": "+44% vs +22%",
-  "reason": "Observed from source (2026-11-14).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "6.9%",
-  "new": "6.9%",
-  "reason": "Observed from source (2026-11-14).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "18.7",
-  "new": "19.3",
-  "reason": "Observed from source (2026-11-13).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "330bp",
-  "new": "320bp",
-  "reason": "Observed from source (2026-11-12).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-12).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-14",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "4.98%",
-  "new": "5.10%",
-  "reason": "Observed from source (2026-11-12).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-13",
-  "source": "https://x.com/drorpoleg/status/2120921492196049345",
-  "kind": "rejected",
-  "target": "rho",
-  "old": null,
-  "new": 0.65,
-  "reason": "A single post about suppliers buying Anthropic shares evidences capital-channel circularity, not the cross-segment co-movement rho encodes, consistent with earlier rejections of similar funding-composition evidence."
- },
- {
-  "date": "2026-11-13",
-  "source": "https://vestedfinance.com/blog/us-stocks/coreweave-q3-earnings-2026/",
-  "kind": "rejected",
-  "target": "mono",
-  "old": null,
-  "new": 55,
-  "reason": "CoreWeave's $20–40M per MW contract pricing is the rental cost of leased capacity, a different measure from revenue potential per inference GW, and the proposed 55 is reached only by layered inference-share reasoning rather than by the quote itself."
- },
- {
-  "date": "2026-11-13",
-  "source": "https://ramp.com/data/ai-index",
-  "kind": "accepted",
-  "target": "gauge:token_index",
-  "old": "$0.56/M tok",
-  "new": "$0.53/M tok",
-  "reason": "Same Ramp blended OpenAI+Anthropic price per million tokens as the current tile, refreshed to the week ending 1 Nov 2026 ($0.53, −14.8% month over month)."
  }
 ]
