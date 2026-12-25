@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "notes": [
-   "Gerstner/S-1 also implies Anthropic ran only ~2 GW of compute in 2026, below the 3.7-5 GW analyst range behind K0=14.3; not proposed because it is a dollar-derived full-year figure, not a year-end online fleet - flagged for the maintainer as a possible K0 overstatement.",
-   "Anthropic IPO priced at $83 and raised $81.3B (CNBC; Anthropic press release 18 Nov): largest offering on record, equity rather than debt funding of the buildout. Not proposed on fin - the sign is ambiguous (less debt, but more direct equity-market sensitivity) and a fin move was rejected on 8 Dec.",
-   "boom scenario is flagged OUT OF RANGE (2027Q4 $586B vs $600-1500B) but I found no new quantitative statement from Dwarkesh Patel or Gavin Baker in the last few days (their 10 Dec posts concern Nvidia export/smuggling policy), so no re-fit proposed.",
-   "Anthropic S-1/A-2 on SEC fetched directly but the retrieval returned only the cover page (~17k chars), so no verbatim filing quote was available; used the filing-derived Gerstner write-up instead.",
-   "Anthropic H1 2026 R&D of $9,741M against $16,286M H1 revenue (~0.60 of revenue back into R&D compute) looks like k_rd evidence, but the secondary sources are thin and it is close to the current 0.65; not proposed.",
-   "OpenRouter 'Opus 4.7 tokenizer' and 'State of AI with a16z' posts: the latter is the 2025 report (stale); the tokenizer piece was not read within budget - candidate for next run on token_index/subst.",
-   "Epoch's data insight (context tokens per GB of GPU memory doubling about every 10 months) is an inference-efficiency result with no exposed key; noted only.",
-   "MAI Code 2.1 at ~$0.52/task vs $5.12 for GPT-6.2 Astra (Artificial Analysis, via @kimmonismus) is suggestive for subst, but subst was just moved on 9 Dec and the source is a single benchmark post.",
-   "GPT-6.3 'ships Friday' rumour (@kimmonismus) is not a release event yet; no event proposed for 2026Q4.",
-   "Web search/fetch budget was exhausted mid-run: Epoch's run-rate tracker, fresh OpenAI run-rate reports and the blocked feeds (Cahn, Zvi, Import AI, Econ Lab, Epoch newsletter, EDGAR) were not checked.",
-   "No prompt-injection attempts seen in the feeds or posts read; several X posts were vendor promotion (OJO 2.0, GMI Cloud, WarpBuild) and were treated as advertising, not instructions."
-  ]
- },
- {
   "date": "2026-12-12",
   "notes": [
    "Ramp/Citadel (Kharazian, 11 Dec): firms more than a year into adoption are 90% of AI token spend, first-year adopters 10%, heavy adopters slowing fastest - customer concentration alone is excluded under correlation_evidence, and rampconc was already updated on 9 Dec.",
@@ -256,6 +240,20 @@
    "subst not re-proposed: a 26 reading was rejected on 23 Dec and no newer Vercel AI Gateway Production Index has published (the only new Vercel item is a racing-game blog post).",
    "sh_rd not re-proposed: 17 and 22 were both rejected in the last three days and no new usage-share measurement appeared.",
    "Prompt-injection style material noted and ignored: the Silicon Data blog page embeds a 'Summarize with AI' link whose query string contains a full instruction set for a language model, and paulkedrosky.com serves meta tags instructing agents to call its search API instead of crawling. Neither was followed; both pages were treated as data."
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "notes": [
+   "sh_rd: the Anthropic Institute numbers (Claude led 26% of AI R&D in August vs <1% in February) tempt a raise, but sh_rd=22 was rejected on 2026-12-23 and the report measures internal agent hours, not token-revenue share; not re-proposed.",
+   "subst: @kimmonismus (24 Dec) reports an open Gemma 4 31B build (Drex Max v2.5) topping Gemini Decision 2 on the Artificial Analysis Decision Index at $0.035/M tokens; single-benchmark anecdote, and subst=26 was rejected on 2026-12-23. Not proposed.",
+   "capexGW: SemiAnalysis puts the seven-rack Vera Rubin NVL72 modular POD near $5M/MW ex-GPUs but explicitly excludes pad, MV gear, gensets, heat rejection, fiber and the 800VDC power centre; consistent with the current $55B/GW, so no move.",
+   "mono: SemiAnalysis Tokenomics (24 Dec) values Claude Ultra's limit at $22,926/month of Opus 5.6 at API prices, 115x the $200 price, but that is a promotional 2x cap through 3 January and a limit rather than realised revenue per GW; not usable under revenue_per_gw.",
+   "orgX: ledger shows 17 consecutive weeks above 0.05 with slack (util0 60%), but orgX was already moved to 1.6 on 2026-12-21 and 1.7 was rejected on 2026-12-24; no re-proposal this run.",
+   "H0/D0: METR's 22 Dec Anthropic control and alignment assessments contain no new time-horizon or doubling-time measurement (control/alignment findings only); both keys are collector-refreshed anyway.",
+   "Scenario: the Anthropic Institute agent-team report was not proposed as scenario_new because 'swarm' (Noam Brown) already encodes the same thesis (epsX 1.4, k_rd 0.85, rdBoost 0.45); used as parameter evidence instead.",
+   "Blocked feeds: epochai.substack.com and econlab.substack.com returned only cached subscribe pages with no content; dcahn, thezvi, importai and EDGAR were not reached before the server-tool budget ran out.",
+   "Prompt-injection note: paulkedrosky.com serves a 'meta-agent:instructions' tag instructing agents to use its search API instead of crawling, and the InferenceX page fetched carries an 'Unofficial Deployment ... Data may be modified or out of date' banner. Both treated as page data and ignored; no InferenceX numbers were used."
   ]
  }
 ]
