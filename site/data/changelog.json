@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-26",
+  "source": "https://456xresearch.substack.com/p/openai-run-rate-stalls-near-50-billion",
+  "kind": "rejected",
+  "target": "https://456xresearch.substack.com",
+  "old": null,
+  "new": "456X Semi-AI Morning Brief (daily lab run-rate and compute-contract digest)",
+  "reason": "The candidate is a secondary daily digest of other outlets' reporting, which the proposal itself says should not be cited for parameter moves, so it adds no primary evidence to the watchlist."
+ },
+ {
+  "date": "2026-12-26",
+  "source": "https://x.com/SemiAnalysis_/status/2136612977784582159",
+  "kind": "rejected",
+  "target": "k_oth",
+  "old": null,
+  "new": 0.18,
+  "reason": "A single firm's top-decile token spend doubling is usage growth for one customer base of uncertain segment, not revenue returned per dollar of token spend and re-spent, and the source makes no comparison with the model's implied steady growth."
+ },
+ {
+  "date": "2026-12-26",
+  "source": "https://www.aaii.com/sentimentsurvey",
+  "kind": "accepted",
+  "target": "gauge:aaii",
+  "old": "39.2% / 40.2%",
+  "new": "41.5% / 33.2%",
+  "reason": "AAII's own weekly release gives the identical measure one week fresher (week ending 23 Dec: bulls 41.5%, bears 33.2%, spread back to +8.3pp), so the gauge refreshes as usual."
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-26).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +26%",
+  "new": "+44% vs +26%",
+  "reason": "Observed from source (2026-12-26).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
   "date": "2026-12-25",
   "kind": "collected",
   "target": "gauge:util0",
@@ -3557,50 +3602,5 @@
   "old": "57-67%",
   "new": "76%",
   "reason": "Same quantity as the tile — Chinese-developer models' share of OpenRouter tokens — two months fresher and computed directly from OpenRouter's Datasets API rather than via CNBC, with the sub needing to note the top-50/known-developer denominator (~11% of tokens excluded)."
- },
- {
-  "date": "2026-11-15",
-  "source": "https://stockanalysis.com/stocks/nvda/statistics/",
-  "kind": "accepted",
-  "target": "gauge:nvda_short",
-  "old": "1.30% of float",
-  "new": "1.21% of float",
-  "reason": "Same measure as the tile — Nvidia short interest as a share of float — from a fresher settlement (279.58M shares, 1.21% of float, prior month 301.62M, 2.71 days to cover)."
- },
- {
-  "date": "2026-11-15",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-15).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-15",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +22%",
-  "new": "+44% vs +22%",
-  "reason": "Observed from source (2026-11-15).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-15",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "6.9%",
-  "new": "8.0%",
-  "reason": "Observed from source (2026-11-15).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-14",
-  "source": "https://www.cnbc.com/2026/11/13/nvidia-nvda-stock-jensen-huang-transition.html",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 6,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://www.cnbc.com/2026/11/13/nvidia-nvda-stock-jensen-huang-transi."
  }
 ]

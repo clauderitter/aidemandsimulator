@@ -255,5 +255,23 @@
    "Blocked feeds: epochai.substack.com and econlab.substack.com returned only cached subscribe pages with no content; dcahn, thezvi, importai and EDGAR were not reached before the server-tool budget ran out.",
    "Prompt-injection note: paulkedrosky.com serves a 'meta-agent:instructions' tag instructing agents to use its search API instead of crawling, and the InferenceX page fetched carries an 'Unofficial Deployment ... Data may be modified or out of date' banner. Both treated as page data and ignored; no InferenceX numbers were used."
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "notes": [
+   "AAII Insights Substack post for the 12/23 week not yet indexed; used AAII's own sentimentsurvey page (same official measure, weekly % bullish/bearish).",
+   "Seeking Alpha recaps only covered the 12/16 week (39.2%/40.2%), i.e. the current stale reading.",
+   "Server search/fetch budget was exhausted early this run (search cut off after 5 queries, fetch after ~6), so coverage is thinner than usual; the dead feeds (Zvi, Cahn, Epoch substack, Ramp Econ Lab, EDGAR) could not be read.",
+   "SemiAnalysis 26 Dec concentration thread (top 25% of users = 80% of token spend, top 10% = 58%, stable 73-86% since July): deliberately not proposed for rho - customer concentration alone is not correlation evidence under the rules.",
+   "SemiAnalysis 25 Dec electrician/labour thread (+142% wage premium, ~260k ready electricians vs ~160k needed by late 2028) is the same 12 Dec Labor Model already applied to the grid scenario on 2026-12-24.",
+   "Epoch 22 Dec EUV insight (Nvidia chips 6-9% of world EUV capacity in 2026 vs ~1% in 2023; Nvidia EUV use +72% vs global capacity +25%): a real supply constraint but states no GW, so it fits no listed rule; as a scenario it would duplicate 'physics' and 'grid', so no rotating slot used.",
+   "Epoch 22 Dec laptop-model insight (small open models reach frontier capability ~11.2 months later, ~5-7 months in agentic coding): capability lag, not a spend share; a similar subst move was rejected on 2026-12-23, so not re-proposed.",
+   "SemiAnalysis 22 Dec B300/SGLang result (1,370 tok/s/user, 1.42x the 1 Dec curve) is a latency/interactivity measure at concurrency 1, not tokens per GW, so it does not support a mono move under revenue_per_gw.",
+   "orgX: the ledger is at 17 consecutive weeks over threshold with a 14pt gap and quarter-zero slack, but a 1.6 -> 1.7 move was proposed and rejected on 2026-12-24; not re-proposed two days later with the same capped value and no new evidence.",
+   "OpenAI run-rate flat near $50B since September (WSJ via 456X, 4 Dec) and Anthropic ~$81B (24/7 Wall St, 16 Dec) are both secondary and older than the collector's R0_epoch refresh; left to the collector rather than proposed under primary_report.",
+   "kimmonismus relay of Yafah Edelman's shortened automation timeline (2035 -> 2029, median 2032) is second-hand with no primary interview URL found before the tool budget ran out; flagged for next run.",
+   "METR's 22 Dec Anthropic embedded assessment thread is about alignment, control and access, with no new time-horizon or doubling-time number, so no metr_latest/metr_doubling proposal.",
+   "No prompt-injection attempts were observed in the feeds, posts or pages read today."
+  ]
  }
 ]
