@@ -1,39 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "notes": [
-   "Ramp/Citadel (Kharazian, 11 Dec): firms more than a year into adoption are 90% of AI token spend, first-year adopters 10%, heavy adopters slowing fastest - customer concentration alone is excluded under correlation_evidence, and rampconc was already updated on 9 Dec.",
-   "Ramp/Citadel via TechCrunch (9 Dec): business token consumption +89% since late July with total token spend roughly flat - strong price/efficiency evidence, but subst was already moved 25 -> 20 on 9 Dec; held back to avoid churn.",
-   "Ramp AI Index week to 4 Dec: Anthropic 60.7% of business token spend, OpenAI 34.2%; November token spend OpenAI -6.2%, Anthropic +5.5%, all providers +0.6% - vendor mix, no exposed key.",
-   "Anthropic S-1 / IPO: filing is from 26 Oct and the IPO closed 20 Nov; no new quarterly filing yet, and the S-1 revenue is already inside Epoch's collector series (R0_epoch).",
-   "Anthropic risk report updates (10 Dec): automated AI R&D risk moved from 'low' to 'uncertain' and the next frontier pretraining run was deliberately delayed to January - capability-pacing news with no number mapping to a movable key (rdBoost is a modelling constant, D0 needs METR).",
-   "GPT-6.3 Astra's ~10x lower cost per task could be read as a price shock, but no per-million-token list price appeared in the fetched page, so only the release event is proposed.",
-   "boom is OUT OF RANGE (2027Q4 $580B vs $600-1500B), but Baker's and Patel's posts today carry no new numbers; a re-fit needs a fresh quantitative statement from the proponents.",
-   "Tunguz 'An A for Effort' (11 Dec): reasoning-effort cost/benefit across labs and a laptop model - adjacent to token_index and subst but a different measure from the tracked gauge's source.",
-   "METR's 11 Dec note is on agents facing adversaries, not a new time-horizon measurement, so H0 and D0 stay.",
-   "No instruction-like text addressed to the analyst was found in any fetched page or post this run."
-  ]
- },
- {
-  "date": "2026-12-12",
-  "notes": [
-   "Prior tile value 42.7% / 34.7% (week ended 2026-12-02) is now superseded by the 2026-12-09 reading.",
-   "Cross-checked numbers against aaii.com/sentimentsurvey weekly tile (Bullish 41.5%, Neutral 22.6%, Bearish 35.8%) - same measure, no discrepancy.",
-   "Did not propose the bull-bear spread or neutral share, as the tile tracks bullish/bearish only.",
-   "orgX calibration move NOT proposed: ledger shows 15 straight weeks over 0.05 and the fast lane open, but the gap is ~0.14 log/quarter (obs +44% vs model +25%) and orgX at its +0.1 bound only lifts modelled quarter-zero growth by roughly 0.015 log/quarter — below the 'quarter of the gap' floor in growth_calibration, so this is a structural gap for the weekly review, not a calibration move. orgX 1.6 was also rejected on 10 Dec and again today.",
-   "mono: Anthropic's S-1 (via FourWeekMBA/9fin) shows inference revenue per MW nearly quadrupling in a year and $1.82 of revenue per dollar of compute in H1 2026 vs $0.50 a year earlier — same evidence behind the mono 55 proposal rejected on 2026-12-10, so not re-proposed.",
-   "train: Anthropic S-1 puts $8.9B of H1-2026 compute and infrastructure expense against $2.4B of cost of revenue (~73% outside cost of revenue); train->72 was already rejected on 2026-12-10, not re-proposed.",
-   "Epoch/Joan Cabezas 'What happens if AI revenue growth doesn't slow?' (10 Dec 2026): $500B/$700B/$1T combined OpenAI+Anthropic paths, 10%/month baseline, two labs' compute able to grow ~4x/yr. A scenario from this piece ('unlocks') was rejected today, so no scenario re-proposal; the 4x/yr figure is FLOP-stock growth, not GW, so it does not translate into pipe or K0.",
-   "Loop gains left alone: Epoch's baseline 10%/month (x3.1 a year) sits ABOVE the model's aggregate implied x2.5 but BELOW the implied software x4.9 and R&D x5.1, so the segment evidence points in both directions at once — no k_swe/k_rd move.",
-   "SemiAnalysis labour piece also gives US critical IT capacity 39 GW (end-2025) -> 269 GW (2030), ~1.47x/yr for all US datacentres; interpolated this is consistent with pipe=35 GW of frontier capacity over six quarters, so no capacity proposal. They note they 'slightly revisit' their 2027+ forecast post-midterms but publish no revised GW number behind the paywall — watch for a grid/physics scenario_update once numbers appear.",
-   "GPT-6.3 Astra (11 Dec) and OpenAI's 12 maths papers (12 Dec) are a major capability release, but event:2026Q4 release 1 was already accepted today — not re-proposed.",
-   "December FOMC hike is visible in the collected series (fedfunds 3.89% -> 4.14%, rateGap 0.2 -> 0.45 on 11 Dec) and would justify an event:2026Q4 rate 0.25, but I could not reach a fetchable primary statement URL within today's search budget; flagging for the next run.",
-   "boom scenario is OUT OF RANGE (2027Q4 $580B vs stated $600-1500B) but neither Patel nor Baker published revised numbers this week; Baker's 12 Dec post is about open-weight cyber models at 4% of frontier cost, which cuts against the thesis rather than re-fitting it, so no scenario_update filed.",
-   "Azeem Azhar's 12 Dec Exponential View essay is qualitative (harms-before-benefits) with no numbers bearing on the middle scenario; SemiAnalysis memory thread (11 Dec) argues 90%-gross-margin memory prices are unsustainable — directionally supports the capexGW move but carries no $/GW figure.",
-   "No prompt-injection or instruction-like text encountered in the feeds, X posts or fetched pages today."
-  ]
- },
- {
   "date": "2026-12-13",
   "notes": [
    "stockanalysis.com page fetch truncated mid-sentence in the Short Selling section; values confirmed from the same page's indexed summary (Short Interest 333.75M, Short Previous Month 305.33M, Short % of Float 1.44%, Short Ratio 1.58).",
@@ -272,6 +238,21 @@
    "kimmonismus relay of Yafah Edelman's shortened automation timeline (2035 -> 2029, median 2032) is second-hand with no primary interview URL found before the tool budget ran out; flagged for next run.",
    "METR's 22 Dec Anthropic embedded assessment thread is about alignment, control and access, with no new time-horizon or doubling-time number, so no metr_latest/metr_doubling proposal.",
    "No prompt-injection attempts were observed in the feeds, posts or pages read today."
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "notes": [
+   "Anthropic IPO roadshow item in the feed is dated 10 Nov 2026 (IPO closed 20 Nov); the page carries no new revenue disclosure, so no R0_epoch move from it.",
+   "Anthropic Q4 2026 guidance ~$19.3B (= $77.2B annualised, below October's ~$81B pace) plus 2027 training/R&D compute spend projected at ~$90B — TokenPost, 12 Nov 2026: secondary and older than the collector's 7 Nov Epoch sum, and the primary_report rule wants the full cross-lab sum with components, so not proposed.",
+   "Reports that OpenAI's run-rate has been flat near $50B for two months (WSJ, early Dec) and Anthropic near $90B at end-November appeared only via secondary aggregators I could not fetch; no R0_epoch proposal, but it cuts against the +44% growth check and deserves the maintainer's eye.",
+   "orgX: ledger shows 17 consecutive weeks above the 0.05 threshold but the gap has settled around 14pts, orgX was moved to 1.6 on 21 Dec and a 1.7 proposal was rejected on 24 Dec — no calibration move proposed this run.",
+   "H0 and D0 were re-collected by the collector on 24-25 Dec and no new METR publication turned up, so no metr_latest / metr_doubling proposal.",
+   "SemiAnalysis year-end output (China WFE imports at an all-time high, GDPx cyber scores and per-task costs, 'at least four neocloud acquisitions in 2027') contains no GW, $/GW or revenue-per-GW figure usable under the capacity, cost or revenue rules.",
+   "Silicon Continent's 26 Dec 'How to be human' and Exponential View's 2026 reads round-up are non-quantitative; no update to the 'harder' scenario.",
+   "kimmonismus's posts on an Anthropic chart of automated AI-research levels are screenshots without a fetchable primary page, so I used Anthropic's own 18 and 21 Dec posts instead.",
+   "Web search and fetch budget was exhausted mid-run (tool limit), which blocked verification of the 06.ai ARR tracker, Epoch's revenue tracker, Ramp Econ Lab and Anthropic's 4 Dec 'Measuring model capabilities for pacing the frontier'.",
+   "No prompt-injection or instruction-like text was found in the fetched pages or feed items this run."
   ]
  }
 ]

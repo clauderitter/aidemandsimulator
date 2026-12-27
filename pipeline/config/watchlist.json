@@ -326,6 +326,13 @@
    "kind": "html",
    "match": "/institutional/the-daily-spark",
    "added": "2026-12-17"
+  },
+  {
+   "name": "Dario Amodei — essays (pace-the-frontier series)",
+   "url": "https://darioamodei.com",
+   "kind": "html",
+   "match": "/",
+   "added": "2026-12-27"
   }
  ],
  "x_handles": [
