@@ -1,294 +1,6 @@
 [
  {
   "handle": "kimmonismus",
-  "id": "2132966507693117753",
-  "at": "2026-12-15T22:30:18.000Z",
-  "text": "4/ First test: a humanoid robot I filmed at a tech event in Europe, standing in front of a monitor in a busy office. No green screen.\n\nThe matte kept the gripper fingers apart and even the thin cable looped at the elbow. The monitor and the office are gone. I zoomed in on the https://t.co/2gcQBoZYmf",
-  "likes": 0,
-  "url": "https://x.com/kimmonismus/status/2132966507693117753"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132966475241762938",
-  "at": "2026-12-15T22:30:10.000Z",
-  "text": "3/ That's the job Alpha Gen v2 takes over. You give it an existing clip and get back two files:\n\n- a grayscale matte, white for what stays, black for what goes\n- the cutout as a ProRes 4444 file with the transparency built in, same frames and resolution as your clip\n\nBy default",
-  "likes": 1,
-  "url": "https://x.com/kimmonismus/status/2132966475241762938"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132966463267041633",
-  "at": "2026-12-15T22:30:08.000Z",
-  "text": "2/ Without a green screen, someone traces the subject by hand, frame by frame. That's rotoscoping, and on hair, fingers or motion blur it takes forever.\n\nA green screen solves part of that. But you need the room for it, even lighting, and cleanup whenever green light bounces onto",
-  "likes": 3,
-  "url": "https://x.com/kimmonismus/status/2132966463267041633"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132966451350995219",
-  "at": "2026-12-15T22:30:05.000Z",
-  "text": "1/ Pulling a clean matte out of video is one of the most tedious jobs in post.\n\n@ltx_io just launched Alpha Gen v2, part of the new LTX VFX capabilities, available through the API. You send a normal clip and get back a matte of the subject, without shooting on a green screen.\n\nI https://t.co/ypp7oNiXTX",
-  "likes": 42,
-  "url": "https://x.com/kimmonismus/status/2132966451350995219"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132946739241890248",
-  "at": "2026-12-15T21:11:45.000Z",
-  "text": "Do you know what it feels like? It’s like going a little bit crazy. We have evidence that the entire world is about to change, drastically. Forever. Yet 99% of humanity either doesn’t notice it or simply doesn’t want to hear about it. They keep thinking that \"AI\" just means",
-  "likes": 65,
-  "url": "https://x.com/kimmonismus/status/2132946739241890248"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132944820876226973",
-  "at": "2026-12-15T21:04:08.000Z",
-  "text": "Demis Hassabis said it again last week in a conversation at MIT: AI will be like the Industrial Revolution, but 10 times bigger and 10 times faster. And Jack Clark says 2027 will feel like \"10 times this year.\"\n\nI think many people still don't realize what that means, or what the https://t.co/91oYT07N9E https://t.co/Y0xMbfcLaC",
-  "likes": 541,
-  "url": "https://x.com/kimmonismus/status/2132944820876226973"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132930371247354009",
-  "at": "2026-12-15T20:06:43.000Z",
-  "text": "crazy is, that now everyone is saying the same thing. be it Demis Hassabis or Clarke: everyone is pointing to at least 10x next year",
-  "likes": 54,
-  "url": "https://x.com/kimmonismus/status/2132930371247354009"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132915288077406229",
-  "at": "2026-12-15T19:06:46.000Z",
-  "text": "2.2x above the trend. Yep 2027 is going to be insane https://t.co/R6rxd32Oa2 https://t.co/ZFKMVXbocv",
-  "likes": 1605,
-  "url": "https://x.com/kimmonismus/status/2132915288077406229"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132904498406322508",
-  "at": "2026-12-15T18:23:54.000Z",
-  "text": "Anthropic co-founder Jack Clark says 2027 will feel like \"10 times this year.\"\n\nAI is about to do to science and robotics what it did to coding, ushering in a new age of discovery driven by AI systems conducting frontier research.\n\nInteresting that Anthropic is now pointing to https://t.co/1T7uVST8uk",
-  "likes": 826,
-  "url": "https://x.com/kimmonismus/status/2132904498406322508"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132900057359741346",
-  "at": "2026-12-15T18:06:15.000Z",
-  "text": "First release of the day: Google DeepMind has launched Lyria 4, an AI music model that can turn a hummed melody into a full five-minute song.\n\nsounds really impressive https://t.co/SJEgz7kWzZ https://t.co/8KqNIagOrK",
-  "likes": 478,
-  "url": "https://x.com/kimmonismus/status/2132900057359741346"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132895730700521549",
-  "at": "2026-12-15T17:49:04.000Z",
-  "text": "Howie Liu sold Airtable three months ago. Now he's back at seed stage, with $60M from Benchmark, Thrive, Coatue, Greenoaks and YC.\n\n@howietl spun Hyperagent out before the sale to go all in on agents. With 2.0 you hire AI agents like employees, each in a specific role with a job https://t.co/1i0l0Ba8cQ",
-  "likes": 47,
-  "url": "https://x.com/kimmonismus/status/2132895730700521549"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132877898176463266",
-  "at": "2026-12-15T16:38:12.000Z",
-  "text": "btw: USA wont slow down at all: https://t.co/o4t0u4FhN6",
-  "likes": 80,
-  "url": "https://x.com/kimmonismus/status/2132877898176463266"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132876958040256902",
-  "at": "2026-12-15T16:34:28.000Z",
-  "text": "Finish president: \"within the next six months, we will get an AI catastrophe in one form or another. We just don't know what it's going to be.\" At this points its getting absurd that they dont even try to point at any positive effects of AI. https://t.co/00G4mbnksi",
-  "likes": 304,
-  "url": "https://x.com/kimmonismus/status/2132876958040256902"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132857523342643591",
-  "at": "2026-12-15T15:17:14.000Z",
-  "text": "Timing is one of the hardest things to control in AI video.\n\nYou can describe a scene in detail and still have little say over when things happen in it. PixVerse V7 launched today and lets you put timestamps in the prompt, down to a tenth of a second according to PixVerse.\n\nThis https://t.co/EKfgxJpBUR",
-  "likes": 62,
-  "url": "https://x.com/kimmonismus/status/2132857523342643591"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132849978376859730",
-  "at": "2026-12-15T14:47:15.000Z",
-  "text": "Source: https://t.co/HCG7tgpxBd",
-  "likes": 39,
-  "url": "https://x.com/kimmonismus/status/2132849978376859730"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132849928644784286",
-  "at": "2026-12-15T14:47:04.000Z",
-  "text": "New Anthropic report: If you want to see what recursive self-improvement looks like in practice, have a look at these numbers: Anthropic now has about 43,000 Claude agents running at any one time. It has 5,300 employees.\n\nIn October, those agents needed 3.8 hours to get through https://t.co/hyGQ6M67Gm",
-  "likes": 1629,
-  "url": "https://x.com/kimmonismus/status/2132849928644784286"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132843923899109870",
-  "at": "2026-12-15T14:23:12.000Z",
-  "text": "Sadly as a European, I dont have access. But hopefully soon. I just want Skydive to play WoW forever for me :(\n\nAnyways, clip is from here: https://t.co/vp64sQnrZb",
-  "likes": 21,
-  "url": "https://x.com/kimmonismus/status/2132843923899109870"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2132843795272093724",
-  "at": "2026-12-15T14:22:41.000Z",
-  "text": "This is exactly how I feel after seeing everything Skydive lets us do. I'm still blown away by what's possible now.\n\nThe way we use computers has changed forever. Literally. https://t.co/GVqokouCMz",
-  "likes": 322,
-  "url": "https://x.com/kimmonismus/status/2132843795272093724"
- },
- {
-  "handle": "arakharazian",
-  "id": "2132967279659041263",
-  "at": "2026-12-15T22:33:22.000Z",
-  "text": "Latest Ramp data: GPT-6.3 Astra reaches 9% of AI spend in its first three days, a strong but far from unprecedented debut and ranks about #11 among 2026 model releases.\n\nStill very early. AI spend is tracking for possible double-digit growth MoM in December. https://t.co/dlWF6JuY3X",
-  "likes": 92,
-  "url": "https://x.com/arakharazian/status/2132967279659041263"
- },
- {
-  "handle": "dwarkesh_sp",
-  "id": "2133245071764103468",
-  "at": "2026-12-16T16:57:13.000Z",
-  "text": "Not to mention AI researchers and lab executives themselves.\n\nI don't think you should expect them to be especially thoughtful about recursive self-improvement and superintelligence unless they have specifically thought about it a lot. \n\nWe shouldn't expect the day-in, day-out https://t.co/Pgo6YT1Wed",
-  "likes": 86,
-  "url": "https://x.com/dwarkesh_sp/status/2133245071764103468"
- },
- {
-  "handle": "dwarkesh_sp",
-  "id": "2133242201203425767",
-  "at": "2026-12-16T16:45:49.000Z",
-  "text": "Full post: https://t.co/IFnuMkttYh",
-  "likes": 11,
-  "url": "https://x.com/dwarkesh_sp/status/2133242201203425767"
- },
- {
-  "handle": "dwarkesh_sp",
-  "id": "2133241964183306327",
-  "at": "2026-12-16T16:44:52.000Z",
-  "text": "\"US Admiral William D. Leahy assured President Truman that the atomic bomb 'will never go off, and I speak as an expert in explosives.'\n\nBut the viability of a nuclear chain reaction was a question for physicists, not admirals, and the consequences of that physics were no less https://t.co/Pgo6YT1Wed",
-  "likes": 99,
-  "url": "https://x.com/dwarkesh_sp/status/2133241964183306327"
- },
- {
-  "handle": "dwarkesh_sp",
-  "id": "2133241293480542492",
-  "at": "2026-12-16T16:42:12.000Z",
-  "text": "A phenomenon we've seen in predictions made by mathematicians over the last few years:\n\nExperts in a field are often quite bad at understanding the true production function of progress in their domain, and anticipating how future AIs would fit into that production function.",
-  "likes": 350,
-  "url": "https://x.com/dwarkesh_sp/status/2133241293480542492"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133230873403138281",
-  "at": "2026-12-16T16:00:48.000Z",
-  "text": "Your coding agent's sandbox sits mostly idle.\n\nOpenAI Codex in its 4 CPU cloud sandbox spends 76% of its time waiting on the model and keeps 17% of its cores busy on average across a variety of coding tasks. OpenAI serves these on AMD and Intel CPUs. AMD performed better. https://t.co/pDsZlb7qaP",
-  "likes": 64,
-  "url": "https://x.com/SemiAnalysis_/status/2133230873403138281"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133064654058385863",
-  "at": "2026-12-16T05:00:18.000Z",
-  "text": "ARR exiting Q4 takes the biggest hit due to holidays.\n\nQ4 has 8 days off, and 6 of them fall in the 28 days that contribute to the ARR figure.\n\nHeadwinds:\n\n🟠 Q4 usage revenue: ~5%\n🟠 Dec 31 usage ARR: ~14%\n\nHolidays have a bigger impact when they’re squeezed into the final 28 https://t.co/bKeaq1oG4r",
-  "likes": 5,
-  "url": "https://x.com/SemiAnalysis_/status/2133064654058385863"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133064652837753045",
-  "at": "2026-12-16T05:00:18.000Z",
-  "text": "Anthropic’s S-1 defines run-rate revenue as the last 28 days of usage fees × 13, plus monthly subscriptions × 12.\n\nUsage in the final 28 days sets ARR.\n\nHolidays in the 28 day window:\n\n🟠 Q1: 0\n🟠 1 (Juneteenth)\n🟠 1 (Labor Day)\n🟠 Q4: 6 (Christmas Eve to Dec 31) (3/4) https://t.co/syObO5MToY",
-  "likes": 11,
-  "url": "https://x.com/SemiAnalysis_/status/2133064652837753045"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133064651394941030",
-  "at": "2026-12-16T05:00:17.000Z",
-  "text": "Assuming a holiday or weekend brings in half the revenue of a normal workday, if Q4's 8 days off were normal workdays, Q4 usage revenue would be ~5% higher. (2/4) https://t.co/lsuJ0fGO8E",
-  "likes": 6,
-  "url": "https://x.com/SemiAnalysis_/status/2133064651394941030"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133064649750843697",
-  "at": "2026-12-16T05:00:17.000Z",
-  "text": "Q4 has the fewest workdays of the year:\n\n🟠 Q1: 61\n🟠 Q2: 63\n🟠 Q3: 64\n🟠 Q4: 58\n\nQ4 loses 8 weekdays to Thanksgiving, Black Friday, Christmas Eve, Christmas and Dec 28 to 31. Q3 loses 2. (1/4)🧵 https://t.co/FUJODeIkLZ",
-  "likes": 63,
-  "url": "https://x.com/SemiAnalysis_/status/2133064649750843697"
- },
- {
-  "handle": "edzitron",
-  "id": "2133211778301767790",
-  "at": "2026-12-16T14:44:55.000Z",
-  "text": "https://t.co/8JIcu4i5NM https://t.co/WkNE48JdXL",
-  "likes": 261,
-  "url": "https://x.com/edzitron/status/2133211778301767790"
- },
- {
-  "handle": "edzitron",
-  "id": "2133199512571355272",
-  "at": "2026-12-16T13:56:11.000Z",
-  "text": "Cmon man https://t.co/47f44DM6nF",
-  "likes": 848,
-  "url": "https://x.com/edzitron/status/2133199512571355272"
- },
- {
-  "handle": "GavinSBaker",
-  "id": "2133192364982141297",
-  "at": "2026-12-16T13:27:47.000Z",
-  "text": "Lowest relative multiple for tech in the last 10 years.\n\nClose to an absolute trough multiple as well.\n\nToken spend broadly accelerating in December per early 3P data.\n\nGPU rental prices still going up. https://t.co/4tAyL8w6Jx",
-  "likes": 1832,
-  "url": "https://x.com/GavinSBaker/status/2133192364982141297"
- },
- {
-  "handle": "GavinSBaker",
-  "id": "2133183651131117806",
-  "at": "2026-12-16T12:53:09.000Z",
-  "text": "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026. https://t.co/sbbfV9sefT",
-  "likes": 827,
-  "url": "https://x.com/GavinSBaker/status/2133183651131117806"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133187846479499734",
-  "at": "2026-12-16T13:09:49.000Z",
-  "text": "How to stop AI hackers? A British company distracts them with games like Pong, Space Invaders, and Chess. https://t.co/h2q3WakHtp",
-  "likes": 2,
-  "url": "https://x.com/drorpoleg/status/2133187846479499734"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133034430784827855",
-  "at": "2026-12-16T03:00:12.000Z",
-  "text": "\"Nvidia will be ok because the US government needs it to be ok\".\n\nMeanwhile, Intel... https://t.co/jokNepBLwY",
-  "likes": 5,
-  "url": "https://x.com/drorpoleg/status/2133034430784827855"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133029318146056571",
-  "at": "2026-12-16T02:39:53.000Z",
-  "text": "Human vs. Artificial workers at Anthropic, by the hour: https://t.co/ocENaI9Nt5",
-  "likes": 4,
-  "url": "https://x.com/drorpoleg/status/2133029318146056571"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133028922468282745",
-  "at": "2026-12-16T02:38:19.000Z",
-  "text": "\"Our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. [most] agents now work in teams of 10 or more.\" https://t.co/zXGa28cOo4",
-  "likes": 2,
-  "url": "https://x.com/drorpoleg/status/2133028922468282745"
- },
- {
-  "handle": "kimmonismus",
   "id": "2133250276060705247",
   "at": "2026-12-16T17:17:54.000Z",
   "text": "Less than 10% of the people at this AI math company work on math.\n\nIt's @axiommathai, the team with the perfect Putnam score. When I posted about them in November, it was all about math. But since March they've also been building a software verification team, and today we got to https://t.co/XduenszVPS",
@@ -4798,5 +4510,293 @@
   "text": "Ill probably be at CES January next year! Let me know if you are there as well :) Looking forward to cool nerding with you about AGI, ASI and RSI &lt;3",
   "likes": 262,
   "url": "https://x.com/kimmonismus/status/2136819322211426565"
+ },
+ {
+  "handle": "dwarkesh_sp",
+  "id": "2137186566007120083",
+  "at": "2026-12-27T13:59:18.000Z",
+  "text": "I don’t know what people mean by this.\n\nWould you trust gpt 6 more than Elon Musk to start a hardware company and grow it to a trillion dollar valuation? \n\nA big part of the reason people underrate superintelligence is they don’t even seem to take the idea of human level AI https://t.co/m3Zs0LBR5k",
+  "likes": 1707,
+  "url": "https://x.com/dwarkesh_sp/status/2137186566007120083"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137337931564028404",
+  "at": "2026-12-28T00:00:47.000Z",
+  "text": "Meanwhile, Anthropic’s compute and infrastructure spending more than quadrupled from $4.4B in the first nine months of 2025 to $18.8B in the same period of 2026.\nThat’s the paradox of AI development today.\nIt’s getting cheaper to catch up and more expensive to stay ahead.\nMore on https://t.co/MyFPUcdxGG",
+  "likes": 46,
+  "url": "https://x.com/SemiAnalysis_/status/2137337931564028404"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137337930175610990",
+  "at": "2026-12-28T00:00:47.000Z",
+  "text": "To some extent, it already is.\nIn April 2025 it took a 235B parameter model to score 80 on a graduate-level science test. By March 2026 a 9B model did it. The same performance from a model 26 times smaller, in less than a year. (4/5) https://t.co/iE0vMjNKbP",
+  "likes": 41,
+  "url": "https://x.com/SemiAnalysis_/status/2137337930175610990"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137337928653115699",
+  "at": "2026-12-28T00:00:46.000Z",
+  "text": "Yet even at this pace, the Big Four accounted for just 31 of the 228 models released this quarter.\n\nSo where did the other 197 come from?\n\nIn total, 88 companies released an AI model in Q4, including Cloudflare and Canva. Many are developing smaller, specialized models for their https://t.co/qTnr9f5e56",
+  "likes": 30,
+  "url": "https://x.com/SemiAnalysis_/status/2137337928653115699"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137337927294161164",
+  "at": "2026-12-28T00:00:46.000Z",
+  "text": "Take the four largest AI labs. OpenAI, Anthropic, Google and xAI released 26 flagship models in 2026, that’s a new flagship model from one of the four labs roughly every two weeks. Anthropic released Claude Fable 5 on June 9, OpenAI released GPT-6 on September 3 and Google https://t.co/iHK06RbK8v",
+  "likes": 34,
+  "url": "https://x.com/SemiAnalysis_/status/2137337927294161164"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137337925952024709",
+  "at": "2026-12-28T00:00:46.000Z",
+  "text": "Q4 2026 was a record quarter for AI models. The pace of model releases has now nearly doubled for two consecutive quarters, from 61 in Q2 to 118 in Q3 and 228 in Q4. That is about three new models a day. To put that into perspective, we are on track to see as many model releases https://t.co/NM5qKvoHPR",
+  "likes": 413,
+  "url": "https://x.com/SemiAnalysis_/status/2137337925952024709"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137217103874662897",
+  "at": "2026-12-27T16:00:39.000Z",
+  "text": "@JordanNanos @AbhilashJain17 Watch Now: https://t.co/tghqF2U8jd",
+  "likes": 5,
+  "url": "https://x.com/SemiAnalysis_/status/2137217103874662897"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2137217102700237043",
+  "at": "2026-12-27T16:00:39.000Z",
+  "text": "What is the new bottleneck for AI?\n\n\"And then it became, okay, what's demand, and how's everyone gonna pay for it?\"\n\nNick on how the questions changed after June. With Jordan (@JordanNanos), Clara and Abhilash (@AbhilashJain17) on the Year-End Special. https://t.co/rcB5o5TPef",
+  "likes": 85,
+  "url": "https://x.com/SemiAnalysis_/status/2137217102700237043"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2137425670942941273",
+  "at": "2026-12-28T05:49:26.000Z",
+  "text": "https://t.co/COc6HaIFAk https://t.co/GWyK4Kg4gI",
+  "likes": 242,
+  "url": "https://x.com/edzitron/status/2137425670942941273"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2137376873793650708",
+  "at": "2026-12-28T02:35:31.000Z",
+  "text": "Honestly surprised we don’t have one person who’s like “Megaspeed did nothing wrong” https://t.co/Zql02n5Cfm",
+  "likes": 383,
+  "url": "https://x.com/edzitron/status/2137376873793650708"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2137349847506354291",
+  "at": "2026-12-28T00:48:08.000Z",
+  "text": "https://t.co/7o3xaD6aFf https://t.co/ya9Jdc8jNZ",
+  "likes": 1636,
+  "url": "https://x.com/edzitron/status/2137349847506354291"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2137291223937491270",
+  "at": "2026-12-27T20:55:11.000Z",
+  "text": "Who cares https://t.co/4vziELVf2E",
+  "likes": 916,
+  "url": "https://x.com/edzitron/status/2137291223937491270"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2137282870800748622",
+  "at": "2026-12-27T20:21:59.000Z",
+  "text": "[spends $300bn in capex] hmm should I have done this https://t.co/WBPOghzMma",
+  "likes": 1659,
+  "url": "https://x.com/edzitron/status/2137282870800748622"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2137213756405170549",
+  "at": "2026-12-27T15:47:21.000Z",
+  "text": "Just memorializing as certain to be deleted https://t.co/zEN58T86O8",
+  "likes": 164,
+  "url": "https://x.com/GavinSBaker/status/2137213756405170549"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2137213338375598148",
+  "at": "2026-12-27T15:45:42.000Z",
+  "text": "‼️‼️‼️ https://t.co/MkLn87NIJU",
+  "likes": 164,
+  "url": "https://x.com/GavinSBaker/status/2137213338375598148"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2137212232857711102",
+  "at": "2026-12-27T15:41:18.000Z",
+  "text": "Maybe the single most important lesson of history. Especially recent history. https://t.co/lPFtloJkzM",
+  "likes": 1147,
+  "url": "https://x.com/GavinSBaker/status/2137212232857711102"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2137532961524203614",
+  "at": "2026-12-28T12:55:46.000Z",
+  "text": "AI is smart enough to know that the best way to manage humans is to make them feel like they’re in charge.",
+  "likes": 8,
+  "url": "https://x.com/drorpoleg/status/2137532961524203614"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2137242169664479455",
+  "at": "2026-12-27T17:40:15.000Z",
+  "text": "One way AI is killing entry-level jobs: Companies are \"defending\" themselves against over-polished applicants by hiring fewer candidates more slowly, relying on manual, in-person methods. https://t.co/i0QxSmpWWx",
+  "likes": 4,
+  "url": "https://x.com/drorpoleg/status/2137242169664479455"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137577607881179470",
+  "at": "2026-12-28T15:53:10.000Z",
+  "text": "Some researchers are already switching from Anthropic to competing AI providers, including some of its strongest potential allies on AI safety. \n\nThe backlash comes as Claude Opus 5.6’s new safety restrictions block a much broader range of research tasks than expected. This will https://t.co/LiBE0qT4yD https://t.co/VVJXPuyclk",
+  "likes": 435,
+  "url": "https://x.com/kimmonismus/status/2137577607881179470"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137558874270146911",
+  "at": "2026-12-28T14:38:44.000Z",
+  "text": "This is what my Reddit feed looks like today after @AnthropicAI’s spyware incident.\n\nThis might be their PR Armageddon. I’ve never seen backlash like this before. https://t.co/jFt7I4IlQC",
+  "likes": 969,
+  "url": "https://x.com/kimmonismus/status/2137558874270146911"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137538132966777331",
+  "at": "2026-12-28T13:16:19.000Z",
+  "text": "https://t.co/p7zvA8GXmE",
+  "likes": 12,
+  "url": "https://x.com/kimmonismus/status/2137538132966777331"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137530287311712546",
+  "at": "2026-12-28T12:45:08.000Z",
+  "text": "@thsottiaux any plans how long you are going to reset? would help for my planning :)) &lt;3 and thanks",
+  "likes": 112,
+  "url": "https://x.com/kimmonismus/status/2137530287311712546"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137530253589250176",
+  "at": "2026-12-28T12:45:00.000Z",
+  "text": "I have no equity in the company, nor any other connection to Nous Research. But precisely for that reason, it is important for me to say: they are doing outstanding work and are currently at the forefront of defending free, open software. And I am happy to support that.\n\nSupport https://t.co/7lYbn38cOL",
+  "likes": 877,
+  "url": "https://x.com/kimmonismus/status/2137530253589250176"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137510461541077284",
+  "at": "2026-12-28T11:26:21.000Z",
+  "text": "Going to write more in depth today in my newsletter about this https://t.co/rhX1KI3lwV",
+  "likes": 19,
+  "url": "https://x.com/kimmonismus/status/2137510461541077284"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137501980746502285",
+  "at": "2026-12-28T10:52:39.000Z",
+  "text": "Our best leaker has spoken: grok model will perform at the level of Gemini 4 neon, just short of 6.3 astra. \n\nI guess Google is going to rush an update for neon soon as well :)) gonna be an interesting day! https://t.co/IYAvbuMHFn",
+  "likes": 3455,
+  "url": "https://x.com/kimmonismus/status/2137501980746502285"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137496280930926939",
+  "at": "2026-12-28T10:30:00.000Z",
+  "text": "Looks like one of the first Grok models is about the be released. Vague hinting, but when it even comes from Elon id say its pretty save to expect the release. https://t.co/ZsrAgGRI0x",
+  "likes": 446,
+  "url": "https://x.com/kimmonismus/status/2137496280930926939"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137487470467973149",
+  "at": "2026-12-28T09:55:00.000Z",
+  "text": "Codex got another reset, live for me! I assume this keeps going until December 31. But ill gladly be wrong and they conintune into January :) https://t.co/1ATWMVCS2O",
+  "likes": 1327,
+  "url": "https://x.com/kimmonismus/status/2137487470467973149"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137470332755927246",
+  "at": "2026-12-28T08:46:54.000Z",
+  "text": "This is what they copied from you: \n\nhttps://t.co/KWfbchmV43",
+  "likes": 111,
+  "url": "https://x.com/kimmonismus/status/2137470332755927246"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137468488323064088",
+  "at": "2026-12-28T08:39:34.000Z",
+  "text": "Hold on, did Anthropic really put spyware on our computers and just admitted that? \n\nWhat the frick?! What the double frick?! https://t.co/Sl2Zwc5uE6",
+  "likes": 3793,
+  "url": "https://x.com/kimmonismus/status/2137468488323064088"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137314751441203656",
+  "at": "2026-12-27T22:28:40.000Z",
+  "text": "Trump says he won’t sign the bill restricting China’s access to advanced AI chips but will allow it to become law.\n\nThe White House reportedly warned lawmakers that the legislation could make a Chinese invasion of Taiwan “inevitable” and trigger World War III, according to Axios. https://t.co/2Q4I81nFqD https://t.co/6RncadiaWB",
+  "likes": 214,
+  "url": "https://x.com/kimmonismus/status/2137314751441203656"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137287634267537917",
+  "at": "2026-12-27T20:40:55.000Z",
+  "text": "its crazy how the mood against anthropic doesn't seem to calm down. my for you feed is for days now full with anti anthropic posts.\n\nBut yeah, unless they dont fully open their models for research i hope people dont give up.",
+  "likes": 1956,
+  "url": "https://x.com/kimmonismus/status/2137287634267537917"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137249482727112903",
+  "at": "2026-12-27T18:09:19.000Z",
+  "text": "Satya Nadella says he sometimes wonders whether AI will actually leave people better off.\n\nI think the important thing to understand here is that *we are not passive objects of history.* We are active subjects shaping it. We should never forget that.\n\nWhether AI will lead to a https://t.co/6Am0gCn418 https://t.co/DjWmkXdiLQ",
+  "likes": 529,
+  "url": "https://x.com/kimmonismus/status/2137249482727112903"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137228215542559110",
+  "at": "2026-12-27T16:44:49.000Z",
+  "text": "xQc vibe codes a virtual studio office building for the AI agents working on his games\n\nThere’s no question: with this, \"vibe coding\" and agentic AI have reached the general public. https://t.co/ZcpscXPoc4",
+  "likes": 956,
+  "url": "https://x.com/kimmonismus/status/2137228215542559110"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137209947532480683",
+  "at": "2026-12-27T15:32:13.000Z",
+  "text": "Looks like GPT-6.3 Sol is pretty close. Wouldn't be surprised as the last big release before end of year. 6.3 Astra still my main driver. Would really love to see a 6.3 Sol that is better for my weekly rates. https://t.co/azKtCKAx1Z",
+  "likes": 1234,
+  "url": "https://x.com/kimmonismus/status/2137209947532480683"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137201873161797908",
+  "at": "2026-12-27T15:00:08.000Z",
+  "text": "An AI agent checks 1,000+ creators wearing Gymshark every week and rejects over 800.\n\nIt's called Archie, from @app_archive, and those are the company's own numbers. About 80 come out ready to recruit, another 180 or so get flagged for a closer look.\n\nSomeone usually does this by https://t.co/6yDgDSeiHl https://t.co/TVRO82hd0M",
+  "likes": 63,
+  "url": "https://x.com/kimmonismus/status/2137201873161797908"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2137185587866087750",
+  "at": "2026-12-27T13:55:25.000Z",
+  "text": "I get so much done thanks to the daily codex reset. i love it. Hope it continues a few more day or even until end of year",
+  "likes": 1903,
+  "url": "https://x.com/kimmonismus/status/2137185587866087750"
  }
 ]

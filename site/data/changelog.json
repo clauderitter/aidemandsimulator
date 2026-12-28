@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-28",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "accepted",
+  "target": "scenario:rampconc",
+  "old": "updated",
+  "new": "updated",
+  "reason": "Same authors, fresher primary data (adoption through Nov 2026, tokenomics week ending 18 Dec 2026) that sharpen rather than change the scenario's thesis: spend flat at +0.6% against volume +10.4%, blended price $0.40/M, and top-1% spend per employee down from $10,146.11 to $9,656.30."
+ },
+ {
+  "date": "2026-12-28",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "rejected",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": 9,
+  "reason": "A realised quarter-zero price decline of this size is trend deflation the baseline already carries, and feedback_evidence is not the rule for adding a price shock event."
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "accepted",
+  "target": "k_oth",
+  "old": 0.1,
+  "new": 0.08,
+  "reason": "Accepted as a downward move on the segment-growth leg of the rule — Ramp's panel shows bounded business token spend up only 0.6% month over month against the ~1.3x a year the current gain implies — but trimmed to 0.08 because the flatness is largely price-driven (volume +10.4%) and rests on a single holiday-period month. Rule feedback_evidence; “The latest complete week compared with the same week last month, from Ramp AI Token Spend Management. Total token spending rose 0.6%. Total ”",
+  "source": "https://ramp.com/data/ai-index"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "https://ramp.com/data/ai-index",
+  "kind": "accepted",
+  "target": "gauge:token_index",
+  "old": "$0.43/M tok",
+  "new": "$0.40/M tok",
+  "reason": "Same Ramp blended OpenAI+Anthropic price per million tokens as the current tile, refreshed one week to the week ending 18 Dec 2026 ($0.40, -12.1% month over month)."
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-28).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +26%",
+  "new": "+44% vs +26%",
+  "reason": "Observed from source (2026-12-28).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "355bp",
+  "new": "353bp",
+  "reason": "Observed from source (2026-12-24).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
   "date": "2026-12-27",
   "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "kind": "accepted",
@@ -3539,68 +3602,5 @@
   "new": "7.8%",
   "reason": "Observed from source (2026-11-17).",
   "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "19.3",
-  "new": "22.9",
-  "reason": "Observed from source (2026-11-16).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "323bp",
-  "new": "334bp",
-  "reason": "Observed from source (2026-11-16).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-13).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.10%",
-  "new": "5.15%",
-  "reason": "Observed from source (2026-11-13).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-16",
-  "source": "https://stratechery.com/2026/obituaries/",
-  "kind": "rejected",
-  "target": "fin",
-  "old": null,
-  "new": 1.7,
-  "reason": "Thompson's three-stage funding narrative (cash flow, then debt, now equity) is qualitative and arguably cuts both ways — equity-funded builds carry no refinancing cliff — so it does not establish that the build pace now flexes more sharply with market conditions than the quantified 70%-debt basis already recorded."
- },
- {
-  "date": "2026-11-16",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-16).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-16",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +22%",
-  "new": "+44% vs +23%",
-  "reason": "Observed from source (2026-11-16).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
  }
 ]

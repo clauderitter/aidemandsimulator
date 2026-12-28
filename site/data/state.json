@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T14:03:00.142Z",
+ "generated_at": "2026-12-28T17:08:07.592Z",
  "quarter0": "2026Q4",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -249,14 +249,14 @@
    "short": "Assumption; quant P&L-to-token feedback is asserted by Cattani, not measured."
   },
   "k_oth": {
-   "value": 0.1,
+   "value": 0.08,
    "label": "Everything-else loop gain",
    "hidden": false,
    "basis": "Not directly measurable. Direction is documented: AI took 70–80% of 2026 venture funding and Nvidia estimates ~70% of AI venture dollars go to compute (PitchBook, Aug 2026); coding startups spend 40–70¢ of each revenue dollar on inference (Cursor estimates); OpenAI plans ~$19B of 2026 R&D compute and Anthropic over $1B on RL environments (The Information via Epoch).",
-   "as_of": "2026-10-14",
-   "type": "estimate",
-   "source": "https://ramp.com/data/ai-index-oct-2026",
-   "updated": "2026-10-15",
+   "as_of": "2026-12-18",
+   "type": "reported",
+   "source": "https://ramp.com/data/ai-index",
+   "updated": "2026-12-28",
    "rule": "",
    "short": "Assumption: bounded work has little feedback from spend to revenue."
   },
@@ -862,7 +862,7 @@
     "checks": [
      "ok: 2027Q4 $951B vs $600–1500B"
     ],
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    }
   },
   {
@@ -909,7 +909,7 @@
     "checks": [
      "ok: growth 2026Q4→2027Q4 ×5.2 vs ×4–8"
     ],
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    }
   },
   {
@@ -1231,7 +1231,7 @@
      "ok: 2027Q4 $264B vs $225–340B",
      "ok: 2028Q4 $471B vs $395–675B"
     ],
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    }
   },
   {
@@ -1336,17 +1336,17 @@
   {
    "id": "rampconc",
    "camp": "bear",
-   "name": "Concentrated customer base, human-paced usage",
+   "name": "Concentrated customer base, human-paced usage - now spend has gone flat",
    "who": "Ara Kharazian and Ryan Stevens, Ramp Economics Lab",
-   "when": "9 Dec 2026 (prior reads 30 Nov, 19 Nov, 2 Nov, 27 Oct, 14 Oct, 2 Sep 2026)",
-   "thesis": "Demand is concentrated, human-paced and decelerating as firms mature: 80% of OpenAI and Anthropic enterprise revenue comes from 1% of customers, token usage follows the workweek, and Ramp's 9 Dec cut shows a typical firm's AI spend growth falling from about 23% a month in year one to 6.8% a month by month eighteen, with November panel spend up just 0.6% and the two leading labs diverging (OpenAI -6.2%, Anthropic +5.5%). Open-source models are not the escape valve - 1% of business spend, excluding self-hosted - they are a price cap, while spend on frontier models still triples over a firm's first two years. The implication is that aggregate growth is an adoption-cohort effect that fades as the installed base matures.",
-   "src": "https://x.com/arakharazian/status/2130696186558570524",
+   "when": "28 Dec 2026 refresh (data through Nov 2026; tokenomics week ending 18 Dec 2026; prior reads 9 Dec, 30 Nov, 19 Nov, 2 Nov, 27 Oct, 14 Oct, 2 Sep 2026)",
+   "thesis": "Demand is concentrated, human-paced and now flat in dollars: 80% of OpenAI and Anthropic enterprise revenue comes from 1% of customers, and in the month to 18 Dec Ramp's 100,000+ firm panel shows total token spend up only 0.6% while token volume rose 10.4% and the blended frontier price fell to $0.40 per million tokens from $0.45. Adoption keeps broadening (57.8% of US businesses, +1.0pp MoM) but the biggest spenders are trimming: top-1% median AI spend per employee fell from $10,146.11 to $9,656.30 and the median firm from $16.22 to $16.10. Enterprise revenue growth is becoming a price story rather than a usage story, so the everything-else loop barely feeds back.",
+   "src": "https://ramp.com/data/ai-index",
    "p": {
     "rho": 0.78,
     "betaX": 1.35,
-    "k_oth": 0.09,
-    "orgX": 0.95,
-    "subst": 12
+    "k_oth": 0.07,
+    "orgX": 0.9,
+    "subst": 14
    },
    "e": [
     {
@@ -1366,7 +1366,7 @@
     }
    ],
    "status": "active",
-   "updated": "2026-12-09",
+   "updated": "2026-12-28",
    "added": "2026-09-03",
    "core": false
   },
@@ -1583,9 +1583,9 @@
    "value": "60%",
    "sub": "frontier revenue 149.8 ÷ (14.3 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-28",
    "auto": true,
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "fms_tailrisk",
@@ -1687,12 +1687,12 @@
   {
    "id": "token_index",
    "label": "Effective price per million tokens",
-   "value": "$0.43/M tok",
-   "sub": "Ramp AI Index tokenomics: blended OpenAI+Anthropic price per million tokens $0.43 in week ending Dec 11, roughly flat (+1.0%) vs a month earlier - the first pause after a year-long slide; OpenAI $0.36",
+   "value": "$0.40/M tok",
+   "sub": "Ramp AI Index tokenomics table (week ending 18 Dec 2026 vs week ending 20 Nov 2026) shows blended price per million tokens for OpenAI & Anthropic at $0.40, down from $0.45 (-12.1%); OpenAI alone $0.29",
    "src": "https://ramp.com/data/ai-index",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-18",
    "auto": false,
-   "updated": "2026-12-18",
+   "updated": "2026-12-28",
    "cadence_days": 21
   },
   {
@@ -1730,12 +1730,12 @@
   {
    "id": "hy_oas",
    "label": "US high-yield credit spread",
-   "value": "355bp",
-   "sub": "23 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 96bp",
+   "value": "353bp",
+   "sub": "24 Dec 2026 · ICE BofA US high-yield spread (FRED); investment grade 96bp",
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "auto": true,
-   "updated": "2026-12-25"
+   "updated": "2026-12-28"
   },
   {
    "id": "vc_h1",
@@ -1764,9 +1764,9 @@
    "value": "+44% vs +26%",
    "sub": "per quarter: observed (Epoch sum, 2025Q4 → now, ×4.3 a year) vs the model’s quarter-zero growth (×2.5 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-28",
    "auto": true,
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   }
  ],
  "frozen": [],
@@ -1908,9 +1908,16 @@
     "gObs": 0.3675,
     "gMod": 0.2227,
     "gap": 0.1448
+   },
+   {
+    "week": "2026-W53",
+    "date": "2026-12-28",
+    "gObs": 0.3675,
+    "gMod": 0.2288,
+    "gap": 0.1387
    }
   ],
-  "weeks_at_gap": 17,
+  "weeks_at_gap": 18,
   "fast_lane": false,
   "util0": 0.599
  }

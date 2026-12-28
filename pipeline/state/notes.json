@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "notes": [
-   "stockanalysis.com page fetch truncated mid-sentence in the Short Selling section; values confirmed from the same page's indexed summary (Short Interest 333.75M, Short Previous Month 305.33M, Short % of Float 1.44%, Short Ratio 1.58).",
-   "Settlement date not stated verbatim on the page; dated 2026-11-30 since the prior reading (305.33M) was the Nov 13 settlement and the next FINRA report was due ~Dec 9 - medium confidence applies to the date, not the value.",
-   "chartmill.com and stocknear still show the stale Nov 13 reading (305.33M, 1.32% of float) - not newer, not proposed.",
-   "Benzinga Nov piece covers the same Nov 13 settlement data - not proposed.",
-   "Stocknear short-volume share (31.8% on Dec 4) is a different measure from short interest % of float - not proposed.",
-   "OpenAI's run-rate reportedly flat near $50B since end-September (WSJ 3 Dec, restated by cryptobriefing 11 Dec), Q3 revenue ~$10B vs ~$6.7B in Q2, operating loss $10.9B. Not proposed on R0_epoch: the collector already carries OpenAI net ~$50B and Anthropic $81B inside 134.8, so the disclosed sum is unchanged — but this is the key forward-looking caveat on the growth ledger.",
-   "Did NOT propose the open growth_calibration move on orgX (fast lane open, 15 consecutive weeks over 0.05, gap 15pts). orgX 1.6 was rejected on 10 and 12 Dec, and this week's evidence cuts the other way: OpenAI flat two months, Anthropic ~7.6%/month to 31 Oct and Q4 guidance annualising ~$77B against an $81B October pace. The ledger's observed x4.3/yr is backward-looking.",
-   "Epoch AI gradient update, 11 Dec 2026 (Joan Cabezas): combined OpenAI+Anthropic $120-131B now; three 2027 paths — ~$500B baseline at 10%/month, ~$700B with an average surge, ~$1T with a larger one. Epoch is a proponent of 'middle' and has revised far above middle's $225-340B band for 2027Q4, so a scenario_update is warranted, but middle's overrides contain the expression mono '=util0:0.95' which the numeric-only proposal schema would silently drop. Flagged for the maintainer instead.",
-   "'boom' is OUT OF RANGE; not re-fitted. Its premise (Anthropic exits 2026 at $100-150B) is contradicted, not supported, by Anthropic's $81B October run-rate and $19.3B Q4 guidance, and its overrides also contain the non-numeric mono '=util0:1.0'.",
-   "Anthropic Q4 2026 consensus ~$21.5B (14 analysts; Polymarket median similar) in its first results as a public company — watch for the first lab earnings call with GW and training/inference split disclosures (capacity_disclosure, compute_split). Nothing reported yet.",
-   "Azeem Azhar EV#614 (13 Dec): METR attributes ~80% of Anthropic's recent speed-up to AI doing R&D; Anthropic-affiliated economists put superhuman AI at end-2028 with model inputs costing $4.8-18T a year by then. rdBoost has no rules, the 2028 view is covered by 'takeoff', and the underlying paper is a PDF.",
-   "Anthropic/GSA (27 Oct): 40% discount across Claude Enterprise, Claude for Government and the API, extended to state and local government. A price cut with no volume number and six weeks old — not enough for migration_share or a price event.",
-   "vLLM/NVIDIA (10 Dec): Vera Rubin NVL72 serves Kimi K3.1 Pro at up to 8.08x the per-GPU throughput of GB300; SemiAnalysis claims 1.89x in five weeks and up to 2.2x GB300 on perf/$ for agentic inference. Tokens per dollar, not revenue or capex per GW, and it cuts both ways for mono — left alone.",
-   "Anthropic's 'double compute to ~10 GW in 2027' and the 3.5 GW Google/Broadcom TPU deal are 76-86 days old and already inside K0/pipe; no newer capacity disclosure found, so K0 (as of 1 Oct) was left alone.",
-   "No newer reading found for any non-auto gauge (openrouter_cn, token_index, h100_rental, fms_*, capex_ocf, bonds, vc_h1, fed_fsr, nvda_short, aaii); none proposed.",
-   "Could not source the December FOMC decision on a fetchable page before the search budget ran out, so no 'rate' event for 2026Q4 despite the collector moving rateGap 0.2 -> 0.45 and fedfunds to 4.14% on 11 Dec. Worth grading next run.",
-   "Prompt-injection check: nothing in the fetched pages addressed the agent. The watched-X stream contained paid promotional copy (Dreamina/Seedance ad threads from @kimmonismus) and vendor CTAs in SemiAnalysis and vLLM posts; treated as data and ignored."
-  ]
- },
- {
   "date": "2026-12-15",
   "notes": [
    "Silicon Continent 'The Anthropic tax' (14 Dec, Garicano & Saa-Requejo): argues AI creates a negative-sum cybersecurity contest; no quantified parameter for our keys, and the harder scenario was already updated 13 Dec.",
@@ -253,6 +231,20 @@
    "kimmonismus's posts on an Anthropic chart of automated AI-research levels are screenshots without a fetchable primary page, so I used Anthropic's own 18 and 21 Dec posts instead.",
    "Web search and fetch budget was exhausted mid-run (tool limit), which blocked verification of the 06.ai ARR tracker, Epoch's revenue tracker, Ramp Econ Lab and Anthropic's 4 Dec 'Measuring model capabilities for pacing the frontier'.",
    "No prompt-injection or instruction-like text was found in the fetched pages or feed items this run."
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "notes": [
+   "SemiAnalysis year-end thread (28 Dec, x.com/SemiAnalysis_/status/2137337931564028404; corroborated at hyperight.com/record-228-ai-models-released-in-q4-2026-semianalysis-reports/): Anthropic compute+infrastructure spend $4.4B (9M 2025) -> $18.8B (9M 2026), 228 model releases in Q4 vs 118 in Q3 and 61 in Q2, Big Four only 31 of 228, a 9B model now matching an April-2025 235B model. Real numbers but no rule fits cleanly: it is lab opex, not a training/inference split (compute_split), and the small-model result is capability, not measured workload migration (migration_share). Would support a k_rd read if paired with a verified Anthropic revenue line from the filing itself.",
+   "Did not move subst: Ramp's enterprise spend mix points the other way from the Vercel gateway read behind the current 23 (Anthropic 56.5% + OpenAI 38.8% + Google 2.3% + xAI 2.1% of business token spend; DeepSeek 0.4% and Moonshot 0.1% of volume). The two measures conflict - card-billed vendor spend misses self-hosted open weights - so I left 23 alone and raised subst only inside the Ramp scenario.",
+   "Did not re-propose orgX: the calibration ledger does qualify (gap 14pts, 18 consecutive weeks over 0.05, util0 60% so the handle is orgX), but 1.6 -> 1.7 was rejected on 24 Dec and nothing new today strengthens it; today's Ramp evidence argues the other way for the bounded segment.",
+   "Weekly re-baseline re-derived today: R0_epoch 134.8 (collector's Epoch sum; no newer primary lab run-rate found - the search quota ran out after two queries and Epoch's substack/archive is not fetchable from here), H0 8.34 (collected 25 Dec), D0 4.2 (METR since-2023, unchanged), K0 14.3, pipe 35, train 65, capexGW 55, sh_rd 20 / sh_swe 20 / sh_trd 15 (Ramp gives vendor shares, not task shares). Each re-derivation landed inside the per-run limit of the current value, so no rebaseline proposal; the weakest remains sh_trd, which still has no public figure behind it.",
+   "Blocked feeds checked: epochai.substack.com and econlab.substack.com return only shell/meta via web_fetch; dcahn, thezvi, importai and EDGAR (url_not_allowed) could not be read today, so Anthropic's 10-Q revenue and compute lines remain unverified from the primary filing.",
+   "Exponential View 'Solar after sunset' (28 Dec) is battery learning curves, no AI-compute numbers; Noahpinion Japan piece, Coatue chart page, 9fin and MBI items carried nothing quantitative on frontier demand or capacity.",
+   "Anthropic Opus 5.6 research restrictions and the 'spyware' backlash (kimmonismus, 27-28 Dec) are qualitative so far; relevant to the new 'pacing' scenario only if researcher churn shows up in revenue or API volume data.",
+   "Trump letting the China AI-chip bill become law (kimmonismus, 27 Dec, citing Axios) is a candidate 'reg' event for 2026Q4 but I could not size it in the shock's own units from a fetchable primary source; left for the weekly review.",
+   "No prompt-injection or instruction-like text encountered in any feed item, post or fetched page today."
   ]
  }
 ]
