@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-29",
+  "source": "https://tomtunguz.com/tokenmaxxing-local-first/",
+  "kind": "rejected",
+  "target": "subst",
+  "old": null,
+  "new": 26,
+  "reason": "One enthusiast's personal agent fleet, and a quote about pull requests rather than a token-spend split, is not a panel-grade basis for moving the economy-wide substitution input off the Vercel/OpenRouter gateway reading."
+ },
+ {
+  "date": "2026-12-29",
+  "source": "https://tomtunguz.com/tokenmaxxing-local-first/",
+  "kind": "accepted",
+  "target": "scenario:price",
+  "old": "updated",
+  "new": "updated",
+  "reason": "The scenario's named proponent restates his own commoditisation case with fresh production numbers (73% of tokens local over seven days, cloud tokens down 83% while merged PRs rose), which fits the existing migration channel rather than inventing a new one."
+ },
+ {
+  "date": "2026-12-29",
+  "source": "https://www.drorpoleg.com/charts/openrouter-china-models/",
+  "kind": "accepted",
+  "target": "gauge:openrouter_cn",
+  "old": "79%",
+  "new": "78%",
+  "reason": "Same measure, source and methodology as the current tile, four weeks fresher: Chinese-developer models at 78% of OpenRouter top-50 tokens in the week to 27 Dec 2026."
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-29).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +26%",
+  "new": "+44% vs +26%",
+  "reason": "Observed from source (2026-12-29).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "14.8",
+  "new": "15.4",
+  "reason": "Observed from source (2026-12-28).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-25).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.02%",
+  "new": "5.04%",
+  "reason": "Observed from source (2026-12-24).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-28",
   "source": "https://ramp.com/data/ai-index",
   "kind": "accepted",
@@ -3530,77 +3602,5 @@
   "new": "5.12%",
   "reason": "Observed from source (2026-11-16).",
   "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-17",
-  "source": "https://www.databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics",
-  "kind": "accepted",
-  "target": "watchlist",
-  "old": null,
-  "new": "https://developers.databricks.com/ai-index",
-  "reason": "The Databricks AI Index is a weekly-updated production-traffic panel across 10,000+ enterprises covering external provider traffic, an independent second source alongside the Vercel gateway for migration and price inputs, and the primary data behind posts the model already tracks."
- },
- {
-  "date": "2026-11-17",
-  "source": "https://x.com/edzitron/status/2122725063648559135",
-  "kind": "rejected",
-  "target": "scenario:contagion",
-  "old": null,
-  "new": "Zitron, 17 Nov 2026: Huang's resignation over the Megaspeed affair removes the funding channel - NVIDIA equity stakes were 27% of 2026 global VC - so the circle breaks earlier; shock cluster pulled from 2027Q4 to 2027Q2.",
-  "reason": "The evidence is a single X post whose quote supports only the 27%-of-VC sizing assertion, not the resignation, withdrawal of vendor financing, or the two-quarter pull-forward of the shock cluster that the update turns on."
- },
- {
-  "date": "2026-11-17",
-  "source": "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai/",
-  "kind": "accepted",
-  "target": "scenario:price",
-  "old": "updated",
-  "new": "updated",
-  "reason": "The scenario's named proponent has published a revision whose numbers are all in the source — a 90% cumulative Luna cut, GPT-6 Luna at $0.10/M, 81% of low-end and 47% of mid-tier volume, open-weight share stalled at 31% — which strengthens the price leg while justifying the lower substitution override."
- },
- {
-  "date": "2026-11-17",
-  "source": "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai/",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.5,
-  "reason": "The quoted sentence describes how Anthropic and OpenAI split token volume by price tier, not observed segment spend growth against the model's implied path, so it is share evidence rather than the growth calibration the rule requires."
- },
- {
-  "date": "2026-11-17",
-  "kind": "accepted",
-  "target": "subst",
-  "old": 30,
-  "new": 27,
-  "reason": "A second production-traffic panel (Databricks Unity Gateway, 10,000+ enterprises, weekly through 2 Nov, published 16 Nov) shows open-weight token share stalling at 31% exactly as frontier cheap tiers cut prices, which is direct and fresher evidence on the migration mechanism, so the substitution share edges down to 27 within the drift window. Rule migration_share; “Open-weight token share climbed every week from 7% in July to 33% in September, then stalled at 31% in the same week GPT-6 Luna & Sol cut pr”",
-  "source": "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai/"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +23%",
-  "new": "+44% vs +23%",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-17",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.5%",
-  "new": "7.8%",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
  }
 ]

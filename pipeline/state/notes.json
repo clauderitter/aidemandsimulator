@@ -246,5 +246,23 @@
    "Trump letting the China AI-chip bill become law (kimmonismus, 27 Dec, citing Axios) is a candidate 'reg' event for 2026Q4 but I could not size it in the shock's own units from a fetchable primary source; left for the weekly review.",
    "No prompt-injection or instruction-like text encountered in any feed item, post or fetched page today."
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "notes": [
+   "vc_h1: no newer YTD reading. Crunchbase's latest YTD/quarterly tally is still Q1-Q3 2026 at $679B (Q3 article, published 2026-10-05); the Q4/full-year 2026 report is not out yet.",
+   "vc_h1: Crunchbase's November 2026 monthly recap ($50B global venture funding in November, +18% y/y) is a monthly figure, not the same YTD measure, so not proposed.",
+   "vc_h1: KPMG Venture Pulse and PitchBook-NVCA Q3 2026 figures exist but are different sources/measures (e.g. US-only or different methodology), so not used as substitutes.",
+   "Tool budget: web_fetch (and later web_search) hit the server tool-use limit part-way through the run, so several leads below could not be verified to a quotable primary page and are left for the next run rather than proposed on an unverified quote.",
+   "Epoch AI, 'Large AI data centers reach 100 MW in a median of 2.5 years' (14 Dec 2026, median 31 months, range 4 months to ~5 years): would be the delivery_timeline source for lead, but lead was already set to 7 quarters as of 2026-12-14, the same day, so it is almost certainly already applied. Not re-proposed.",
+   "Epoch AI, 'Will Nvidia's Rubin accelerate the AI compute buildout?' (23 Dec 2026): ~200k Rubins in the first quarter on sale, ~1.8m H100e, ~5.7m H100e shipped in the quarter (+40% QoQ), and growth over the next year of >3x on paper but possibly ~2x if Rubin underperforms its specs. Supply-side and directionally relevant to pipe, but it is chips, not frontier-lab GW, so converting to GW would be my own derivation; noted, not proposed.",
+   "Epoch AI data insight (22 Dec 2026): sub-40B open-weight models match frontier capability an average of 11.2 months later on the ECI. Mechanism evidence for migration, but a capability lag, not a spend share, so used only as supporting context inside the price scenario thesis.",
+   "Ramp AI Index Nov 2026 letter (October data): AI spend +1.65% MoM, token spend +2.1% MoM for OpenAI and +0.5% for Anthropic, average price per million tokens -21% in a month, engineering-team spend 'stutters along'. Against the implied software steady growth of x5.1/yr this would argue k_swe down, but the data is October, the rampconc scenario was re-fit on newer (Nov/18-Dec) Ramp data on 28 Dec, and the aggregate ledger still shows observed growth running ahead of the model; not proposed to avoid double-counting one panel.",
+   "growth_calibration / orgX: ledger has been above 0.05 for 18 consecutive weeks (gap 14pts now, down from 26pts in W36), utilisation 60% so the handle is orgX. I did not propose a move: orgX was already raised on 21 Dec, the gap has stopped narrowing, and the freshest reported evidence points the other way (OpenAI's run-rate reported flat near $50B through November, Ramp's panel roughly flat), so a further +0.1 looks like chasing a trailing-year growth rate. Flagging for the weekly review rather than a mechanical move; I also could not verify a quotable primary page for the observed-growth side within the tool budget.",
+   "R0_epoch: the live reports I saw via search (OpenAI stalled near $50B, Anthropic ~$81B at 31 Oct) are consistent with the existing 134.8 sum and are not newer than the collector's 7 Nov as-of; no primary_report proposed.",
+   "Anthropic/Google/Broadcom ~3.5 GW TPU agreement resurfaced in search results but the filing dates to April 2026 - not new capacity_disclosure.",
+   "X feed: edzitron's CoreWeave debt post ($36.6bn vs Microsoft $31.1bn) is under 15 words and is a comparison, not evidence on build response to credit; kimmonismus 2027 predictions are not an attributable institutional view with two numbers; SemiAnalysis InferenceX MiniMax M4 post is model architecture (2.74T params, 66B active, 4x KV-cache cut), relevant to open-model economics but not a share or spend number.",
+   "No prompt-injection attempts noticed in the feeds, posts or fetched pages read today."
+  ]
  }
 ]
