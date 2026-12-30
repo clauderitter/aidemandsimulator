@@ -1,5 +1,95 @@
 [
  {
+  "date": "2026-12-30",
+  "source": "https://epoch.ai/data/ai-companies",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.7,
+  "reason": "The quote is only Epoch's dataset boilerplate and supports none of the growth arithmetic, and this calibration gap was already cashed in the 21 December step with a repeat rejected on 24 December."
+ },
+ {
+  "date": "2026-12-30",
+  "source": "https://ultrathink.ai/news/oracle-broadcom-15-7-billion-jalapeno-loan-reported",
+  "kind": "rejected",
+  "target": "fin",
+  "old": null,
+  "new": 1.75,
+  "reason": "The Oracle–Broadcom facility documents a new layer of vendor leverage, not how sharply the pace of building flexes with credit conditions — the same objection that sank the 9fin issuance tally and the TeraWulf spread, and vendor credit substituting for public markets arguably cuts the other way."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "accepted",
+  "target": "sh_swe",
+  "old": 20,
+  "new": 18,
+  "reason": "Anthropic's own December release is a first-party, fresher reading than the August basis and shows software work losing share inside the best-documented coding channel (56%→45% of Claude Code sessions, May–Oct 2026), which justifies the small 2-point trim the proposer limits himself to given sessions are not tokens. Rule usage_share; “The share of sessions related to fixing, building, or configuring software fell from 56% in May 2026 to 45% in October, while the share prod”",
+  "source": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+ },
+ {
+  "date": "2026-12-30",
+  "source": "https://finviz.com/stock?t=NVDA&ty=si&p=d",
+  "kind": "rejected",
+  "target": "gauge:nvda_short",
+  "old": null,
+  "new": 1.59,
+  "reason": "Gate: quote not found in source (match 0%)."
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-30).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +26%",
+  "new": "+44% vs +26%",
+  "reason": "Observed from source (2026-12-30).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "15.4",
+  "new": "15.6",
+  "reason": "Observed from source (2026-12-29).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "353bp",
+  "new": "351bp",
+  "reason": "Observed from source (2026-12-29).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-28).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.04%",
+  "new": "5.04%",
+  "reason": "Observed from source (2026-12-28).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-29",
   "source": "https://tomtunguz.com/tokenmaxxing-local-first/",
   "kind": "rejected",
@@ -3511,96 +3601,6 @@
   "old": "5.12%",
   "new": "5.10%",
   "reason": "Observed from source (2026-11-17).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-18",
-  "source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
-  "kind": "accepted",
-  "target": "watchlist",
-  "old": null,
-  "new": "https://metr.org/blog",
-  "reason": "METR is the only admissible source for the horizon and doubling-time parameters, and the linked post confirms the blog is where that series is published, so watching it replaces second-hand pickup with the primary feed."
- },
- {
-  "date": "2026-11-18",
-  "source": "https://fourweekmba.com/ai-open-weight-ai-hits-31-of-enterprise-tokens-deepseek-rises/",
-  "kind": "rejected",
-  "target": "subst",
-  "old": null,
-  "new": 25,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://fourweekmba.com/ai-open-weight-ai-hits-31-of-enterprise-token."
- },
- {
-  "date": "2026-11-18",
-  "source": "https://x.com/EpochAIResearch/status/2122762380463735010",
-  "kind": "accepted",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": "release 1",
-  "reason": "Epoch's own pre-launch testing puts GPT-6.2 Astra at ECI 174, level with Fable 5.2 and above the pre-Astra reasoning trend, which supports recording a frontier capability release of size 1 in the current quarter."
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +23%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.8%",
-  "new": "8.0%",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "22.9",
-  "new": "25.5",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "334bp",
-  "new": "343bp",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-16).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-18",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.15%",
-  "new": "5.12%",
-  "reason": "Observed from source (2026-11-16).",
   "source": "https://fred.stlouisfed.org/series/DGS10"
  }
 ]

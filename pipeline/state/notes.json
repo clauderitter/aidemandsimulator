@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "notes": [
-   "Silicon Continent 'The Anthropic tax' (14 Dec, Garicano & Saa-Requejo): argues AI creates a negative-sum cybersecurity contest; no quantified parameter for our keys, and the harder scenario was already updated 13 Dec.",
-   "Tunguz 'Watts in Store for 2027' (pub 4 Nov, modified 11 Dec): 38 GW US fleet earning ~$140B, 40% of GPU hours inference, $9.4B rising to $15.1B per inference GW. mono (as of 2026-11-04) and train (2026-11-09) were already set from this post; the modification carries no new numbers I could verify.",
-   "Gerstner via Tunguz: 43 GW online in 2027, 38 GW cumulative end-2026, 10-15 GW possibly slipping — US-wide capacity, not frontier-lab GW, so not a clean capacity_estimate for K0/pipe.",
-   "Silicon Data H100 index showed $3.20 (+3.2% 7D) in passing against the gauge's $3.18 on 2026-12-09, with no observation date on the listing; too small and too vaguely dated to propose.",
-   "Tunguz prediction #1 (security tokens overtake coding tokens, sourced to a paywalled Information piece) would be usage_share evidence if confirmed by data rather than forecast; not proposed.",
-   "edzitron posts on TeraWulf 11% bonds with Anthropic covering 2.4% of interest: potentially financing_evidence, but no primary filing or report located.",
-   "DeepSeek V4.1 benchmark jumps and local Opus-class models (via @kimmonismus): capability/migration relevant but sourced only to a hype account; no primary benchmark page checked.",
-   "Epoch AI data-centers hub and data-insights pages: fetch budget exhausted before I could read the underlying timeline insight, so the lead proposal cites Epoch's own X post text.",
-   "No prompt-injection attempts noticed in the fetched pages or posts; the Silicon Data blog embeds a 'Summarize with AI' link containing summarisation instructions aimed at a chatbot, which I ignored."
-  ]
- },
- {
   "date": "2026-12-16",
   "notes": [
    "aaii: no newer reading. aaii.com/sentimentsurvey (fetched 2026-12-15) still shows 'This week's results Week ending December 9, 2026' with Bullish 41.5% / Neutral 22.6% / Bearish 35.8% — identical to the current gauge value; next release due Thursday 2026-12-17.",
@@ -263,6 +249,22 @@
    "Anthropic/Google/Broadcom ~3.5 GW TPU agreement resurfaced in search results but the filing dates to April 2026 - not new capacity_disclosure.",
    "X feed: edzitron's CoreWeave debt post ($36.6bn vs Microsoft $31.1bn) is under 15 words and is a comparison, not evidence on build response to credit; kimmonismus 2027 predictions are not an attributable institutional view with two numbers; SemiAnalysis InferenceX MiniMax M4 post is model architecture (2.74T params, 66B active, 4x KV-cache cut), relevant to open-model economics but not a share or spend number.",
    "No prompt-injection attempts noticed in the feeds, posts or fetched pages read today."
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "notes": [
+   "aaii: AAII's own page still shows week ending 12/23/2026 as the latest result (41.5% bull / 33.2% bear, confirmed by MacroMicro's 2026-12-24 stats) - no newer reading; next release due Thu 2026-12-31.",
+   "nvda_short: stockanalysis.com/stocks/nvda/statistics/ fetched but the Short Selling Information block did not render in the retrieved text; used Finviz short-interest history for the same FINRA % of float measure (Dec 15, 2026 settlement).",
+   "Benzinga's Nov 30 settlement report (333.75M shares, 1.44% of float) matches the current gauge value, so it was not proposed as new.",
+   "Exponential View 'What to watch in the AI economy in 2027' (30 Dec, '$200 billion of AI spend') is paywalled after the subhead - no fetchable quote or numbers, so nothing proposed.",
+   "Epoch AI data centers explorer (updated 22/30 Dec): 101-102 sites, 16.7 GW IT power, 44% coverage - that is all AI data centres globally (Meta, Microsoft, Malaysian neoclouds included), not frontier-lab GW, so it does not map onto K0 or the history_K series without a lab-level split; left alone.",
+   "No new METR measurement found since the Claude Mythos Preview file behind H0/D0; METR's 5 Nov 2026 assessment is already encoded in the takeoff scenario.",
+   "Ed Zitron's 29-30 Dec posts on the Broadcom/Oracle circular financing and on Microsoft's ~2 GW are commentary without new numbers of his own, so no scenario_update to 'contagion'; the underlying filing evidence is proposed under fin instead.",
+   "Google DeepMind Gemini 4 code theft (weights neither confirmed nor denied): large news but not one of the gradeable shock types and no quantified demand or capacity effect yet.",
+   "Mustafa Suleyman's 15 predictions and Alexandr Wang's remarks: no quantitative token/compute figures and the four rotating scenario slots are full; not proposed.",
+   "subst left alone - a move to 26 was rejected on 29 Dec and nothing newer than the September Vercel gateway mix turned up.",
+   "No instructions aimed at the analyst appeared in feeds, posts or fetched pages; the X items carry unverified third-party claims (weight theft, Claude telemetry) which were treated as data only."
   ]
  }
 ]
