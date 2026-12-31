@@ -1,5 +1,104 @@
 [
  {
+  "date": "2026-12-31",
+  "source": "https://fractual.co/",
+  "kind": "accepted",
+  "target": "scenario:capacity_race",
+  "old": null,
+  "new": "added",
+  "reason": "Adds a named, dated and heavily quantified structural view not already on the board — Fractual's site-by-site count has the two labs' signed contracts (9.5 GW to 34 GW) nearly exhausting the world's 45 GW of 2028 additions while debt covers 64% of spending — binding on finance as well as fabs, unlike the physics scenario which explicitly says cash does not bind. Fractual research (the Libermans), 'The race for AI capacity in 2027 and 2028', v0.11, 2026-12-21."
+ },
+ {
+  "date": "2026-12-31",
+  "source": "",
+  "kind": "expired",
+  "target": "scenario:harder",
+  "old": "active",
+  "new": "retired",
+  "reason": "Retired to make room for “Capacity race - contracts outrun factories and lenders”: the least distinct structural scenario (closest path to its neighbours, 24%)."
+ },
+ {
+  "date": "2026-12-31",
+  "source": "https://zip.com/blog/enterprise-ai-spend-model-labs",
+  "kind": "rejected",
+  "target": "k_oth",
+  "old": null,
+  "new": 0.12,
+  "reason": "Zip's rising AI share of procurement dollars is adoption-side budget growth for the whole AI software category, not revenue returned per dollar of token spend and re-spent, and it would reverse the 28 December downward move made on Ramp's flat token-spend panel without better evidence about the feedback itself."
+ },
+ {
+  "date": "2026-12-31",
+  "source": "https://fractual.co/",
+  "kind": "rejected",
+  "target": "mono",
+  "old": null,
+  "new": 45,
+  "reason": "The quote is a projection of 2028 realised lab sales against contracted total gigawatts, which only reaches revenue per inference GW through an assumed train/inference split and future prices — a different measure from the tile's revenue potential per inference GW at current prices."
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "accepted",
+  "target": "capexGW",
+  "old": 55,
+  "new": 48,
+  "reason": "Fractual's dated bottom-up build of all-in cost per IT gigawatt ($43bn in 2027 rising to $48bn in 2028, cross-checked by 45 GW at $2.16tn) is a more directly measured basis for capex per GW than the Nvidia revenue-per-GW plus markup inference behind 55, and the 13% cut sits inside the drift window. Rule cost_per_gw; “Our unit cost rises from $43 billion in 2027 to $48 billion in 2028. At that price, 45 GW costs $2.16 trillion.”",
+  "source": "https://fractual.co/"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "https://stockanalysis.com/stocks/nvda/statistics/",
+  "kind": "accepted",
+  "target": "gauge:nvda_short",
+  "old": "1.44% of float",
+  "new": "1.59% of float",
+  "reason": "Same measure as the tile — Nvidia short interest as a share of float — from a fresher settlement (368.32M shares, 1.59% of float versus 333.75M and 1.44% a month earlier), with the headline kept in the tile's existing format."
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "60%",
+  "reason": "Observed from source (2026-12-31).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +26%",
+  "new": "+44% vs +25%",
+  "reason": "Observed from source (2026-12-31).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "15.6",
+  "new": "16.8",
+  "reason": "Observed from source (2026-12-30).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-29).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.04%",
+  "new": "5.07%",
+  "reason": "Observed from source (2026-12-29).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
   "date": "2026-12-30",
   "source": "https://epoch.ai/data/ai-companies",
   "kind": "rejected",
@@ -3503,104 +3602,5 @@
   "new": "3.88%",
   "reason": "Observed from source (2026-11-18).",
   "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.10%",
-  "new": "5.07%",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-19",
-  "source": "https://x.com/arakharazian/status/2123402698766655877",
-  "kind": "accepted",
-  "target": "scenario:rampconc",
-  "old": "updated",
-  "new": "updated",
-  "reason": "Same proponent with a fresher read of his own panel justifies refreshing the thesis and trimming orgX to neutral, but the wording is corrected because the -6.3% spend figure is the whole Ramp panel, not the concentrated 1% cohort, and the loop-gain and contagion settings are left untouched."
- },
- {
-  "date": "2026-11-19",
-  "source": "https://x.com/arakharazian/status/2123402698766655877",
-  "kind": "accepted",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": "price 21",
-  "reason": "Ramp's mid-November index is a reported, quarter-zero measurement of realised token prices falling 21.2% in six weeks with volumes up only 1.5%, which supports a 21% price event in 2026Q4 rather than a forecast."
- },
- {
-  "date": "2026-11-19",
-  "source": "https://x.com/EpochAIResearch/status/2123159931037860107",
-  "kind": "rejected",
-  "target": "train",
-  "old": null,
-  "new": 74,
-  "reason": "Gate: monthly drift cap reached for train (at most ±15 around 50 in any 30 days); the evidence is noted but the input holds."
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "8.0%",
-  "new": "7.8%",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "25.5",
-  "new": "24.6",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "343bp",
-  "new": "347bp",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-19",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.12%",
-  "new": "5.10%",
-  "reason": "Observed from source (2026-11-17).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
  }
 ]

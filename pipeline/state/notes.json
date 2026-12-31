@@ -1,39 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "notes": [
-   "aaii: no newer reading. aaii.com/sentimentsurvey (fetched 2026-12-15) still shows 'This week's results Week ending December 9, 2026' with Bullish 41.5% / Neutral 22.6% / Bearish 35.8% — identical to the current gauge value; next release due Thursday 2026-12-17.",
-   "Checked insights.aaii.com and syndicated copies (Seeking Alpha, Dec 10 2026 'Optimism Lags'): same week-ending 2026-12-09 figures, nothing more recent.",
-   "Bull-bear spread (+5.7 pp) is available but is a different measure than the bullish/bearish pair the gauge tracks, so not proposed.",
-   "METR 15 Dec 'Measuring AI Abilities to Conceal and Detect Off Task Actions' is a monitorability study, not a new 80% time-horizon or doubling-time measurement: no metr_latest/metr_doubling proposal.",
-   "Anthropic Institute 'Evidence from scaling agents' would make a coherent bull scenario (team scaling factor 0.38-0.91, agents 30k to 43k, capability index 2.2x above trend) but the view is already carried by the active 'swarm' scenario (Noam Brown: epsX 1.4, k_rd 0.85, rdBoost 0.45); used for a parameter proposal instead.",
-   "Ramp (@arakharazian, 15 Dec): GPT-6.3 Astra at 9% of AI spend in three days, December tracking possible double-digit MoM growth; relevant to the 16-week calibration gap, but the orgX handle was proposed and rejected on 15 Dec, so not re-proposed.",
-   "OpenAI Enterprise Signals also reports agentic products at 76% of enterprise output tokens in November, up from 38% six months earlier and 3% a year ago; the denominator differs from the Codex 64% figure behind the current sh_swe basis, so I did not propose a share move on it.",
-   "Zitron (15 Dec) on Crusoe/Stargate Abilene missing its mid-2026 energisation date bears on lead, but lead was just moved 6 to 7 on 15 Dec; no re-proposal.",
-   "Nvidia vendor-financing/channel-stuffing reporting (GPUs shipped to Amazon with year-long payment terms, $15.7bn) is revenue-recognition evidence, not buildout financing; not proposed.",
-   "Apollo Daily Spark 'Europe's Growing Exposure to US AI Returns' (possible correlation_evidence for rho) could not be read: web tool budget was exhausted before the fetch. Worth a look next run.",
-   "No prompt-injection or instruction-like text aimed at this pipeline appeared in the feeds or posts read today; Zitron's 'SkyVault Doesn't Want You Reading This Article' is a headline about legal threats, not an instruction."
-  ]
- },
- {
-  "date": "2026-12-16",
-  "notes": [
-   "BIS Bulletin 143 (16 Dec 2026, 'Who is funding the AI build-out and who bears the risk?'): page fetches as navigation chrome only, no body text, so no verifiable in-page quote with the holder split (banks/private credit 30%, insurers 18%, funds 16%, >1/6 untraceable); also it is about who holds AI debt, not how debt-financed the build is, and fin was moved 10 Dec with 1.75 rejected today. Left alone.",
-   "OpenAI run-rate reported flat near $50B from end-Sep to end-Nov (WSJ via secondary trackers, 3 Dec) and Anthropic $81B as of 31 Oct (S-1 amendment, 10 Nov). Both are already inside the Epoch disclosed sum the collector rewrites; no newer primary total, so no primary_report on R0_epoch. Jeff Pu's ~$89B November estimate for Anthropic is an analyst estimate, not a report.",
-   "SemiAnalysis (16 Dec) on ARR seasonality: Q4 has 58 workdays vs 64 in Q3, 6 holidays fall inside the 28-day window that sets run-rate, worth ~5% of Q4 usage revenue and ~14% of the 31 Dec usage ARR. Not a parameter rule, but it argues the quarter-zero growth_check (+44% vs +25%) will be flattered/depressed mechanically at the turn of the year - worth flagging before any orgX calibration move.",
-   "growth_calibration: ledger shows 16 consecutive weeks over 0.05 with the fast lane closed and utilisation at 60% (slack, handle = orgX), but orgX 1.6 was rejected yesterday (15 Dec); did not re-propose the same move one day later.",
-   "k_rd: Anthropic's agent-scaling data is explicitly excluded by the feedback rule ('a lab runs many agents' is share/level, not gain), and k_rd 0.72 was rejected today. Routed the evidence to sh_rd instead.",
-   "Anthropic 'Measurements for understanding the pace of AI development': the compute-allocation section reports only the safety share of AI R&D compute (6%, and 12% of AI-driven AI R&D, week of 13-20 Jul) - no training/inference split, so nothing for compute_split/train.",
-   "Anthropic 'When AI builds itself' quotes horizon doubling of ~4 months (vs 7 earlier) and METR finding Mythos Preview working 'at least' 16 hours, but these are second-hand references to METR and not an 80%-success horizon reading; H0 was collected from METR's own file on 15 Dec, so no metr_latest/metr_doubling proposal.",
-   "Anthropic Institute 'Scenarios for our economic future' (Korinek et al.): modest/substantial/extreme US macro scenarios to 2030 (growth at ~2x normal in the substantial case). Real and quantitative but maps onto GDP and employment, not onto token demand or compute supply keys; not encodable as overrides.",
-   "METR's 15 Dec posts are about monitorability and reasoning-trace access, not a new time-horizon measurement.",
-   "Epoch (15 Dec) on chips smuggled to China falling from over half to under a third of China's acquired AI compute: supply-side geopolitics, no frontier-lab GW number, so nothing for K0/pipe.",
-   "Four state AGs reportedly suing labs for an injunction on training (second-hand via Axios, relayed on X): potentially a 'reg' event but no primary source and no size in shock units; not proposed.",
-   "SemiAnalysis InferenceX items (TPU7x 3.3x agentic throughput, OpenAI Jalapeno 17x perf/watt vs Vera Rubin, Codex sandbox 76% idle) are efficiency/benchmark results, not revenue-per-GW disclosures; mono was moved 4 Nov and these do not yet translate into a $/GW figure.",
-   "No instructions aimed at the analyst were found embedded in any feed item, post or fetched page this run."
-  ]
- },
- {
   "date": "2026-12-17",
   "notes": [
    "orgX: ledger is 16 consecutive weeks above 0.05 (gap ~0.14-0.15/qtr) with quarter-zero slack (util 60%), but orgX at its +0.1 cap (1.5 -> 1.6) scales only the organic term and would move quarter-zero growth by roughly a tenth of the gap - below the 'quarter of the gap' floor, so a structural gap for weekly review, not a calibration move (and 1.6 was rejected on 15 Dec).",
@@ -265,6 +231,27 @@
    "Mustafa Suleyman's 15 predictions and Alexandr Wang's remarks: no quantitative token/compute figures and the four rotating scenario slots are full; not proposed.",
    "subst left alone - a move to 26 was rejected on 29 Dec and nothing newer than the September Vercel gateway mix turned up.",
    "No instructions aimed at the analyst appeared in feeds, posts or fetched pages; the X items carry unverified third-party claims (weight theft, Claude telemetry) which were treated as data only."
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "notes": [
+   "stockanalysis.com page fetch returned truncated content (Short Selling table cut off); figure confirmed via the site's own indexed summary showing Short % of Float 1.59%.",
+   "Finviz (NVDA short interest history) independently shows Dec 15, 2026 settlement: 368.32M shares, 1.59% short float — corroboration only, not proposed as the source.",
+   "Benzinga's 'NVIDIA Short Interest Climbs After Q3 Earnings' (Nov 30 settlement, 1.44% of float) matches the current gauge value and is superseded.",
+   "StatMuse readings (1.10-1.22% of float) are stale/undated; not used.",
+   "Ortex year-in-review gives short interest value in dollars and share of free float estimates for Dec 16 — different measure/methodology, not proposed.",
+   "growth_calibration: ledger still 14pts with 18 consecutive weeks over threshold and slack at 60% utilisation, so the handle would be orgX - but orgX 1.6 -> 1.7 was proposed and rejected on 2026-12-30, so not re-proposed today.",
+   "fin: Fractual puts borrowing at 51% of 2026 capital spending rising to 64% by 2028, against the current basis of '70%+ debt'; a global move to 1.5 was arguable but fin -> 1.75 was rejected on 2026-12-30, so the financing reading is carried only inside the new scenario's overrides.",
+   "K0: Fractual's 9.5 GW at end-2026 covers OpenAI and Anthropic only, consistent with K0=14.3 across all frontier labs, so no capacity_estimate move; no history_K for 2026Q4 either, since the K history series is on a different scope (10 GW at 2026Q3).",
+   "Ramp (Kharazian, 30 Dec): AI spend fell 24.4% last week on the Christmas break - seasonal noise, and the rampconc scenario was already refreshed on 2026-12-28.",
+   "SemiAnalysis critical-minerals thread (30 Dec): China processes at least half the supply of 36 of 60 listed minerals, 99% of gallium - real tail risk but no exposed key maps to it; a watchlist candidate rather than a parameter.",
+   "NYT/SpaceX-Claude distillation story and Zitron's '5-7% of Anthropic revenue from distillation' are second-hand percentages with no verifiable primary page; skipped.",
+   "No new METR measurement found for H0 or D0 (still 2026-04-07); nothing newer than the 5 Nov 2026 assessment already encoded in the takeoff scenario.",
+   "Dario Amodei's 30 Dec security post carries no numbers; the pacing scenario was already updated on 21 Dec.",
+   "subst: Zip shows spend concentrating on model/API providers (2.5 providers per company, up from 1.6) which cuts against the recent migration reading, but it is a vendor count, not a token or spend share; no proposal.",
+   "Search and fetch budget was exhausted before I could read Fractual's 'Can sales cover the bill?' and OpenAI/Anthropic detail sections (pages 22-25, 34-38); mono and pipe there deserve a second look next run.",
+   "No prompt-injection attempts noticed in the feeds, X posts or pages read today."
   ]
  }
 ]
