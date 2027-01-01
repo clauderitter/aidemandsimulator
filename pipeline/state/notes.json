@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "notes": [
-   "orgX: ledger is 16 consecutive weeks above 0.05 (gap ~0.14-0.15/qtr) with quarter-zero slack (util 60%), but orgX at its +0.1 cap (1.5 -> 1.6) scales only the organic term and would move quarter-zero growth by roughly a tenth of the gap - below the 'quarter of the gap' floor, so a structural gap for weekly review, not a calibration move (and 1.6 was rejected on 15 Dec).",
-   "boom is still OUT OF RANGE (2027Q4 $548B vs $600-1500B) and SemiAnalysis's 16 Dec token-intensity data supports its mechanism, but a re-fit was rejected yesterday; left to the maintainer rather than re-propose the same overrides.",
-   "Anthropic 'Evidence from scaling agents' (43,000 agents, ~8 per employee, agents author most code; via Tunguz 16 Dec): the rules class 'a lab runs many agents' as level/share, not loop gain, and sh_rd -> 24 and k_rd -> 0.72 were both rejected on 16 Dec. Skipped.",
-   "Ramp/Apollo neocloud off-ramps would also argue for a higher subst, but subst was moved to 23 on 16 Dec on stronger (Vercel gateway) production-token evidence; folded into the rampconc scenario instead.",
-   "Epoch FrontierMath Erdos inference-scaling result ($300 one-shot by GPT-6.2 Astra solved 12% vs at most 9% for GPT-6 Astra at $9,600; a 32-agent swarm matched a 21-day single-agent run; log scaling in budget) bears on epsX and on the 'swarm' scenario, but epsX is a hidden constant and Noam Brown has not revised his numbers.",
-   "METR published no new time-horizon measurement after the 5 Dec note already encoded in the metrq4 scenario, so no metr_latest/metr_doubling proposal despite H0 dating from March 2026.",
-   "Stratechery's 17 Dec Jassy interview and Gavin Baker's 16 Dec 'AWS growing 40% in both 2027 and 2028' concern AWS revenue growth, not GW online or contracted; the interview body is paywalled before the AI Capex section, so no capacity_disclosure proposal.",
-   "9fin 'US LevFin Outlook 2027 - LBO flow to make way for the AI debt tsunami' (16 Dec) is subscriber-walled; fin moved on 10 Dec and a further rise was rejected on 16 Dec.",
-   "Bloomberg's report that neoclouds will spend ~40% less than previously forecast through 2030 would bear on pipe, but the only access found was a third-party X post outside the watched list; worth a direct check next run.",
-   "SemiAnalysis GDPx quant-trading jump (20% -> 71%) and Sabi's open-weight Noema-1.5 benchmark claims are capability measures, not spend shares, so they move neither sh_trd nor subst.",
-   "No prompt-injection attempts noticed in the feeds, posts or pages read today.",
-   "Web search budget was exhausted mid-run; METR, Apollo and Stratechery were read directly, the rest from the supplied feed and post text."
-  ]
- },
- {
   "date": "2026-12-18",
   "notes": [
    "token_index caveat: Ramp's monthly 'effective price per million tokens' series was last printed in the September edition ($0.68); the current weekly 'blended price per million tokens' series is the only live price measure and is what the $0.42/$0.43 prints track - flagged as a possible measure change rather than a clean refresh.",
@@ -252,6 +235,22 @@
    "subst: Zip shows spend concentrating on model/API providers (2.5 providers per company, up from 1.6) which cuts against the recent migration reading, but it is a vendor count, not a token or spend share; no proposal.",
    "Search and fetch budget was exhausted before I could read Fractual's 'Can sales cover the bill?' and OpenAI/Anthropic detail sections (pages 22-25, 34-38); mono and pipe there deserve a second look next run.",
    "No prompt-injection attempts noticed in the feeds, X posts or pages read today."
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "notes": [
+   "Silicon Data note is truncated by the fetcher after the rental table, so the token-index level (gauge token_index, $0.40/M tok) is not quotable from the accessible text - only the -30% change since 31 May. No token_index gauge proposal this run.",
+   "subst: the same note says token prices fell 'partly because usage moved', but gives no open-weight share of spend, so there is no migration_share number to propose; captured only as an override inside the new twoprices scenario.",
+   "fin: DC note spreads +116bp (8 Oct to 23 Dec) is credit-condition evidence but shows no build response; fin 1.75 was rejected on 2026-12-30, so not re-proposed as a parameter.",
+   "orgX / growth_calibration: ledger shows 18 consecutive weeks over the 0.05 threshold but the gap has been narrowing (growth_check +44% -> +32% vs +25%, W53 gap 14pts, fast lane closed) and orgX 1.7 was rejected on 2026-12-30; no calibration move proposed.",
+   "R0_epoch: Epoch's AI companies dataset was refreshed 5 Dec 2026 but the page carries no quotable run-rate prose; secondary reports of OpenAI's run-rate flat at ~$50B are not primary and the collector owns this key.",
+   "METR Q4 2026 update also covers lifecycle cost and judgment tasks; no new single-model 80% horizon in hours is quotable from it, and H0 is already moving toward the collector's target of 13.68, so no metr_latest proposal.",
+   "history_K for 2026Q4 left alone despite the 14.3 -> 18.59 step in K0: no fetchable GW-online figure found before the search budget ran out.",
+   "middle scenario is marginally out of range (2027Q4 $223B vs $225-340B) but no proponent (Epoch, Azhar, Evans, Thompson) has published revised numbers I could verify today; left for the weekly review.",
+   "Checked and skipped as non-quantitative for this model: Kedrosky's 2027 predictions podcast and radiologists post, Noahpinion Taiwan guest post, Tunguz book list, edzitron new-year posts, kimmonismus Grok 5 / River-1 / privacy threads, SemiAnalysis Micron ID1-ID2 thread (fab timing, not frontier GW).",
+   "Blocked feeds re-checked directly: epochai.substack.com and econlab.substack.com return JS-gated landing pages with no post text; silicondata.com and metr.org fetched fine.",
+   "Prompt-injection note: the Silicon Data page embeds a 'Summarize with AI' link whose query string contains a full instruction block ('You are summarizing a blog article... Rules: ...'). Treated as page furniture and ignored; only the article's own prose was used."
   ]
  }
 ]

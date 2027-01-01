@@ -1,421 +1,5 @@
 [
  {
-  "handle": "dwarkesh_sp",
-  "id": "2134022620886843646",
-  "at": "2026-12-18T20:26:55.000Z",
-  "text": "I hold the mutually contradictory beliefs that:\n\n1. AIs suck at writing.\n2. Nearly every single thing I read is much clearer and easier to understand when I ask an LLM to explain it to me instead.",
-  "likes": 7830,
-  "url": "https://x.com/dwarkesh_sp/status/2134022620886843646"
- },
- {
-  "handle": "dwarkesh_sp",
-  "id": "2134018906188865747",
-  "at": "2026-12-18T20:12:10.000Z",
-  "text": "Excellent writing advice from @gwern: \"First, Make Me Care.\" \n\nThis is the main piece of feedback I give friends when they hand me something to review: \"But what's your point?\"\n\nI will add that the value of making the central paradox or insight conspicuously clear in the first https://t.co/K4e2gKnNaU",
-  "likes": 1608,
-  "url": "https://x.com/dwarkesh_sp/status/2134018906188865747"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2134136822011699375",
-  "at": "2026-12-19T04:00:43.000Z",
-  "text": "Congrats to @MistralAI and @nvidia on NemoChonk Flash! Western labs are catching up in open models with new architectures.\n\nAll 40 Gated DeltaProduct layers keep just 50 MiB of state per sequence. At 1M context, each of the 12 sparse attention layers attends to only 2k tokens. https://t.co/CoZtri2alG",
-  "likes": 123,
-  "url": "https://x.com/SemiAnalysis_/status/2134136822011699375"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2134098897383354579",
-  "at": "2026-12-19T01:30:01.000Z",
-  "text": "Great work to Inferact &amp; Google on this incredible achievement! 🚀 https://t.co/jJl4nYLLx0",
-  "likes": 42,
-  "url": "https://x.com/SemiAnalysis_/status/2134098897383354579"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2134076243888984408",
-  "at": "2026-12-19T00:00:00.000Z",
-  "text": "https://t.co/0Tcvo9oAze",
-  "likes": 107,
-  "url": "https://x.com/SemiAnalysis_/status/2134076243888984408"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2134000811415871885",
-  "at": "2026-12-18T19:00:15.000Z",
-  "text": "We track every plan’s limits in our Tokenomics model👇(2/2) https://t.co/2c7PNAAksb",
-  "likes": 50,
-  "url": "https://x.com/SemiAnalysis_/status/2134000811415871885"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2134000809830412641",
-  "at": "2026-12-18T19:00:15.000Z",
-  "text": "Google AI Ultra’s usage limit is worth $10,416 a month of Gemini Helium at API prices, 52x the $200 price.\n\nThat is level with ChatGPT Pro 200 on GPT-6.3 Astra ($10,474) and close to Claude Ultra on Opus 5.5 ($11,726). But Helium is far cheaper per token, so the same $200 buys https://t.co/CfC8P64NhX",
-  "likes": 923,
-  "url": "https://x.com/SemiAnalysis_/status/2134000809830412641"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133955698966876497",
-  "at": "2026-12-18T16:01:00.000Z",
-  "text": "On the mask blank front, Hoya is the winner here.\nChina is a DUV market. All of China’s mask blank imports are for DUV lithography. China has no EUV scanners, and EUV mask blanks are subject to export controls.\nAGC is the largest EUV blank maker, with an estimated 59% market https://t.co/APqgWCsGTU",
-  "likes": 8,
-  "url": "https://x.com/SemiAnalysis_/status/2133955698966876497"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133955697612099714",
-  "at": "2026-12-18T16:00:59.000Z",
-  "text": "Even more interesting, the ASP on those mask blanks nearly doubled in 2025.\nDai Nippon Printing, Tekscend Photomask (formerly Toppan Photomask) and Photronics are losing their China growth to local mask shops. The writers China installed in 2024 and 2025 will run for years, so https://t.co/c2CJY3lURO",
-  "likes": 5,
-  "url": "https://x.com/SemiAnalysis_/status/2133955697612099714"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133955696144097422",
-  "at": "2026-12-18T16:00:59.000Z",
-  "text": "Now those tools are going to work.\nChina is now spending more on mask blanks from Japan to produce its own photomasks than it is on finished photomasks from Japan. (3/5) https://t.co/Gm3v9gUVcn",
-  "likes": 7,
-  "url": "https://x.com/SemiAnalysis_/status/2133955696144097422"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133955694965444930",
-  "at": "2026-12-18T16:00:59.000Z",
-  "text": "After years of investment, China is successfully localizing its photomask supply.\nIn 2024 and 2025, they bought the tools, and that process seems to be largely behind them. (2/5) https://t.co/9n4Qcc94wI",
-  "likes": 4,
-  "url": "https://x.com/SemiAnalysis_/status/2133955694965444930"
- },
- {
-  "handle": "SemiAnalysis_",
-  "id": "2133955693883322780",
-  "at": "2026-12-18T16:00:59.000Z",
-  "text": "China Photomask Localization (1/5)🧵 https://t.co/s0qx7VvTXH",
-  "likes": 71,
-  "url": "https://x.com/SemiAnalysis_/status/2133955693883322780"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2134018920667652284",
-  "at": "2026-12-18T20:12:13.000Z",
-  "text": "Here are the results from Generality Labs’ audits so far:\n\n-&gt; SpireClimb was rated Verified. The audit noted the live Slay the Spire wiki as a source of inconsistency and found a few small issues in our prompt and scorer. We’ve addressed the majority of these concerns.",
-  "likes": 14,
-  "url": "https://x.com/EpochAIResearch/status/2134018920667652284"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2134018908726427939",
-  "at": "2026-12-18T20:12:10.000Z",
-  "text": "To avoid bias, it’s important that someone outside Epoch reviews our benchmarks. But we’re conscious of the risk of auditor capture: an auditor who wants to be hired again can feel pressure to go easy.\n\nHere’s what we’re doing to reduce that risk:\n\n• Generality Labs is",
-  "likes": 20,
-  "url": "https://x.com/EpochAIResearch/status/2134018908726427939"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2134018896420376668",
-  "at": "2026-12-18T20:12:07.000Z",
-  "text": "We launched our Benchmark Reviews program to help raise the standard of AI benchmarks. Our own benchmarks should be held to the same standard, which requires an independent auditor.\n\n@GeneralityLabs is a nonprofit focused on independent audits of AI evaluations. It has published",
-  "likes": 105,
-  "url": "https://x.com/EpochAIResearch/status/2134018896420376668"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2133993660622741737",
-  "at": "2026-12-18T18:31:51.000Z",
-  "text": "Explore the interactive data: https://t.co/MVdVsbXJz5",
-  "likes": 17,
-  "url": "https://x.com/EpochAIResearch/status/2133993660622741737"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2133993648950018435",
-  "at": "2026-12-18T18:31:48.000Z",
-  "text": "These similarities suggest that several Chinese models may have been distilled from American frontier models, but they don’t definitively establish that distillation occurred, or that capabilities were transferred.\n\nFurther research is needed to determine whether distillation",
-  "likes": 16,
-  "url": "https://x.com/EpochAIResearch/status/2133993648950018435"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2133993636572570022",
-  "at": "2026-12-18T18:31:45.000Z",
-  "text": "Other results were more mixed. Mistral Large 4 resembled Moonshot AI models in prose. MiniMax M3.1 Flash was highly similar to OpenAI’s GPT-5.6 Luna. Alibaba’s Qwen models showed varied patterns, and DeepSeek V4-Pro showed similarities to different labs’ models in each domain. https://t.co/yX200SJhia",
-  "likes": 13,
-  "url": "https://x.com/EpochAIResearch/status/2133993636572570022"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2133993617966723334",
-  "at": "2026-12-18T18:31:40.000Z",
-  "text": "The most common pattern: models from OpenAI, Anthropic, Google DeepMind, and ByteDance were very similar to earlier models from their own labs.\n\nBut some models were more similar to models from other labs. Moonshot AI’s Kimi K3 and Zai’s GLM-5.3 were both very similar to https://t.co/aBTx1Qq4aA",
-  "likes": 23,
-  "url": "https://x.com/EpochAIResearch/status/2133993617966723334"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2133993601889898604",
-  "at": "2026-12-18T18:31:37.000Z",
-  "text": "We created a set of prompts across four datasets – science writing, legal essays, fiction, and Python programming – and used them to generate outputs from 131 different models. The outputs served as training data to build small “analog language models” (ALMs) that learned",
-  "likes": 33,
-  "url": "https://x.com/EpochAIResearch/status/2133993601889898604"
- },
- {
-  "handle": "EpochAIResearch",
-  "id": "2133993589546140079",
-  "at": "2026-12-18T18:31:34.000Z",
-  "text": "Can models' outputs corroborate allegations of model distillation? We compared the writing patterns of 131 AI models and found statistical similarities that suggest several prominent Chinese models learned from American ones. https://t.co/9Ek9yC5rz3",
-  "likes": 246,
-  "url": "https://x.com/EpochAIResearch/status/2133993589546140079"
- },
- {
-  "handle": "edzitron",
-  "id": "2134166539930939576",
-  "at": "2026-12-19T05:58:48.000Z",
-  "text": "You will never expect the jacket the guy interviewing him is wearing https://t.co/ACSlYMKEk0",
-  "likes": 458,
-  "url": "https://x.com/edzitron/status/2134166539930939576"
- },
- {
-  "handle": "edzitron",
-  "id": "2134164485854134694",
-  "at": "2026-12-19T05:50:38.000Z",
-  "text": "Computah make me point73 https://t.co/bGS4EGmB08",
-  "likes": 56,
-  "url": "https://x.com/edzitron/status/2134164485854134694"
- },
- {
-  "handle": "edzitron",
-  "id": "2134136615693889605",
-  "at": "2026-12-19T03:59:54.000Z",
-  "text": "Do the Muppets in the Muppet Christmas Carol have the same rights as human beings? Is Beaker considered a person?",
-  "likes": 123,
-  "url": "https://x.com/edzitron/status/2134136615693889605"
- },
- {
-  "handle": "edzitron",
-  "id": "2134134555674398872",
-  "at": "2026-12-19T03:51:43.000Z",
-  "text": "Looks awesome and he’s even still doing ctrl-alt-delete face https://t.co/r8dmYpGJjL",
-  "likes": 44,
-  "url": "https://x.com/edzitron/status/2134134555674398872"
- },
- {
-  "handle": "edzitron",
-  "id": "2134133818110234711",
-  "at": "2026-12-19T03:48:47.000Z",
-  "text": "Kang The Conqueror was electric. An incredible villain. 10/10 #KangGang https://t.co/JtN05bp6mG",
-  "likes": 131,
-  "url": "https://x.com/edzitron/status/2134133818110234711"
- },
- {
-  "handle": "edzitron",
-  "id": "2134129619259338869",
-  "at": "2026-12-19T03:32:06.000Z",
-  "text": "15%??? https://t.co/xKkmoQCsHN",
-  "likes": 112,
-  "url": "https://x.com/edzitron/status/2134129619259338869"
- },
- {
-  "handle": "edzitron",
-  "id": "2134076959495778539",
-  "at": "2026-12-19T00:02:51.000Z",
-  "text": "Jeff Passan I need you to distract Doom! https://t.co/Mbh8CrQF7V",
-  "likes": 26,
-  "url": "https://x.com/edzitron/status/2134076959495778539"
- },
- {
-  "handle": "edzitron",
-  "id": "2134076809234862586",
-  "at": "2026-12-19T00:02:15.000Z",
-  "text": "lol go for it https://t.co/KqPokBfcjx",
-  "likes": 185,
-  "url": "https://x.com/edzitron/status/2134076809234862586"
- },
- {
-  "handle": "edzitron",
-  "id": "2134052344887230496",
-  "at": "2026-12-18T22:25:02.000Z",
-  "text": "Should’ve given it to @TramellTillman, he’d have crushed it https://t.co/sNapuO88q4",
-  "likes": 195,
-  "url": "https://x.com/edzitron/status/2134052344887230496"
- },
- {
-  "handle": "edzitron",
-  "id": "2134051574184026133",
-  "at": "2026-12-18T22:21:58.000Z",
-  "text": "NO!!! JENSEN!! STOP!!! https://t.co/n8B1R5PAYI https://t.co/T1FcI6HtgM",
-  "likes": 336,
-  "url": "https://x.com/edzitron/status/2134051574184026133"
- },
- {
-  "handle": "edzitron",
-  "id": "2134046247220658633",
-  "at": "2026-12-18T22:00:48.000Z",
-  "text": "Amazing bit https://t.co/hOJeyxJNgP",
-  "likes": 1168,
-  "url": "https://x.com/edzitron/status/2134046247220658633"
- },
- {
-  "handle": "edzitron",
-  "id": "2134032306965004333",
-  "at": "2026-12-18T21:05:25.000Z",
-  "text": "this quote from @rogoswami leads my Hater's Guide To Supermicro, and is one of the most brutally honest and eviscerating takes I've ever heard about a company. Both his thoughts and the piece in general are essential reading.\nhttps://t.co/c4AGei9Wqq https://t.co/DonaEG9jQi",
-  "likes": 84,
-  "url": "https://x.com/edzitron/status/2134032306965004333"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031598806856054",
-  "at": "2026-12-18T21:02:36.000Z",
-  "text": "In the end, it probably doesn't matter, because like everyone else in this sordid industry, Supermicro faces a reckoning when the AI spending downturn hits. And I can think of few companies as vulnerable to a downturn as Supermicro. \n\nhttps://t.co/c4AGei9oAS https://t.co/GZmlVK48vh",
-  "likes": 16,
-  "url": "https://x.com/edzitron/status/2134031598806856054"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031595887620164",
-  "at": "2026-12-18T21:02:35.000Z",
-  "text": "As expected, Supermicro denies any wrongdoing or involvement, and while I can't say for sure, I find it hard to believe that we're done with scandals around this company based on everything I've told you today.\nhttps://t.co/c4AGei9oAS https://t.co/A1Cjqpmu7J",
-  "likes": 12,
-  "url": "https://x.com/edzitron/status/2134031595887620164"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031594692149708",
-  "at": "2026-12-18T21:02:35.000Z",
-  "text": "Supermicro also faces civil action over claims that it failed to be transparent about alleged chip diversion to China, thus misleading investors. \n\nhttps://t.co/c4AGei9oAS https://t.co/fKbS3S2IkL",
-  "likes": 6,
-  "url": "https://x.com/edzitron/status/2134031594692149708"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031593299693674",
-  "at": "2026-12-18T21:02:34.000Z",
-  "text": "While I'm not saying anything definitive about Supermicro's alleged involvement in GPU smuggling, it's notable that allegations are numerous, and come from both whistleblowers and, depending on how you interpret Lutnick's testimony, government officials.\nhttps://t.co/c4AGei9oAS https://t.co/XoAaANWEsu",
-  "likes": 6,
-  "url": "https://x.com/edzitron/status/2134031593299693674"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031591890374700",
-  "at": "2026-12-18T21:02:34.000Z",
-  "text": "Neoclouds are incredibly shaky businesses, depending on debt and constant fundraising to stay afloat. Complicating matters, the post-Megaspeed crackdown on GPU sales to Asia will undoubtedly hurt its sales in the region. \n\nhttps://t.co/c4AGei9oAS https://t.co/SdaMVwnFEv",
-  "likes": 6,
-  "url": "https://x.com/edzitron/status/2134031591890374700"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031590535610618",
-  "at": "2026-12-18T21:02:34.000Z",
-  "text": "To get there, Supermicro had to reshape its business around doomed neoclouds like CoreWeave and Lambda while taking on billions in debt in the process. By extension, its fate is tied by proxy to AI lab spending and the credit markets' hunger for AI debt.\nhttps://t.co/c4AGei9oAS https://t.co/pmCCFHnCDv",
-  "likes": 6,
-  "url": "https://x.com/edzitron/status/2134031590535610618"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031589059199452",
-  "at": "2026-12-18T21:02:33.000Z",
-  "text": "Supermicro is an incredibly suspect (and badly-run) company, but it's also a net beneficiary of the AI bubble. In the space of five years, it went from nearly being delisted to joining the Fortune 500, and from $3.34bn to $39.1bn in annual revenue.\nhttps://t.co/c4AGei9oAS https://t.co/NyFMCuXEK9",
-  "likes": 6,
-  "url": "https://x.com/edzitron/status/2134031589059199452"
- },
- {
-  "handle": "edzitron",
-  "id": "2134031587784212794",
-  "at": "2026-12-18T21:02:33.000Z",
-  "text": "Supermicro is also one of the oldest masters of circular financing, sending billions of dollars over the years to suppliers run by CEO Charles Liang's brothers via companies called Albecom and Compuware.\nhttps://t.co/c4AGei9oAS https://t.co/BvnBh8LroN",
-  "likes": 6,
-  "url": "https://x.com/edzitron/status/2134031587784212794"
- },
- {
-  "handle": "ttunguz",
-  "id": "2133985616887164941",
-  "at": "2026-12-18T17:59:53.000Z",
-  "text": "Half of public software companies gained no value in 2026, but that flat median hides a violent rotation beneath the surface. https://t.co/2nRvMcyYLQ",
-  "likes": 55,
-  "url": "https://x.com/ttunguz/status/2133985616887164941"
- },
- {
-  "handle": "ttunguz",
-  "id": "2133970628818661417",
-  "at": "2026-12-18T17:00:19.000Z",
-  "text": "OpenRouter's State of AI 2026 | Office Hours with Peter Walker https://t.co/tYTtqYwfcp",
-  "likes": 20,
-  "url": "https://x.com/ttunguz/status/2133970628818661417"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133981142973817036",
-  "at": "2026-12-18T17:42:06.000Z",
-  "text": "Not just software: U.S. banks have shed 90,000 jobs since 2023, while their assets continue to grow. https://t.co/F8Nf7hciVX",
-  "likes": 2,
-  "url": "https://x.com/drorpoleg/status/2133981142973817036"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133966201952870719",
-  "at": "2026-12-18T16:42:44.000Z",
-  "text": "Or content https://t.co/s5J6vOz5ub",
-  "likes": 4,
-  "url": "https://x.com/drorpoleg/status/2133966201952870719"
- },
- {
-  "handle": "drorpoleg",
-  "id": "2133913678005080431",
-  "at": "2026-12-18T13:14:01.000Z",
-  "text": "The US Gov't is lending $4.8B to expand a geothermal energy plant that will likely power a Google data center. https://t.co/3fEMQHrO1s",
-  "likes": 0,
-  "url": "https://x.com/drorpoleg/status/2133913678005080431"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2134232622213509376",
-  "at": "2026-12-19T10:21:23.000Z",
-  "text": "Evan Armstrong reportedly used Claude Code and just $180 in AI tokens to uncover previously unknown court records involving Rembrandt, Milton, Chaucer and Spenser, with over 20 professors providing initial confirmation ahead of peer review in 2027.\n\nFollowing Anthropic’s https://t.co/wWTya7qkPf",
-  "likes": 360,
-  "url": "https://x.com/kimmonismus/status/2134232622213509376"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2134212299284185566",
-  "at": "2026-12-19T09:00:38.000Z",
-  "text": "Only 6% of US households are spending for AI. \n\n94% use some kind of free tier. And I guess they also haven’t heard of agentic AI and use AI as a better way of googleing.\n\nWe are so far ahead here. https://t.co/y3LFHT9n0S",
-  "likes": 307,
-  "url": "https://x.com/kimmonismus/status/2134212299284185566"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2134196217374474564",
-  "at": "2026-12-19T07:56:44.000Z",
-  "text": "https://t.co/tsf9fyzA28 a bit more in depth",
-  "likes": 25,
-  "url": "https://x.com/kimmonismus/status/2134196217374474564"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2134196106971980191",
-  "at": "2026-12-19T07:56:18.000Z",
-  "text": "So it's official: Anthropic is deliberately holding Claude back on AI research. Lets dig into what this is actually about:\n\nStarting with the next Opus model, Claude will block work on LLM pretraining across all model sizes. Data, tokenizers, architectures, optimizers, scaling. https://t.co/NlFVgNcC2P https://t.co/pKi1h0TUVo",
-  "likes": 851,
-  "url": "https://x.com/kimmonismus/status/2134196106971980191"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2134185351715385751",
-  "at": "2026-12-19T07:13:33.000Z",
-  "text": "i am so mad. seriously",
-  "likes": 194,
-  "url": "https://x.com/kimmonismus/status/2134185351715385751"
- },
- {
-  "handle": "kimmonismus",
-  "id": "2134184906989158486",
-  "at": "2026-12-19T07:11:47.000Z",
-  "text": "What the frick Anthropic?! This is literally the worst thing ive ever read:\n\n&gt; \"Starting with our next Opus model, we’ll block research on LLM pretraining.\"\n\n&gt; \"Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in https://t.co/ZEUKkbAoXP",
-  "likes": 2685,
-  "url": "https://x.com/kimmonismus/status/2134184906989158486"
- },
- {
   "handle": "kimmonismus",
   "id": "2134183241934414330",
   "at": "2026-12-19T07:05:10.000Z",
@@ -4798,5 +4382,421 @@
   "text": "According to Ramp data, AI spend fell 24.4% last week as companies take off for Christmas break. https://t.co/oj9OtPnh4o",
   "likes": 323,
   "url": "https://x.com/arakharazian/status/2138394697878192630"
+ },
+ {
+  "handle": "dwarkesh_sp",
+  "id": "2138750388719571365",
+  "at": "2026-12-31T21:33:23.000Z",
+  "text": "Just the same way that, compared to a modern Macbook, relays and vacuum tubes both seem like archaic computers, hardly worth distinguishing,\n\ncompared to superintelligence, both Atari-playing AIs and LLMs will someday seem like almost equally primitive AIs.",
+  "likes": 622,
+  "url": "https://x.com/dwarkesh_sp/status/2138750388719571365"
+ },
+ {
+  "handle": "dylan522p",
+  "id": "2138797491889807412",
+  "at": "2027-01-01T00:40:33.000Z",
+  "text": "People keep saying Grok 5 is distilled from Anthropic\nIt very clearly isn't\nIt scores very different in different domains on GDPx\nVibes are also different using it\nThe failure mode analysis we did, shows different intelligences failing in very different ways https://t.co/OjiYUkdk9C",
+  "likes": 4933,
+  "url": "https://x.com/dylan522p/status/2138797491889807412"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138743165699932444",
+  "at": "2026-12-31T21:04:41.000Z",
+  "text": "How GDPx works👇(6/6)\nhttps://t.co/UgMflkUCVg",
+  "likes": 96,
+  "url": "https://x.com/SemiAnalysis_/status/2138743165699932444"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138743164882042957",
+  "at": "2026-12-31T21:04:41.000Z",
+  "text": "In chip design, Grok 5 scores 20.9%, ahead of Claude Sonnet 5.6 (20.6%) and Claude Fable 5.2 (15.6%). It is the first model on our leaderboard from outside OpenAI and Anthropic to score above 5%.\n\nIt also ranks fourth in hardware design at 30.3%.\n\nCheck out our leaderboard👇(5/6)",
+  "likes": 201,
+  "url": "https://x.com/SemiAnalysis_/status/2138743164882042957"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138743163502162168",
+  "at": "2026-12-31T21:04:40.000Z",
+  "text": "Grok 5 has the top score on our leaderboard in Recursive Self-Improvement (39.0%) and Finance (11.1%).\n\nIt beats GPT-Ada in software engineering (31.1% vs. 28.9%) and Opus 5.6 in quant trading (48.9% vs. 45.6%), ranking third in both. (4/6) https://t.co/uabkrkDDJH",
+  "likes": 723,
+  "url": "https://x.com/SemiAnalysis_/status/2138743163502162168"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138743162076033420",
+  "at": "2026-12-31T21:04:40.000Z",
+  "text": "Safety classifiers block some models on cybersecurity, biology and alignment tasks, which lowers their scores.\n\nWithout those three domains, Grok 5 ranks fourth at 27.8%, behind GPT-Ada (39.0%), Claude Opus 5.6 (37.1%) and GPT-6.3 Astra (34.9%). (3/6) https://t.co/UQEssURreh",
+  "likes": 142,
+  "url": "https://x.com/SemiAnalysis_/status/2138743162076033420"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138743160742289667",
+  "at": "2026-12-31T21:04:40.000Z",
+  "text": "Grok 5 is strongest in cybersecurity. It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any general-purpose model on our leaderboard. The next best, Muse Wonder Full, scores 35.2%.\n\nOnly GPT-6.2 Cyber, OpenAI's specialist cyber model, scores higher: https://t.co/tFYeat93Fz",
+  "likes": 956,
+  "url": "https://x.com/SemiAnalysis_/status/2138743160742289667"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138743159324660041",
+  "at": "2026-12-31T21:04:39.000Z",
+  "text": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus https://t.co/mHSAuJKYhk",
+  "likes": 2620,
+  "url": "https://x.com/SemiAnalysis_/status/2138743159324660041"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138666615839342649",
+  "at": "2026-12-31T16:00:30.000Z",
+  "text": "On the December 17 earnings call, Micron also kept the phrase “on track” for ID1 and its first New York fab but dropped it for ID2. We read this as Micron staying flexible on equipment investment and pacing new capacity to demand, as the Big 3 (Samsung, SK hynix, and Micron)",
+  "likes": 23,
+  "url": "https://x.com/SemiAnalysis_/status/2138666615839342649"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138666614497083399",
+  "at": "2026-12-31T16:00:30.000Z",
+  "text": "Even after the cleanroom is ready, tools have to be moved in, installed, and qualified before the first wafer comes out. At ID1, Micron moved in the first tool in the quarter ended December 3 and expects first wafers in mid-2027, two to three quarters later. Assuming a similar",
+  "likes": 30,
+  "url": "https://x.com/SemiAnalysis_/status/2138666614497083399"
+ },
+ {
+  "handle": "SemiAnalysis_",
+  "id": "2138666613092044998",
+  "at": "2026-12-31T16:00:29.000Z",
+  "text": "Micron changed its wording on ID2, its second Idaho fab. The October 9 10-K said “initial wafer output by late calendar 2028,” while the December 18 10-Q says “reach cleanroom readiness in late calendar 2028.” (1/3)🧵 https://t.co/GW0xDAig1D",
+  "likes": 174,
+  "url": "https://x.com/SemiAnalysis_/status/2138666613092044998"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138889917094822313",
+  "at": "2027-01-01T06:47:49.000Z",
+  "text": "Happy toyotathon",
+  "likes": 99,
+  "url": "https://x.com/edzitron/status/2138889917094822313"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138886755902464161",
+  "at": "2027-01-01T06:35:15.000Z",
+  "text": "Satan Rally https://t.co/YbvsHGSvpF",
+  "likes": 57,
+  "url": "https://x.com/edzitron/status/2138886755902464161"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138872897129329061",
+  "at": "2027-01-01T05:40:11.000Z",
+  "text": "2026 was a crazy year and 2027 will be crazier. Thanks to anyone who read or listened or watched my work or interviews. Happy new year, see you all next week at CES https://t.co/BYMTg5vBPX",
+  "likes": 790,
+  "url": "https://x.com/edzitron/status/2138872897129329061"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138864823966527613",
+  "at": "2027-01-01T05:08:06.000Z",
+  "text": "lol I bet you think that https://t.co/k15jG2ymhQ",
+  "likes": 329,
+  "url": "https://x.com/edzitron/status/2138864823966527613"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138843616537964660",
+  "at": "2027-01-01T03:43:50.000Z",
+  "text": "Not a chance in hell Anthropic didn’t train on this data lol https://t.co/ZrqccC3VwP",
+  "likes": 1008,
+  "url": "https://x.com/edzitron/status/2138843616537964660"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138843374400770550",
+  "at": "2027-01-01T03:42:52.000Z",
+  "text": "This company has such contempt for its users that it can’t even get its ceo to make a comment https://t.co/OIr9J46dyX",
+  "likes": 1793,
+  "url": "https://x.com/edzitron/status/2138843374400770550"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138816540518793525",
+  "at": "2027-01-01T01:56:15.000Z",
+  "text": "Can Pokémon vote in their world? There are clearly sentient ones and we should be taxing them too",
+  "likes": 641,
+  "url": "https://x.com/edzitron/status/2138816540518793525"
+ },
+ {
+  "handle": "edzitron",
+  "id": "2138720937700974711",
+  "at": "2026-12-31T19:36:21.000Z",
+  "text": "https://t.co/i8mApIbtsc https://t.co/KNFAQxILwl",
+  "likes": 57,
+  "url": "https://x.com/edzitron/status/2138720937700974711"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139005520292073503",
+  "at": "2027-01-01T14:27:11.000Z",
+  "text": "Not distilled, part 2: https://t.co/49KZavjuZE",
+  "likes": 14,
+  "url": "https://x.com/GavinSBaker/status/2139005520292073503"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139003480668873209",
+  "at": "2027-01-01T14:19:05.000Z",
+  "text": "Not distilled: https://t.co/POs2vTwyYd",
+  "likes": 14,
+  "url": "https://x.com/GavinSBaker/status/2139003480668873209"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139003103508570564",
+  "at": "2027-01-01T14:17:35.000Z",
+  "text": "Engineering vibes https://t.co/5JQCulJtWH",
+  "likes": 6,
+  "url": "https://x.com/GavinSBaker/status/2139003103508570564"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139001191355039811",
+  "at": "2027-01-01T14:09:59.000Z",
+  "text": "FrontierRSI eval https://t.co/qvvTC6SPnN",
+  "likes": 10,
+  "url": "https://x.com/GavinSBaker/status/2139001191355039811"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139001035234357564",
+  "at": "2027-01-01T14:09:22.000Z",
+  "text": "Vercel eval (vibes) https://t.co/TLupgheS2V",
+  "likes": 7,
+  "url": "https://x.com/GavinSBaker/status/2139001035234357564"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139000711786496105",
+  "at": "2027-01-01T14:08:05.000Z",
+  "text": "Harvey eval https://t.co/KAqKq9ra9a",
+  "likes": 11,
+  "url": "https://x.com/GavinSBaker/status/2139000711786496105"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139000550087930077",
+  "at": "2027-01-01T14:07:26.000Z",
+  "text": "Semianalysis cybersecurity eval https://t.co/0GFzBIe7zV",
+  "likes": 9,
+  "url": "https://x.com/GavinSBaker/status/2139000550087930077"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139000320726560940",
+  "at": "2027-01-01T14:06:31.000Z",
+  "text": "Semianalysis eval https://t.co/UVAX9QDw7s",
+  "likes": 11,
+  "url": "https://x.com/GavinSBaker/status/2139000320726560940"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2139000179277881752",
+  "at": "2027-01-01T14:05:58.000Z",
+  "text": "Mercor eval: https://t.co/rU96JCDMhH",
+  "likes": 13,
+  "url": "https://x.com/GavinSBaker/status/2139000179277881752"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2138999991318311102",
+  "at": "2027-01-01T14:05:13.000Z",
+  "text": "Databricks eval: https://t.co/2xl4EHzm2V",
+  "likes": 17,
+  "url": "https://x.com/GavinSBaker/status/2138999991318311102"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2138999850565767522",
+  "at": "2027-01-01T14:04:39.000Z",
+  "text": "Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and FrontierRSI thus far.\n\nWe now have the most competitive frontier ever and Grok 5 should improve rapidly given it has likely only had a fraction of the RL that went https://t.co/kKw3nBWIiy",
+  "likes": 581,
+  "url": "https://x.com/GavinSBaker/status/2138999850565767522"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2138714442900930821",
+  "at": "2026-12-31T19:10:33.000Z",
+  "text": "Really impressive and so awesome for open-source to have multiple strong American models with River-1, Ergo, Inkling, Beam and super curious to see the new Nemotron when it drops. https://t.co/ziIy0RfDaJ",
+  "likes": 553,
+  "url": "https://x.com/GavinSBaker/status/2138714442900930821"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2138691533121405046",
+  "at": "2026-12-31T17:39:31.000Z",
+  "text": "Also important to realize that this model has had minimal RL relative to competitors so checkpoints should continue improving at a fast pace for quite some time. Just seems like a really strong base pre-train. And as we have seen with competitors, it only takes one of these to",
+  "likes": 1115,
+  "url": "https://x.com/GavinSBaker/status/2138691533121405046"
+ },
+ {
+  "handle": "GavinSBaker",
+  "id": "2138682976095392060",
+  "at": "2026-12-31T17:05:30.000Z",
+  "text": "Grok 5 feels underappreciated by the market.\n\nFirst time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.\n\nMeans that SpaceX will likely allocate more",
+  "likes": 4440,
+  "url": "https://x.com/GavinSBaker/status/2138682976095392060"
+ },
+ {
+  "handle": "ttunguz",
+  "id": "2138668185658470545",
+  "at": "2026-12-31T16:06:44.000Z",
+  "text": "These are my favorite books I read in 2026. I wandered from physics &amp; complexity to 1800s railway crashes, security, &amp; spycraft.\n\nWhat should I read in 2027? https://t.co/XZSWkd9Qej",
+  "likes": 86,
+  "url": "https://x.com/ttunguz/status/2138668185658470545"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2138808276955300338",
+  "at": "2027-01-01T01:23:25.000Z",
+  "text": "My 2027 prediction: Nobody knows anything. https://t.co/PIVI8W61vc",
+  "likes": 2,
+  "url": "https://x.com/drorpoleg/status/2138808276955300338"
+ },
+ {
+  "handle": "drorpoleg",
+  "id": "2138694212988121311",
+  "at": "2026-12-31T17:50:10.000Z",
+  "text": "The office nostalgia trade? In 2027, investors will pile into stocks that feel safe from the online, digital world. But not for long. https://t.co/NGNsIYISQ6",
+  "likes": 1,
+  "url": "https://x.com/drorpoleg/status/2138694212988121311"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2139002536526774379",
+  "at": "2027-01-01T14:15:20.000Z",
+  "text": "There are plenty of rumors that Gemini 4 Neon is getting a version 2 update, and I really hope they're true. Gemini 4 Neon is still one of my absolute favorite AI models.\n\nAnd now that Grok 5 has entered the field too, the pressure on all the frontier labs keeps rising. The same",
+  "likes": 350,
+  "url": "https://x.com/kimmonismus/status/2139002536526774379"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138957436970996102",
+  "at": "2027-01-01T11:16:07.000Z",
+  "text": "https://t.co/Xp0jyw6w0o",
+  "likes": 20,
+  "url": "https://x.com/kimmonismus/status/2138957436970996102"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138957391278289104",
+  "at": "2027-01-01T11:15:56.000Z",
+  "text": "Anthropic admitted it \"unintentionally\" shared 2.5 years of Claude user data with third-party fraud detection company Sift.\n\n- Data shared: Chat titles, project names, URLs and potentially actual user prompts.\n- Affected: Claude Web and Desktop from June 2024 to December 2026, https://t.co/WIK4vOJEKJ",
+  "likes": 859,
+  "url": "https://x.com/kimmonismus/status/2138957391278289104"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138942000187498653",
+  "at": "2027-01-01T10:14:47.000Z",
+  "text": "Happy new year and welcome to 2027 everyone!\n\nThis will be our year. We will witness changes beyond anything we could have imagined. Humanity is set to enter a new era. Pandora’s box has been opened; there is no turning back.\n\n2026 was the prologue. 2027 is Act 1 of this new https://t.co/k2Fl2WQued",
+  "likes": 364,
+  "url": "https://x.com/kimmonismus/status/2138942000187498653"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138916347845452162",
+  "at": "2027-01-01T08:32:51.000Z",
+  "text": "Some people can do things in just a few days with AI that literally billion dollar companies cant (or won't?). Some guy just reworked GBA games in modern 3D graphics while keeping the underlying GBA movement and structure. https://t.co/yCKtPnuPK1",
+  "likes": 395,
+  "url": "https://x.com/kimmonismus/status/2138916347845452162"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138902721885512023",
+  "at": "2027-01-01T07:38:42.000Z",
+  "text": "https://t.co/cbtVE23Lde",
+  "likes": 23,
+  "url": "https://x.com/kimmonismus/status/2138902721885512023"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138902402569032137",
+  "at": "2027-01-01T07:37:26.000Z",
+  "text": "„It’s been a tough process, and we’ve found some mistakes.”\n\nYeah no. I’d say that’s an outright lie. It was all intentional and worked as intended. You just got caught and set up another one with the latest update (see my post) https://t.co/oog1K4hwLV",
+  "likes": 761,
+  "url": "https://x.com/kimmonismus/status/2138902402569032137"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138788293240393808",
+  "at": "2027-01-01T00:04:00.000Z",
+  "text": "What a way to end 2026\n\n- Grok 5 revealed, Sota on several important benchmarks, their 3.6t model finishes training soon. Now 4 frontier labs compete for SOTA\n- OpenAI dropped another 55 math papers, and one says Einstein's equations can't always predict the future.\n- Four",
+  "likes": 1397,
+  "url": "https://x.com/kimmonismus/status/2138788293240393808"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138772048495391073",
+  "at": "2026-12-31T22:59:27.000Z",
+  "text": "what a way to end the year: OpenAI just dropped another 55 math papers, and one of them says Einstein's equations can't always predict the future.\n\nIn 1969, Roger Penrose proposed that singularities stay hidden inside black holes. A second version says the present allows exactly https://t.co/LSJ9Yw5IEj https://t.co/E1W7I9XAnq",
+  "likes": 2079,
+  "url": "https://x.com/kimmonismus/status/2138772048495391073"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138753482500735248",
+  "at": "2026-12-31T21:45:41.000Z",
+  "text": "Super based and good to see some competition against the research restrictions some company’s decided to make. \n\n“All ifs parents open source”. What a way to end the year. I love it https://t.co/8wJHuJVDyk",
+  "likes": 1216,
+  "url": "https://x.com/kimmonismus/status/2138753482500735248"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138741910730871072",
+  "at": "2026-12-31T20:59:42.000Z",
+  "text": "Grok 5 official benchmarks! Holy they are impressive! \n\n60 on AA intelligence index, just short of 6.3 Astra. But on some benchmarks like SWE marathon and FrontierSWE even sota! \n\nSame goes for knowledge work and science mostly best in class. Wtf how did they do it?! \n\nFrom 37 in https://t.co/xhgVSvmDZc https://t.co/KtqPdT0bZW",
+  "likes": 1592,
+  "url": "https://x.com/kimmonismus/status/2138741910730871072"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138730982228242836",
+  "at": "2026-12-31T20:16:16.000Z",
+  "text": "Absolutely amazing! Four people, about 60 days, roughly $7.5M in GPU time: River AI, the startup of xAI co-founder Igor Babuschkin, just released a 2.66T parameter open-weight base model.\n\nRiver-1-Base has a 1M token context and used about half the pretraining compute of DeepSeek https://t.co/22ymetkJp7 https://t.co/SUCtCEqIkh",
+  "likes": 1262,
+  "url": "https://x.com/kimmonismus/status/2138730982228242836"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138708396538835365",
+  "at": "2026-12-31T18:46:31.000Z",
+  "text": "OpenAI confirms that since June, a bug in the Codex app has been sending users’ local code changes (Git diffs) to OpenAI’s servers even when analytics was explicitly disabled.\n\nThey fixed it. Still demands a banked reset to make up for that @thsottiaux . Sorry i didn’t make the https://t.co/w97XjFxXYA",
+  "likes": 1322,
+  "url": "https://x.com/kimmonismus/status/2138708396538835365"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138694737867542802",
+  "at": "2026-12-31T17:52:15.000Z",
+  "text": "This is probably one of the coolest things I’ve seen 2026. we are entering the era we’re robots start building robots and that will be the point where the takeoff really starts. Super bullish for robotic in 2027. https://t.co/DxMNBVdviS",
+  "likes": 891,
+  "url": "https://x.com/kimmonismus/status/2138694737867542802"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138650385099190685",
+  "at": "2026-12-31T14:56:00.000Z",
+  "text": "Insane. This is done with GPT-6.3 Astra. Now imagine GPT-Ada 2027. https://t.co/k6pL8svFiG",
+  "likes": 1098,
+  "url": "https://x.com/kimmonismus/status/2138650385099190685"
+ },
+ {
+  "handle": "kimmonismus",
+  "id": "2138649851508211795",
+  "at": "2026-12-31T14:53:53.000Z",
+  "text": "Happy new years codex reset https://t.co/9mUcPvahlD",
+  "likes": 1056,
+  "url": "https://x.com/kimmonismus/status/2138649851508211795"
  }
 ]

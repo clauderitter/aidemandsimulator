@@ -1,5 +1,171 @@
 [
  {
+  "date": "2027-01-01",
+  "source": "https://x.com/GavinSBaker/status/2138999850565767522",
+  "kind": "rejected",
+  "target": "scenario:boom",
+  "old": null,
+  "new": "Re-fit after the fidelity check: add an orgX 1.9 override (demand is the binding handle at 46% quarter-zero utilisation) to bring 2027Q4 back into Baker's stated $600-1500B range; thesis updated for a four-lab frontier after Grok 5.",
+  "reason": "The quoted Baker post is about Grok 5's benchmark strength and frontier competitiveness, not about a demand multiplier, so the proposed orgX 1.9 is fitted to the scenario's own anchor band rather than supported by the evidence."
+ },
+ {
+  "date": "2027-01-01",
+  "source": "https://www.silicondata.com/blog/compute-has-more-than-one-price-2026",
+  "kind": "accepted",
+  "target": "scenario:twoprices",
+  "old": null,
+  "new": "added",
+  "reason": "Signed Silicon Data research note from its head of research gives an attributable, quantified structural mechanism no active scenario holds — rents repricing up (+37% B200) while both token indices fall ~30%, squeezing revenue per inference GW into widening data-centre credit spreads. Steve Hou, Head of Research, Silicon Data (GPU rental and LLM token indices), 2026-12-31."
+ },
+ {
+  "date": "2027-01-01",
+  "source": "",
+  "kind": "expired",
+  "target": "scenario:capacity_race",
+  "old": "active",
+  "new": "retired",
+  "reason": "Retired to make room for “Two prices diverge - rent up, tokens down”: the least distinct structural scenario (closest path to its neighbours, 14%)."
+ },
+ {
+  "date": "2027-01-01",
+  "source": "https://x.com/SemiAnalysis_/status/2138743159324660041",
+  "kind": "accepted",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": "release 1",
+  "reason": "SemiAnalysis's evaluation post confirms a frontier model (Grok 5) launched and benchmarked near the top within 2026Q4, which is what the release shock pinned to that quarter asserts."
+ },
+ {
+  "date": "2027-01-01",
+  "source": "https://www.silicondata.com/blog/compute-has-more-than-one-price-2026",
+  "kind": "accepted",
+  "target": "event:2026Q4",
+  "old": null,
+  "new": "reprice 28",
+  "reason": "Silicon Data's traded rental index gives a directly measured in-quarter reprice of frontier compute (B200 rent +28% from 8 Oct to 23 Dec), which is the right unit and period to grade the 2026Q4 reprice shock."
+ },
+ {
+  "date": "2027-01-01",
+  "source": "https://www.silicondata.com/blog/compute-has-more-than-one-price-2026",
+  "kind": "accepted",
+  "target": "gauge:h100_rental",
+  "old": "$3.18/hr H100",
+  "new": "$3.16/hr H100",
+  "reason": "Same gauge from the same primary source, three weeks fresher: Silicon Data's year-in-review prints the H100 rental index at $3.16/GPU-hour for late December."
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "accepted",
+  "target": "D0",
+  "old": 4.2,
+  "new": 3.6,
+  "reason": "METR's own Q4 2026 capability update states the combined TH1.1+TH2 horizon doubling time at roughly 3.6 months, a primary and far fresher reading of exactly what D0 encodes, consistent with prior acceptances and inside the per-run speed limit. Rule metr_doubling; “On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months”",
+  "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "60%",
+  "new": "46%",
+  "reason": "Observed from source (2027-01-01).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+44% vs +25%",
+  "new": "+32% vs +25%",
+  "reason": "Observed from source (2027-01-01).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "H0",
+  "old": 8.34,
+  "new": 12.51,
+  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 3 quarters to 2027Q1 at the current doubling rate. Capped: target 13.68, continues next run.",
+  "source": "https://metr.org/time-horizons/",
+  "capped": true,
+  "target_value": 13.68
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "gauge:vix",
+  "old": "16.8",
+  "new": "17.7",
+  "reason": "Observed from source (2026-12-31).",
+  "source": "https://www.cboe.com/tradable_products/vix/"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "gauge:hy_oas",
+  "old": "351bp",
+  "new": "356bp",
+  "reason": "Observed from source (2026-12-30).",
+  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "gauge:fedfunds",
+  "old": "4.14%",
+  "new": "4.14%",
+  "reason": "Observed from source (2026-12-30).",
+  "source": "https://fred.stlouisfed.org/series/DFF"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "gauge:dgs10",
+  "old": "5.07%",
+  "new": "5.06%",
+  "reason": "Observed from source (2026-12-30).",
+  "source": "https://fred.stlouisfed.org/series/DGS10"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "rolled",
+  "target": "quarter0",
+  "old": "2026Q4",
+  "new": "2027Q1",
+  "reason": "New quarter: the closed quarter moved into history.",
+  "source": ""
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "expired",
+  "target": "scenario:swarm",
+  "old": "2026Q4",
+  "new": null,
+  "reason": "Calendar-pinned shock release at 2026Q4 is now in the past; the judge grades whether it happened.",
+  "source": ""
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "expired",
+  "target": "scenario:nvfactory",
+  "old": "2026Q4",
+  "new": null,
+  "reason": "Calendar-pinned shock reprice at 2026Q4 is now in the past; the judge grades whether it happened.",
+  "source": ""
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "collected",
+  "target": "K0",
+  "old": 14.3,
+  "new": 18.59,
+  "reason": "Roll-over: 4.4 GW of the committed pipeline (pipe ÷ (lead + 1)) came online during 2026Q4. Capped: target 18.7, continues next run.",
+  "source": "https://www.dwarkesh.com/p/dylan-patel-3",
+  "capped": true,
+  "target_value": 18.7
+ },
+ {
   "date": "2026-12-31",
   "source": "https://fractual.co/",
   "kind": "accepted",
@@ -3440,167 +3606,5 @@
   "new": "60%",
   "reason": "Observed from source (2026-11-21).",
   "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-21",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-21).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-21",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "17.8%",
-  "new": "68.8%",
-  "reason": "Observed from source (2026-11-21).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-21",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "28.4",
-  "new": "35.9",
-  "reason": "Observed from source (2026-11-20).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-21",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
- },
- {
-  "date": "2026-11-21",
-  "kind": "collected",
-  "target": "gauge:dgs10",
-  "old": "5.07%",
-  "new": "5.04%",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://fred.stlouisfed.org/series/DGS10"
- },
- {
-  "date": "2026-11-20",
-  "source": "https://x.com/SemiAnalysis_/status/2123602891713708464",
-  "kind": "rejected",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": 20,
-  "reason": "The same Texas permit freeze is already carried in the grid scenario's 2028 capex cut accepted in this round, and the proposer concedes both the quarter and the scale are guesses, so adding a 2026Q4 regulatory shock would double-count it."
- },
- {
-  "date": "2026-11-20",
-  "source": "https://x.com/SemiAnalysis_/status/2123602895513755882",
-  "kind": "accepted",
-  "target": "scenario:grid",
-  "old": "updated",
-  "new": "updated",
-  "reason": "The authors of this scenario have updated it because the single risk they named — a prolonged Texas permit freeze — resolved against the build, so the deeper 2028 capex cut and slower build pace follow from their own stated position, with the thesis trimmed to what the thread supports."
- },
- {
-  "date": "2026-11-20",
-  "source": "https://officechai.com/ai/74-of-anthropics-compute-has-gone-towards-training-in-2026-only-26-to-inference-brad-gerstner/",
-  "kind": "rejected",
-  "target": "scenario:gerstner",
-  "old": null,
-  "new": null,
-  "reason": "Gate: override mono=200 out of bounds."
- },
- {
-  "date": "2026-11-20",
-  "source": "https://officechai.com/ai/74-of-anthropics-compute-has-gone-towards-training-in-2026-only-26-to-inference-brad-gerstner/",
-  "kind": "rejected",
-  "target": "mono",
-  "old": null,
-  "new": 55,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://officechai.com/ai/74-of-anthropics-compute-has-gone-towards-t."
- },
- {
-  "date": "2026-11-20",
-  "source": "https://www.business-standard.com/amp/world-news/anthropic-ipo-stock-market-debut-valuation-investors-what-to-watch-next-126112000351_1.html",
-  "kind": "rejected",
-  "target": "orgX",
-  "old": null,
-  "new": 1.5,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://www.business-standard.com/amp/world-news/anthropic-ipo-stock-."
- },
- {
-  "date": "2026-11-20",
-  "source": "https://www.gurufocus.com/news/9207043/bank-of-america-has-a-message-for-chip-stock-investors",
-  "kind": "rejected",
-  "target": "gauge:fms_crowded",
-  "old": null,
-  "new": 39,
-  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://www.gurufocus.com/news/9207043/bank-of-america-has-a-message-."
- },
- {
-  "date": "2026-11-20",
-  "source": "https://www.tradingview.com/news/seekingalpha:060a0d77f094b:0-ai-bubble-emerges-as-top-market-tail-risk-in-bofa-survey/",
-  "kind": "accepted",
-  "target": "gauge:fms_tailrisk",
-  "old": "23%",
-  "new": "34%",
-  "reason": "November BofA Global Fund Manager Survey is the same tail-risk question one month fresher, with the \"AI bubble\" share rising from 23% to 34% and an AI hyperscaler credit event second at 31%."
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-20).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +24%",
-  "reason": "Observed from source (2026-11-20).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "7.8%",
-  "new": "17.8%",
-  "reason": "Observed from source (2026-11-20).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:vix",
-  "old": "24.6",
-  "new": "28.4",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://www.cboe.com/tradable_products/vix/"
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:hy_oas",
-  "old": "347bp",
-  "new": "352bp",
-  "reason": "Observed from source (2026-11-19).",
-  "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
- },
- {
-  "date": "2026-11-20",
-  "kind": "collected",
-  "target": "gauge:fedfunds",
-  "old": "3.88%",
-  "new": "3.88%",
-  "reason": "Observed from source (2026-11-18).",
-  "source": "https://fred.stlouisfed.org/series/DFF"
  }
 ]
