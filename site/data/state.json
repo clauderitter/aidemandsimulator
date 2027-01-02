@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T15:16:50.085Z",
+ "generated_at": "2027-01-02T14:03:27.882Z",
  "quarter0": "2027Q1",
  "horizon_quarters": 18,
  "history_quarters": 8,
@@ -55,31 +55,28 @@
    "short": "Cattani’s attribution. No public figure supports a trading share; quant demand is real but unquantified."
   },
   "H0": {
-   "value": 12.51,
+   "value": 17.53,
    "label": "80% task horizon today",
    "hidden": false,
    "basis": "METR Time Horizon 1.1: Claude Mythos Preview 3h06m at 80% success (measured Mar 2026), o3 30 min. Fable 5 / Mythos 5 have no METR measurement yet. Horizons are human-expert task length; METR flags measurements above 16 h (50%) as unreliable.",
    "as_of": "2026-04-07",
    "type": "derived",
    "source": "https://metr.org/time-horizons/",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "rule": "latest state-of-the-art 80%-success time horizon in METR’s benchmark file, in hours",
    "short": "Latest state-of-the-art 80%-success horizon in METR’s benchmark file (Claude Mythos Preview, measured March 2026).",
    "meas_value": 3.1,
-   "meas_q": "2026Q2",
-   "pending_target": 13.68,
-   "pending_since": "2027-01-01",
-   "pending_reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled "
+   "meas_q": "2026Q2"
   },
   "D0": {
-   "value": 3.6,
+   "value": 4.2,
    "label": "Horizon doubling time",
    "hidden": false,
    "basis": "METR TH1.1: 129 days for the 50% horizon since 2023; o3 → Mythos Preview implies ~4.4 months on the 80% horizon; the original 2025 paper found 7 months over 2019–2025. AI Futures revised its median to 4–4.5 months in April 2026.",
-   "as_of": "2026-11-20",
-   "type": "estimate",
-   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-   "updated": "2027-01-01",
+   "as_of": "2026-04-07",
+   "type": "reported",
+   "source": "https://metr.org/time-horizons/",
+   "updated": "2027-01-02",
    "rule": "METR’s since-2023 doubling time in days ÷ 30.4",
    "short": "METR’s since-2023 doubling time for the task horizon, converted from days to months."
   },
@@ -408,19 +405,16 @@
    "short": "Vercel AI Gateway (tens of trillions of production tokens/month): open-weight models ran 71.5% of gateway tokens and took 23% of spend in September 2026, up from 56% and 14% in August — direct production-traffic evidence of bounded work migrating off frontier endpoints, with frontier spend still growing in absolute terms."
   },
   "K0": {
-   "value": 18.59,
+   "value": 18.7,
    "label": "Frontier compute online today",
    "hidden": false,
    "basis": "Anthropic ~1.4 GW end-2025 heading to 3.7–5 GW by end-2026 (Epoch; analyst estimates); OpenAI above 2 GW end-2025 with ~1.5 GW of Stargate due in 2026; Patel has each of the two labs above 5 GW during 2026. No official total exists; frontier labs hold only 20–30% of global AI compute (Epoch, May 2026) but take a third of 2026 additions, rising to 70–80% by 2028 (Patel).",
    "as_of": "2027-01-01",
    "type": "derived",
    "source": "https://www.dwarkesh.com/p/dylan-patel-3",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "rule": "estimated GW of frontier-lab compute online, from lab disclosures and analyst estimates",
-   "short": "Analyst estimates: Anthropic 3.7–5 GW and OpenAI above 2 GW in 2026 (Epoch); Patel has each above 5 GW. No official total.",
-   "pending_target": 18.7,
-   "pending_since": "2027-01-01",
-   "pending_reason": "Roll-over: 4.4 GW of the committed pipeline (pipe ÷ (lead + 1)) came online during 2026Q4."
+   "short": "Analyst estimates: Anthropic 3.7–5 GW and OpenAI above 2 GW in 2026 (Epoch); Patel has each above 5 GW. No official total."
   },
   "pipe": {
    "value": 35,
@@ -882,9 +876,9 @@
    "fidelity": {
     "ok": false,
     "checks": [
-     "OUT: 2027Q4 $537B vs $600–1500B"
+     "OUT: 2027Q4 $534B vs $600–1500B"
     ],
-    "date": "2027-01-01"
+    "date": "2027-01-02"
    }
   },
   {
@@ -929,7 +923,7 @@
    "fidelity": {
     "ok": true,
     "checks": [],
-    "date": "2027-01-01"
+    "date": "2027-01-02"
    }
   },
   {
@@ -1248,10 +1242,10 @@
    "fidelity": {
     "ok": false,
     "checks": [
-     "OUT: 2027Q4 $223B vs $225–340B",
-     "OUT: 2028Q4 $383B vs $395–675B"
+     "OUT: 2027Q4 $222B vs $225–340B",
+     "OUT: 2028Q4 $379B vs $395–675B"
     ],
-    "date": "2027-01-01"
+    "date": "2027-01-02"
    }
   },
   {
@@ -1662,9 +1656,9 @@
    "value": "46%",
    "sub": "frontier revenue 149.8 ÷ (18.59 GW × 35% inference × $50B/GW); above 100% means rationed",
    "src": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "auto": true,
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "fms_tailrisk",
@@ -1701,14 +1695,13 @@
   {
    "id": "aaii",
    "label": "AAII retail investors: bullish / bearish",
-   "value": "41.5% / 33.2%",
-   "sub": "AAII weekly survey, week ending 12/23/26: bulls up to 41.5% from 39.2%, bears down to 33.2% from 40.2%; bull-bear spread back positive at +8.3pp.",
+   "value": "38.7% / 32.8%",
+   "sub": "AAII weekly survey, week ending 12/30/2026: bullish 38.7% (vs 41.5% prior, 37.5% historical avg), bearish 32.8% (vs 33.2%); neutral 28.5%.",
    "src": "https://www.aaii.com/sentimentsurvey",
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-30",
    "auto": false,
-   "updated": "2026-12-26",
-   "cadence_days": 7,
-   "next_check": "2027-01-02"
+   "updated": "2027-01-02",
+   "cadence_days": 7
   },
   {
    "id": "vix",
@@ -1842,12 +1835,12 @@
   {
    "id": "growth_check",
    "label": "Observed vs modelled revenue growth",
-   "value": "+32% vs +25%",
+   "value": "+32% vs +24%",
    "sub": "per quarter: observed (Epoch sum, 2026Q1 → now, ×3.0 a year) vs the model’s quarter-zero growth (×2.4 a year)",
    "src": "https://epoch.ai/data/ai_companies_revenue_reports.csv",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "auto": true,
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   }
  ],
  "frozen": [],

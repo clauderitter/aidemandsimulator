@@ -1,5 +1,95 @@
 [
  {
+  "date": "2027-01-02",
+  "source": "https://epoch.ai/data/ai-data-centers",
+  "kind": "rejected",
+  "target": "history:2026Q4",
+  "old": null,
+  "new": 18.6,
+  "reason": "The quote is only Epoch's boilerplate tracker description, and the 18 GW figure it points to is IT power across all tracked AI sites at ~49% coverage — a different measure from the frontier capacity series — so it cannot be used to restate 2026Q4 history from 14.3 GW to 18.6 GW."
+ },
+ {
+  "date": "2027-01-02",
+  "source": "https://www.tikr.com/blog/anthropics-run-rate-is-plausibly-approaching-1t-by-2027s-end-per-leopold-aschenbrenner-the-stock-just-reclaimed-its-ipo-price",
+  "kind": "rejected",
+  "target": "scenario:sitaware",
+  "old": null,
+  "new": null,
+  "reason": "The explosive lab-revenue-growth view is already carried by the boom scenario, and a secondary write-up of an interested party's projection is not evidence about the feedback loop itself, so it cannot justify near-maximal loop gains and a 0.7 contagion override."
+ },
+ {
+  "date": "2027-01-02",
+  "source": "https://fourweekmba.com/ai-epoch-sees-openai-plus-anthropic-at-497b-to-986b-by-2027/",
+  "kind": "rejected",
+  "target": "scenario:middle",
+  "old": null,
+  "new": "Epoch's 11 Dec 2026 projection: OpenAI+Anthropic from $131B annualised (Oct 2026) to $497B baseline / $707B / $986B by Dec 2027 on ~10% monthly ex-surge growth.",
+  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://fourweekmba.com/ai-epoch-sees-openai-plus-anthropic-at-497b-t."
+ },
+ {
+  "date": "2027-01-02",
+  "source": "https://cryptobriefing.com/openai-anthropic-1-trillion-revenue-epoch-ai/",
+  "kind": "rejected",
+  "target": "orgX",
+  "old": null,
+  "new": 1.7,
+  "reason": "Gate: source unreachable and no archive snapshot: Error: 403 https://cryptobriefing.com/openai-anthropic-1-trillion-revenue-epoch-."
+ },
+ {
+  "date": "2027-01-02",
+  "source": "https://www.aaii.com/sentimentsurvey",
+  "kind": "accepted",
+  "target": "gauge:aaii",
+  "old": "41.5% / 33.2%",
+  "new": "38.7% / 32.8%",
+  "reason": "AAII's own weekly release gives the identical measure one week fresher (week ending 30 Dec: bulls down to 38.7%, bears down to 32.8%), so the gauge refreshes as usual."
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "collected",
+  "target": "K0",
+  "old": 18.59,
+  "new": 18.7,
+  "reason": "Carry-over toward the target 18.7 set on 2027-01-01 (Roll-over: 4.4 GW of the committed pipeline (pipe ÷ (lead + 1)) came online during 2026Q4.).",
+  "source": "https://www.dwarkesh.com/p/dylan-patel-3"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "collected",
+  "target": "gauge:util0",
+  "old": "46%",
+  "new": "46%",
+  "reason": "Observed from source (2027-01-02).",
+  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "collected",
+  "target": "gauge:growth_check",
+  "old": "+32% vs +25%",
+  "new": "+32% vs +24%",
+  "reason": "Observed from source (2027-01-02).",
+  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "collected",
+  "target": "D0",
+  "old": 3.6,
+  "new": 4.2,
+  "reason": "Rule: METR since-2023 doubling time 129 days ÷ 30.4 (latest frontier measurement 2026-04-07).",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "collected",
+  "target": "H0",
+  "old": 12.51,
+  "new": 17.53,
+  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 3 quarters to 2027Q1 at the current doubling rate.",
+  "source": "https://metr.org/time-horizons/"
+ },
+ {
   "date": "2027-01-01",
   "source": "https://x.com/GavinSBaker/status/2138999850565767522",
   "kind": "rejected",
@@ -3516,95 +3606,5 @@
   "old": "30.8% / 51.4%",
   "new": "33.3% / 42.2%",
   "reason": "AAII's own weekly release gives the identical measure one week fresher (week ending 19 Nov: bulls 33.3%, bears 42.2%, spread -8.9pp), so the gauge refreshes as usual."
- },
- {
-  "date": "2026-11-22",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-22).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
- },
- {
-  "date": "2026-11-22",
-  "kind": "collected",
-  "target": "gauge:growth_check",
-  "old": "+44% vs +24%",
-  "new": "+44% vs +23%",
-  "reason": "Observed from source (2026-11-22).",
-  "source": "https://epoch.ai/data/ai_companies_revenue_reports.csv"
- },
- {
-  "date": "2026-11-22",
-  "kind": "collected",
-  "target": "D0",
-  "old": 3.6,
-  "new": 4.2,
-  "reason": "Rule: METR since-2023 doubling time 129 days ÷ 30.4 (latest frontier measurement 2026-04-07).",
-  "source": "https://metr.org/time-horizons/"
- },
- {
-  "date": "2026-11-22",
-  "kind": "collected",
-  "target": "H0",
-  "old": 8.34,
-  "new": 9.84,
-  "reason": "Rule: latest SOTA 80% horizon in METR’s file (claude_mythos_preview_early_inspect, released 2026-04-07, 3.10 h), rolled forward 2 quarters to 2026Q4 at the current doubling rate.",
-  "source": "https://metr.org/time-horizons/"
- },
- {
-  "date": "2026-11-22",
-  "kind": "collected",
-  "target": "gauge:polymarket",
-  "old": "68.8%",
-  "new": "54.6%",
-  "reason": "Observed from source (2026-11-22).",
-  "source": "https://polymarket.com/market/ai-industry-downturn-by-december-31-2026-857"
- },
- {
-  "date": "2026-11-21",
-  "source": "https://thebusinessjournal.com/sp-500-stock-market-selloff-nasdaq-ai-stocks/",
-  "kind": "accepted",
-  "target": "event:2026Q4",
-  "old": null,
-  "new": "shock 10",
-  "reason": "The realised Q4 2026 AI selloff is well documented, but only the S&P's >10% drawdown from its 6 October high is actually in the source, so the event is recorded at 10 rather than the proposed 15."
- },
- {
-  "date": "2026-11-21",
-  "kind": "accepted",
-  "target": "D0",
-  "old": 4.2,
-  "new": 3.6,
-  "reason": "Unlike the earlier AECI-based attempts, this is METR's own newly published time-horizon doubling estimate (3.6 months on the combined TH1.1+TH2 suite), a direct and much fresher reading of the quantity D0 encodes. Rule metr_doubling; “On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months”",
-  "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
- },
- {
-  "date": "2026-11-21",
-  "source": "https://seekingalpha.com/article/4970388-aaii-sentiment-survey-pessimism-backtracks",
-  "kind": "rejected",
-  "target": "gauge:aaii",
-  "old": null,
-  "new": 33.3,
-  "reason": "Gate: quote not found in source (match 0%)."
- },
- {
-  "date": "2026-11-21",
-  "source": "https://www.tradingview.com/news/seekingalpha:4cb1dbfe0094b:0-long-semiconductors-remains-the-most-crowded-trade-bofa-says/",
-  "kind": "accepted",
-  "target": "gauge:fms_crowded",
-  "old": "45%",
-  "new": "39%",
-  "reason": "Same BofA FMS most-crowded-trade question one month fresher and from a reachable source: long global semiconductors still first but down to 39% from 45%."
- },
- {
-  "date": "2026-11-21",
-  "kind": "collected",
-  "target": "gauge:util0",
-  "old": "60%",
-  "new": "60%",
-  "reason": "Observed from source (2026-11-21).",
-  "source": "https://github.com/clauderitter/aidemandsimulator/blob/main/pipeline/config/rules.md"
  }
 ]
